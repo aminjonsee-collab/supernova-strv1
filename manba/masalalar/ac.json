@@ -1,0 +1,2844 @@
+[
+  {
+    "id": "ac-abc230_a",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc230_a",
+    "title": "AtCoder Quiz 3",
+    "url": "https://atcoder.jp/contests/abc230/tasks/abc230_a",
+    "difficulty": "easy",
+    "rating": -1358,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "encoding",
+      "fastio",
+      "strings"
+    ],
+    "lessonIds": [
+      "fastio"
+    ],
+    "hint": "42 raqamini tashlab o‘ting va 3 xonali formatlang.",
+    "analysis": "n>=42 bo‘lsa n+1; AGC prefiksi bilan nol to‘ldirish.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc222_a",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc222_a",
+    "title": "Four Digits",
+    "url": "https://atcoder.jp/contests/abc222/tasks/abc222_a",
+    "difficulty": "easy",
+    "rating": -1316,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "encoding",
+      "fastio",
+      "strings"
+    ],
+    "lessonIds": [
+      "fastio"
+    ],
+    "hint": "Raqamni to‘rt xonaga chapdan nol bilan to‘ldiring.",
+    "analysis": "Format yoki string uzunligidan foydalaning.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc224_a",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc224_a",
+    "title": "Tires",
+    "url": "https://atcoder.jp/contests/abc224/tasks/abc224_a",
+    "difficulty": "easy",
+    "rating": -1263,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "strings",
+      "naive"
+    ],
+    "lessonIds": [
+      "naive"
+    ],
+    "hint": "Oxirgi belgi r yoki r emasligini ko‘ring.",
+    "analysis": "Suffiks er/ist bo‘yicha javobni ajrating.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc279_a",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc279_a",
+    "title": "wwwvvvvvv",
+    "url": "https://atcoder.jp/contests/abc279/tasks/abc279_a",
+    "difficulty": "easy",
+    "rating": -1224,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "encoding",
+      "anagram"
+    ],
+    "lessonIds": [
+      "anagram"
+    ],
+    "hint": "v uchun 1, w uchun 2 qo‘shing.",
+    "analysis": "Satrni bir marta yuring.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc236_a",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc236_a",
+    "title": "chukodai",
+    "url": "https://atcoder.jp/contests/abc236/tasks/abc236_a",
+    "difficulty": "easy",
+    "rating": -1207,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "strings"
+    ],
+    "lessonIds": [
+      "strings"
+    ],
+    "hint": "Ikki bir asosli indeksni nol asosliga o‘tkazing.",
+    "analysis": "Belgilarni almashtirib satrni chiqaring.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc388_a",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc388_a",
+    "title": "?UPC",
+    "url": "https://atcoder.jp/contests/abc388/tasks/abc388_a",
+    "difficulty": "easy",
+    "rating": -1184,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "strings",
+      "encoding"
+    ],
+    "lessonIds": [
+      "strings"
+    ],
+    "hint": "Faqat birinchi harf kerak.",
+    "analysis": "Birinchi harfga UPC ni birlashtiring.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc335_a",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc335_a",
+    "title": "202<s>3</s>",
+    "url": "https://atcoder.jp/contests/abc335/tasks/abc335_a",
+    "difficulty": "easy",
+    "rating": -1139,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "strings"
+    ],
+    "lessonIds": [
+      "strings"
+    ],
+    "hint": "Oxirgi belgini 4 ga almashtiring.",
+    "analysis": "Birinchi uch belgi saqlanadi.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc235_a",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc235_a",
+    "title": "Rotate",
+    "url": "https://atcoder.jp/contests/abc235/tasks/abc235_a",
+    "difficulty": "easy",
+    "rating": -1104,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "booth",
+      "strings",
+      "encoding"
+    ],
+    "lessonIds": [
+      "booth"
+    ],
+    "hint": "Uch xonali sonning uchta rotatsiyasi.",
+    "analysis": "Raqamlarning har biri yuzlik, o‘nlik, birlikda bir martadan keladi.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc379_a",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc379_a",
+    "title": "Cyclic",
+    "url": "https://atcoder.jp/contests/abc379/tasks/abc379_a",
+    "difficulty": "easy",
+    "rating": -1053,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "booth",
+      "strings"
+    ],
+    "lessonIds": [
+      "booth"
+    ],
+    "hint": "Ikki siklik siljishni yozing.",
+    "analysis": "s[1:]+s[:1] va s[2:]+s[:2].",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc377_a",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc377_a",
+    "title": "Rearranging ABC",
+    "url": "https://atcoder.jp/contests/abc377/tasks/abc377_a",
+    "difficulty": "easy",
+    "rating": -1012,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "lexsort",
+      "anagram"
+    ],
+    "lessonIds": [
+      "lexsort"
+    ],
+    "hint": "Belgilarni saralang.",
+    "analysis": "Saralangan satr ABC ga tengmi.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc315_a",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc315_a",
+    "title": "tcdr",
+    "url": "https://atcoder.jp/contests/abc315/tasks/abc315_a",
+    "difficulty": "easy",
+    "rating": -997,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "encoding",
+      "strings"
+    ],
+    "lessonIds": [
+      "encoding"
+    ],
+    "hint": "Unlilarni olib tashlang.",
+    "analysis": "a,e,i,o,u to‘plamida bo‘lmagan belgilarni yig‘ing.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc160_a",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc160_a",
+    "title": "Coffee",
+    "url": "https://atcoder.jp/contests/abc160/tasks/abc160_a",
+    "difficulty": "easy",
+    "rating": -986,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "naive",
+      "encoding"
+    ],
+    "lessonIds": [
+      "naive"
+    ],
+    "hint": "Uchinchi-to‘rtinchi va beshinchi-oltinchi belgilar.",
+    "analysis": "Ikki juftlik tengligini tekshiring.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc151_a",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc151_a",
+    "title": "Next Alphabet",
+    "url": "https://atcoder.jp/contests/abc151/tasks/abc151_a",
+    "difficulty": "easy",
+    "rating": -966,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "encoding"
+    ],
+    "lessonIds": [
+      "encoding"
+    ],
+    "hint": "Harf kodiga bir qo‘shing.",
+    "analysis": "ord/char orqali keyingi belgini oling.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc226_a",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc226_a",
+    "title": "Round decimals",
+    "url": "https://atcoder.jp/contests/abc226/tasks/abc226_a",
+    "difficulty": "easy",
+    "rating": -930,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "parsing",
+      "fastio"
+    ],
+    "lessonIds": [
+      "parsing"
+    ],
+    "hint": "Birinchi kasr raqamiga e’tibor bering.",
+    "analysis": "Butun qismni o‘qib kasrning birinchi raqami >=5 bo‘lsa oshiring.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc154_b",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc154_b",
+    "title": "I miss you...",
+    "url": "https://atcoder.jp/contests/abc154/tasks/abc154_b",
+    "difficulty": "easy",
+    "rating": -915,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "strings",
+      "encoding"
+    ],
+    "lessonIds": [
+      "encoding"
+    ],
+    "hint": "Uzunlikni saqlang, belgilarni x ga almashtiring.",
+    "analysis": "n marta x chiqaring.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc380_a",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc380_a",
+    "title": "123233",
+    "url": "https://atcoder.jp/contests/abc380/tasks/abc380_a",
+    "difficulty": "easy",
+    "rating": -880,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "anagram",
+      "encoding"
+    ],
+    "lessonIds": [
+      "anagram"
+    ],
+    "hint": "1,2,3 chastotalari kerak.",
+    "analysis": "Mos ravishda 1,2,3 marta uchrashini tekshiring.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc168_b",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc168_b",
+    "title": "... (Triple Dots)",
+    "url": "https://atcoder.jp/contests/abc168/tasks/abc168_b",
+    "difficulty": "easy",
+    "rating": -769,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "strings",
+      "fastio"
+    ],
+    "lessonIds": [
+      "fastio"
+    ],
+    "hint": "Uzunlik K dan oshadimi?",
+    "analysis": "Oshsa dastlabki K belgi va uch nuqta, aks holda asl satr.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc167_a",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc167_a",
+    "title": "Registration",
+    "url": "https://atcoder.jp/contests/abc167/tasks/abc167_a",
+    "difficulty": "easy",
+    "rating": -765,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "prefix",
+      "strings",
+      "naive"
+    ],
+    "lessonIds": [
+      "prefix"
+    ],
+    "hint": "T ning oxirgi belgisisiz qismi S mi?",
+    "analysis": "Uzunlik va prefiks tengligini tekshiring.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc257_a",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc257_a",
+    "title": "A to Z String 2",
+    "url": "https://atcoder.jp/contests/abc257/tasks/abc257_a",
+    "difficulty": "easy",
+    "rating": -754,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "encoding",
+      "strings"
+    ],
+    "lessonIds": [
+      "strings"
+    ],
+    "hint": "Har harf N martadan keladi.",
+    "analysis": "(X-1)//N harf indeksini beradi.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc192_b",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc192_b",
+    "title": "uNrEaDaBlE sTrInG",
+    "url": "https://atcoder.jp/contests/abc192/tasks/abc192_b",
+    "difficulty": "easy",
+    "rating": -748,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "encoding",
+      "naive"
+    ],
+    "lessonIds": [
+      "naive"
+    ],
+    "hint": "Indeks pariteti registrni belgilaydi.",
+    "analysis": "Nol asosli juft indeks kichik, toq indeks katta.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc233_b",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc233_b",
+    "title": "A Reverse",
+    "url": "https://atcoder.jp/contests/abc233/tasks/abc233_b",
+    "difficulty": "easy",
+    "rating": -748,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "strings"
+    ],
+    "lessonIds": [
+      "strings"
+    ],
+    "hint": "Faqat [L,R] intervalni teskarilang.",
+    "analysis": "Oldingi va keyingi qismlar o‘zgarmaydi.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc268_b",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc268_b",
+    "title": "Prefix?",
+    "url": "https://atcoder.jp/contests/abc268/tasks/abc268_b",
+    "difficulty": "easy",
+    "rating": -696,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "prefix",
+      "naive",
+      "trie"
+    ],
+    "lessonIds": [
+      "prefix"
+    ],
+    "hint": "S ning hamma belgisi T boshiga mosmi?",
+    "analysis": "Uzunlikni tekshirib, startsWith yoki sikl ishlating.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc357_b",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc357_b",
+    "title": "Uppercase and Lowercase",
+    "url": "https://atcoder.jp/contests/abc357/tasks/abc357_b",
+    "difficulty": "easy",
+    "rating": -687,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "encoding",
+      "anagram"
+    ],
+    "lessonIds": [
+      "anagram"
+    ],
+    "hint": "Registrlar chastotasini taqqoslang.",
+    "analysis": "Ko‘pchilik registriga barcha harflarni o‘tkazing.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc380_b",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc380_b",
+    "title": "Hurdle Parsing",
+    "url": "https://atcoder.jp/contests/abc380/tasks/abc380_b",
+    "difficulty": "easy",
+    "rating": -683,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "parsing",
+      "fastio",
+      "runs"
+    ],
+    "lessonIds": [
+      "runs"
+    ],
+    "hint": "Vertikal chiziqlar orasidagi tirelarni sanang.",
+    "analysis": "Har vertikal chiziqda oldingi blok uzunligini yakunlang.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": [
+      "runs"
+    ]
+  },
+  {
+    "id": "ac-abc148_b",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc148_b",
+    "title": "Strings with the Same Length",
+    "url": "https://atcoder.jp/contests/abc148/tasks/abc148_b",
+    "difficulty": "easy",
+    "rating": -640,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "strings",
+      "fastio"
+    ],
+    "lessonIds": [
+      "fastio"
+    ],
+    "hint": "Ikki satrni navbat bilan qo‘shing.",
+    "analysis": "Har i uchun S[i],T[i] ni chiqaring.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc230_b",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc230_b",
+    "title": "Triple Metre",
+    "url": "https://atcoder.jp/contests/abc230/tasks/abc230_b",
+    "difficulty": "easy",
+    "rating": -550,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "naive",
+      "kmp",
+      "periods",
+      "zfunc"
+    ],
+    "lessonIds": [
+      "zfunc"
+    ],
+    "hint": "oxx davrining uchta mumkin boshlanishi.",
+    "analysis": "Har ofsetda S[i] ni period[(i+offset)%3] bilan tekshiring.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": [
+      "zfunc"
+    ]
+  },
+  {
+    "id": "ac-abc279_b",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc279_b",
+    "title": "LOOKUP",
+    "url": "https://atcoder.jp/contests/abc279/tasks/abc279_b",
+    "difficulty": "easy",
+    "rating": -533,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "naive",
+      "kmp",
+      "zfunc",
+      "rabin-karp"
+    ],
+    "lessonIds": [
+      "rabin-karp"
+    ],
+    "hint": "T S ichida bormi?",
+    "analysis": "Substring tekshiruvi; katta satrlarda KMP.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": [
+      "rabin-karp"
+    ]
+  },
+  {
+    "id": "ac-abc147_b",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc147_b",
+    "title": "Palindrome-philia",
+    "url": "https://atcoder.jp/contests/abc147/tasks/abc147_b",
+    "difficulty": "easy",
+    "rating": -481,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "center",
+      "manacher"
+    ],
+    "lessonIds": [
+      "center",
+      "manacher"
+    ],
+    "hint": "Faqat qarama-qarshi juftliklarni tekshiring.",
+    "analysis": "Har teng bo‘lmagan juftlik uchun bitta o‘zgartirish kerak.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": [
+      "manacher"
+    ]
+  },
+  {
+    "id": "ac-abc145_b",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc145_b",
+    "title": "Echo",
+    "url": "https://atcoder.jp/contests/abc145/tasks/abc145_b",
+    "difficulty": "easy",
+    "rating": -436,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "periods",
+      "runs",
+      "naive"
+    ],
+    "lessonIds": [
+      "periods"
+    ],
+    "hint": "Uzunlik juft bo‘lsin.",
+    "analysis": "Ikki yarim tengligini tekshiring.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc322_b",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc322_b",
+    "title": "Prefix and Suffix",
+    "url": "https://atcoder.jp/contests/abc322/tasks/abc322_b",
+    "difficulty": "easy",
+    "rating": -398,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "prefix",
+      "kmp",
+      "zfunc",
+      "naive"
+    ],
+    "lessonIds": [
+      "prefix"
+    ],
+    "hint": "Prefiks va suffiks shartlarini mustaqil tekshiring.",
+    "analysis": "Ikki mantiqiy qiymatga ko‘ra to‘rtta javob holati.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc221_b",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc221_b",
+    "title": "typo",
+    "url": "https://atcoder.jp/contests/abc221/tasks/abc221_b",
+    "difficulty": "easy",
+    "rating": -371,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "strings",
+      "naive"
+    ],
+    "lessonIds": [
+      "naive"
+    ],
+    "hint": "Birinchi farqda yonma-yon almashtirish.",
+    "analysis": "Bitta swap qilib qolgan satr tengligini tekshiring.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc280_c",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc280_c",
+    "title": "Extra Character",
+    "url": "https://atcoder.jp/contests/abc280/tasks/abc280_c",
+    "difficulty": "easy",
+    "rating": -333,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "strings",
+      "naive",
+      "edit-distance"
+    ],
+    "lessonIds": [
+      "edit-distance"
+    ],
+    "hint": "Chapdan birinchi farqni toping.",
+    "analysis": "Agar hammasi mos bo‘lsa qo‘shilgan belgi oxirda.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc143_c",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc143_c",
+    "title": "Slimes",
+    "url": "https://atcoder.jp/contests/abc143/tasks/abc143_c",
+    "difficulty": "easy",
+    "rating": -322,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "runs",
+      "strings"
+    ],
+    "lessonIds": [
+      "runs"
+    ],
+    "hint": "Faqat yangi guruh boshlanganda sanang.",
+    "analysis": "S[i]!=S[i-1] bo‘lsa yangi guruh.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc069_b",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc069_b",
+    "title": "i18n",
+    "url": "https://atcoder.jp/contests/abc069/tasks/abc069_b",
+    "difficulty": "easy",
+    "rating": -317,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "strings",
+      "encoding"
+    ],
+    "lessonIds": [
+      "strings"
+    ],
+    "hint": "Birinchi va oxirgi harf orasidagi belgilar soni.",
+    "analysis": "s[0]+str(n-2)+s[-1].",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc072_b",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc072_b",
+    "title": "OddString",
+    "url": "https://atcoder.jp/contests/abc072/tasks/abc072_b",
+    "difficulty": "easy",
+    "rating": -297,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "strings",
+      "encoding"
+    ],
+    "lessonIds": [
+      "encoding"
+    ],
+    "hint": "Bir asosli toq indekslar.",
+    "analysis": "Nol asosli 0,2,4,... indekslarni chiqaring.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc146_b",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc146_b",
+    "title": "ROT N",
+    "url": "https://atcoder.jp/contests/abc146/tasks/abc146_b",
+    "difficulty": "easy",
+    "rating": -265,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "encoding",
+      "strings"
+    ],
+    "lessonIds": [
+      "encoding"
+    ],
+    "hint": "A..Z kodlarini mod 26 siljiting.",
+    "analysis": "Koddan A ni ayirib N qo‘shing va mod 26.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc320_b",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc320_b",
+    "title": "Longest Palindrome",
+    "url": "https://atcoder.jp/contests/abc320/tasks/abc320_b",
+    "difficulty": "easy",
+    "rating": -225,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "center",
+      "manacher",
+      "pal-hash",
+      "eertree"
+    ],
+    "lessonIds": [
+      "manacher",
+      "eertree",
+      "pal-hash"
+    ],
+    "hint": "Barcha markazlar bo‘yicha kengaying.",
+    "analysis": "Kichik n da sodda interval tekshiruvi ham yetarli; uzunlik maksimumi.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": [
+      "manacher",
+      "eertree",
+      "pal-hash"
+    ]
+  },
+  {
+    "id": "ac-abc223_b",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc223_b",
+    "title": "String Shifting",
+    "url": "https://atcoder.jp/contests/abc223/tasks/abc223_b",
+    "difficulty": "easy",
+    "rating": -213,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "booth",
+      "duval",
+      "lexsort"
+    ],
+    "lessonIds": [
+      "booth",
+      "duval"
+    ],
+    "hint": "Barcha rotatsiyalar orasida min va max.",
+    "analysis": "Kichik n da s+s kesimlari; katta n da Booth/Duval.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": [
+      "duval"
+    ]
+  },
+  {
+    "id": "ac-abc159_b",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc159_b",
+    "title": "String Palindrome",
+    "url": "https://atcoder.jp/contests/abc159/tasks/abc159_b",
+    "difficulty": "easy",
+    "rating": -190,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "center",
+      "pal-hash"
+    ],
+    "lessonIds": [
+      "center",
+      "pal-hash"
+    ],
+    "hint": "Butun satr va ikkala belgilangan yarim palindrommi?",
+    "analysis": "Har uch qismni teskari ko‘rinishi bilan taqqoslang.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": [
+      "pal-hash"
+    ]
+  },
+  {
+    "id": "ac-abc063_b",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc063_b",
+    "title": "Varied",
+    "url": "https://atcoder.jp/contests/abc063/tasks/abc063_b",
+    "difficulty": "easy",
+    "rating": -140,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "anagram",
+      "window"
+    ],
+    "lessonIds": [
+      "window"
+    ],
+    "hint": "Takroriy harf bormi?",
+    "analysis": "Set hajmi n ga teng bo‘lishi kerak.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc122_b",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc122_b",
+    "title": "ATCoder",
+    "url": "https://atcoder.jp/contests/abc122/tasks/abc122_b",
+    "difficulty": "easy",
+    "rating": -122,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "window",
+      "runs",
+      "encoding"
+    ],
+    "lessonIds": [
+      "runs"
+    ],
+    "hint": "Faqat A,C,G,T dan iborat maksimal uzluksiz guruh.",
+    "analysis": "Yaroqsiz belgida uzunlikni nolga tushiring.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": [
+      "runs"
+    ]
+  },
+  {
+    "id": "ac-abc299_c",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc299_c",
+    "title": "Dango",
+    "url": "https://atcoder.jp/contests/abc299/tasks/abc299_c",
+    "difficulty": "easy",
+    "rating": 104,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "runs",
+      "window"
+    ],
+    "lessonIds": [
+      "window"
+    ],
+    "hint": "o lar blokini va - mavjudligini tekshiring.",
+    "analysis": "Maksimal o bloki, kamida bitta - va kamida bitta o bo‘lishi kerak.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc103_b",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc103_b",
+    "title": "String Rotation",
+    "url": "https://atcoder.jp/contests/abc103/tasks/abc103_b",
+    "difficulty": "easy",
+    "rating": 110,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "booth",
+      "duval",
+      "kmp",
+      "periods"
+    ],
+    "lessonIds": [
+      "kmp"
+    ],
+    "hint": "S+S ichida T ni qidiring.",
+    "analysis": "Uzunlik teng bo‘lsa rotatsiya shu ikki nusxada mavjud.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": [
+      "kmp"
+    ]
+  },
+  {
+    "id": "ac-abc071_b",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc071_b",
+    "title": "Not Found",
+    "url": "https://atcoder.jp/contests/abc071/tasks/abc071_b",
+    "difficulty": "easy",
+    "rating": 115,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "encoding",
+      "anagram"
+    ],
+    "lessonIds": [
+      "anagram"
+    ],
+    "hint": "a dan z gacha birinchi yo‘q harf.",
+    "analysis": "26 ta chastota yoki boolean massiv.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc187_c",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc187_c",
+    "title": "1-SAT",
+    "url": "https://atcoder.jp/contests/abc187/tasks/abc187_c",
+    "difficulty": "easy",
+    "rating": 137,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "parsing",
+      "anagram",
+      "trie"
+    ],
+    "lessonIds": [
+      "trie"
+    ],
+    "hint": "! prefiksli va prefikssiz tokenlarni alohida saqlang.",
+    "analysis": "Ikki set kesishmasidan bir element yoki satisfiable.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc058_b",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc058_b",
+    "title": "∵∴∵",
+    "url": "https://atcoder.jp/contests/abc058/tasks/abc058_b",
+    "difficulty": "easy",
+    "rating": 155,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "strings"
+    ],
+    "lessonIds": [
+      "strings"
+    ],
+    "hint": "Ikki satr belgilarini navbat bilan yozing.",
+    "analysis": "O satri E dan bitta uzun bo‘lishi mumkin.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc059_b",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc059_b",
+    "title": "Comparison",
+    "url": "https://atcoder.jp/contests/abc059/tasks/abc059_b",
+    "difficulty": "easy",
+    "rating": 158,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "lexsort",
+      "encoding"
+    ],
+    "lessonIds": [
+      "encoding"
+    ],
+    "hint": "Katta butun sonlarni satr sifatida taqqoslang.",
+    "analysis": "Avval uzunlik, teng bo‘lsa leksikografik tartib.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc237_c",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc237_c",
+    "title": "kasaka",
+    "url": "https://atcoder.jp/contests/abc237/tasks/abc237_c",
+    "difficulty": "easy",
+    "rating": 239,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "center",
+      "pal-hash"
+    ],
+    "lessonIds": [
+      "center",
+      "pal-hash"
+    ],
+    "hint": "Chap va o‘ng chekkadagi a lar sonini ajrating.",
+    "analysis": "Chap a lar o‘ngdan ko‘p bo‘lsa imkonsiz; qolgan o‘rta palindrom bo‘lishi shart.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": [
+      "pal-hash"
+    ]
+  },
+  {
+    "id": "ac-abc044_b",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc044_b",
+    "title": "Beautiful Strings",
+    "url": "https://atcoder.jp/contests/abc044/tasks/abc044_b",
+    "difficulty": "easy",
+    "rating": 243,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "anagram",
+      "center"
+    ],
+    "lessonIds": [
+      "center"
+    ],
+    "hint": "Barcha belgilar juft marta uchrashi kerak.",
+    "analysis": "Har chastota mod 2 nol bo‘lsa YES.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc091_b",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc091_b",
+    "title": "Two Colors Card Game",
+    "url": "https://atcoder.jp/contests/abc091/tasks/abc091_b",
+    "difficulty": "easy",
+    "rating": 310,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "anagram",
+      "fastio"
+    ],
+    "lessonIds": [
+      "anagram"
+    ],
+    "hint": "Ko‘k so‘z uchun +1, qizil uchun -1.",
+    "analysis": "Xarita qiymatlari va nol orasidagi maksimum.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc300_b",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc300_b",
+    "title": "Same Map in the RPG World",
+    "url": "https://atcoder.jp/contests/abc300/tasks/abc300_b",
+    "difficulty": "easy",
+    "rating": 350,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "hash-2d",
+      "booth",
+      "naive"
+    ],
+    "lessonIds": [
+      "hash-2d",
+      "booth"
+    ],
+    "hint": "Qator va ustun bo‘yicha barcha siklik siljishlar.",
+    "analysis": "Kichik H,W da har siljish uchun kataklarni mod bilan tekshiring; katta holatda 2D hash.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": [
+      "booth"
+    ]
+  },
+  {
+    "id": "ac-abc098_b",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc098_b",
+    "title": "Cut and Count",
+    "url": "https://atcoder.jp/contests/abc098/tasks/abc098_b",
+    "difficulty": "easy",
+    "rating": 358,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "anagram",
+      "window"
+    ],
+    "lessonIds": [
+      "window"
+    ],
+    "hint": "Har kesimning ikki tomonidagi belgi to‘plamlari.",
+    "analysis": "Kesishma hajmining maksimumini toping, chastotani har kesimda yangilang.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc066_b",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc066_b",
+    "title": "ss",
+    "url": "https://atcoder.jp/contests/abc066/tasks/abc066_b",
+    "difficulty": "easy",
+    "rating": 384,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "runs",
+      "periods",
+      "naive"
+    ],
+    "lessonIds": [
+      "periods"
+    ],
+    "hint": "To‘liq satrdan qisqa juft prefikslarni ko‘ring.",
+    "analysis": "Yarimlari teng eng uzun prefiksni toping.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc199_c",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc199_c",
+    "title": "IPFL",
+    "url": "https://atcoder.jp/contests/abc199/tasks/abc199_c",
+    "difficulty": "easy",
+    "rating": 436,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "strings",
+      "booth",
+      "segment-hash"
+    ],
+    "lessonIds": [
+      "booth",
+      "segment-hash"
+    ],
+    "hint": "Yarimlarni darhol ko‘chirmang.",
+    "analysis": "Flip flag va fizik indeksni mod 2N bilan xaritalang; swap ni joyida bajaring.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": [
+      "booth",
+      "segment-hash"
+    ]
+  },
+  {
+    "id": "ac-abc018_2",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc018_2",
+    "title": "文字列の反転",
+    "url": "https://atcoder.jp/contests/abc018/tasks/abc018_2",
+    "difficulty": "easy",
+    "rating": 469,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "strings",
+      "segment-hash"
+    ],
+    "lessonIds": [
+      "segment-hash"
+    ],
+    "hint": "Har berilgan intervalni teskarilang.",
+    "analysis": "Kichik chegarada list reversal; katta dinamik holatda implicit treap.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": [
+      "segment-hash"
+    ]
+  },
+  {
+    "id": "ac-abc043_b",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc043_b",
+    "title": "Unhappy Hacking (ABC Edit)",
+    "url": "https://atcoder.jp/contests/abc043/tasks/abc043_b",
+    "difficulty": "easy",
+    "rating": 512,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "strings",
+      "brackets"
+    ],
+    "lessonIds": [
+      "brackets"
+    ],
+    "hint": "B belgisi backspace.",
+    "analysis": "Stekda 0/1 qo‘shing, B da mavjud oxirgi belgini olib tashlang.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-agc006_a",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "agc006_a",
+    "title": "Prefix and Suffix",
+    "url": "https://atcoder.jp/contests/agc006/tasks/agc006_a",
+    "difficulty": "easy",
+    "rating": 516,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "prefix",
+      "kmp",
+      "hash-lcp"
+    ],
+    "lessonIds": [
+      "prefix",
+      "kmp",
+      "hash-lcp"
+    ],
+    "hint": "S suffiksi va T prefiksi maksimal ustma-ust tushsin.",
+    "analysis": "Overlap k ni kattadan kichikka tekshiring; n*2-k javob.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": [
+      "kmp",
+      "hash-lcp"
+    ]
+  },
+  {
+    "id": "ac-abc300_c",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc300_c",
+    "title": "Cross",
+    "url": "https://atcoder.jp/contests/abc300/tasks/abc300_c",
+    "difficulty": "easy",
+    "rating": 534,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "hash-2d",
+      "naive"
+    ],
+    "lessonIds": [
+      "hash-2d"
+    ],
+    "hint": "To‘rt diagonal bo‘ylab xoch o‘lchamini tekshiring.",
+    "analysis": "Markazdan to‘rtta diagonal bir vaqtda # bo‘lguncha kengaying.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc019_2",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc019_2",
+    "title": "高橋くんと文字列圧縮",
+    "url": "https://atcoder.jp/contests/abc019/tasks/abc019_2",
+    "difficulty": "easy",
+    "rating": 534,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "runs",
+      "strings"
+    ],
+    "lessonIds": [
+      "runs"
+    ],
+    "hint": "Bir xil ketma-ket belgilarni guruhlang.",
+    "analysis": "Har guruh uchun belgi va uzunlikni birlashtiring.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc017_2",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc017_2",
+    "title": "choku語",
+    "url": "https://atcoder.jp/contests/abc017/tasks/abc017_2",
+    "difficulty": "easy",
+    "rating": 547,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "parsing",
+      "kmp-automaton"
+    ],
+    "lessonIds": [
+      "kmp-automaton"
+    ],
+    "hint": "ch, o, k, u tokenlari.",
+    "analysis": "Chapdan eng yaqin valid tokenni yuting, boshqasida rad eting.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": [
+      "kmp-automaton"
+    ]
+  },
+  {
+    "id": "ac-abc137_c",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc137_c",
+    "title": "Green Bin",
+    "url": "https://atcoder.jp/contests/abc137/tasks/abc137_c",
+    "difficulty": "easy",
+    "rating": 597,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "anagram",
+      "lexsort",
+      "hash"
+    ],
+    "lessonIds": [
+      "hash"
+    ],
+    "hint": "Anagramma imzosini kanonik qiling.",
+    "analysis": "Har so‘zni saralang, avvalgi shu imzolar sonini javobga qo‘shing.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": [
+      "hash"
+    ]
+  },
+  {
+    "id": "ac-abc042_b",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc042_b",
+    "title": "Iroha Loves Strings (ABC Edition)",
+    "url": "https://atcoder.jp/contests/abc042/tasks/abc042_b",
+    "difficulty": "easy",
+    "rating": 616,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "lexsort",
+      "duval"
+    ],
+    "lessonIds": [
+      "duval"
+    ],
+    "hint": "Teng uzunlikli so‘zlarni saralang.",
+    "analysis": "Saralangan so‘zlarni ketma-ket birlashtiring.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": [
+      "duval"
+    ]
+  },
+  {
+    "id": "ac-abc045_b",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc045_b",
+    "title": "Card Game for Three (ABC Edit)",
+    "url": "https://atcoder.jp/contests/abc045/tasks/abc045_b",
+    "difficulty": "easy",
+    "rating": 635,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "strings",
+      "parsing"
+    ],
+    "lessonIds": [
+      "parsing"
+    ],
+    "hint": "Har o‘yinchining joriy indeksini saqlang.",
+    "analysis": "Kimning navbati bo‘lsa uning keyingi harfi navbatni belgilaydi; bo‘sh bo‘lsa g‘olib.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-arc071_a",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "arc071_a",
+    "title": "Dubious Document",
+    "url": "https://atcoder.jp/contests/arc071/tasks/arc071_a",
+    "difficulty": "easy",
+    "rating": 680,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "anagram",
+      "lexsort"
+    ],
+    "lessonIds": [
+      "lexsort"
+    ],
+    "hint": "Har belgining barcha so‘zlardagi minimal chastotasi.",
+    "analysis": "Min chastotalar bo‘yicha alifbo tartibida chiqaring.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-zone2021_d",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "zone2021_d",
+    "title": "Message from Aliens",
+    "url": "https://atcoder.jp/contests/zone2021/tasks/zone2021_d",
+    "difficulty": "easy",
+    "rating": 719,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "strings",
+      "brackets"
+    ],
+    "lessonIds": [
+      "brackets"
+    ],
+    "hint": "R uchun yo‘nalish flag, teng qo‘shnida o‘chirish.",
+    "analysis": "Deque ga tegishli tomondan qo‘shib, teng qo‘shni bo‘lsa pop; oxirida yo‘nalishni hisobga oling.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-arc141_a",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "arc141_a",
+    "title": "Periodic Number",
+    "url": "https://atcoder.jp/contests/arc141/tasks/arc141_a",
+    "difficulty": "easy",
+    "rating": 734,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "periods",
+      "runs",
+      "duval"
+    ],
+    "lessonIds": [
+      "periods",
+      "duval"
+    ],
+    "hint": "Davriy sonning blok uzunligi butun uzunlikni bo‘ladi.",
+    "analysis": "Har bo‘luvchi uchun yetakchi blokni takrorlang; oshib ketsa blokni birga kamaytiring.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": [
+      "duval"
+    ]
+  },
+  {
+    "id": "ac-agc022_a",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "agc022_a",
+    "title": "Diverse Word",
+    "url": "https://atcoder.jp/contests/agc022/tasks/agc022_a",
+    "difficulty": "easy",
+    "rating": 738,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "lexsort",
+      "duval"
+    ],
+    "lessonIds": [
+      "duval"
+    ],
+    "hint": "26 dan kam bo‘lsa eng kichik ishlatilmagan harf.",
+    "analysis": "To‘liq permutatsiyada o‘ngdan kattaroq almashtirish topib suffiksni kesing.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": [
+      "duval"
+    ]
+  },
+  {
+    "id": "ac-abc033_c",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc033_c",
+    "title": "数式の書き換え",
+    "url": "https://atcoder.jp/contests/abc033/tasks/abc033_c",
+    "difficulty": "easy",
+    "rating": 755,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "parsing",
+      "fastio"
+    ],
+    "lessonIds": [
+      "parsing"
+    ],
+    "hint": "Ifoda qo‘shiluvchi termlarga bo‘linadi.",
+    "analysis": "+ bo‘yicha ajratib, 0 ga ko‘paytirilmagan termlar sonini hisoblang.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-digitalarts_1",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "digitalarts_1",
+    "title": "C-Filter",
+    "url": "https://atcoder.jp/contests/digitalarts/tasks/digitalarts_1",
+    "difficulty": "medium",
+    "rating": 808,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "wildcard-regex",
+      "naive",
+      "shift-and"
+    ],
+    "lessonIds": [
+      "shift-and",
+      "wildcard-regex"
+    ],
+    "hint": "Har so‘zga teng uzunlikdagi maskalarni tekshiring.",
+    "analysis": "* istalgan bitta belgiga mos, to‘liq maska mos bo‘lsa so‘zni yulduzlarga aylantiring.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": [
+      "shift-and"
+    ]
+  },
+  {
+    "id": "ac-diverta2019_c",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "diverta2019_c",
+    "title": "AB Substrings",
+    "url": "https://atcoder.jp/contests/diverta2019/tasks/diverta2019_c",
+    "difficulty": "medium",
+    "rating": 922,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "naive",
+      "strings"
+    ],
+    "lessonIds": [
+      "naive"
+    ],
+    "hint": "Ichki AB lar va chegaradagi A/B larni sanang.",
+    "analysis": "Oxiri A va boshi B bo‘lgan toifalarni birlashtirishdan maksimal yangi AB hosil qiling.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-arc065_a",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "arc065_a",
+    "title": "Daydream",
+    "url": "https://atcoder.jp/contests/arc065/tasks/arc065_a",
+    "difficulty": "medium",
+    "rating": 930,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "trie",
+      "aho-dp",
+      "parsing"
+    ],
+    "lessonIds": [
+      "aho-dp"
+    ],
+    "hint": "So‘zlar o‘ngdan bir qiymatli tanlanadi.",
+    "analysis": "dream, dreamer, erase, eraser ni teskari satrda greedy ajrating yoki DP.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": [
+      "aho-dp"
+    ]
+  },
+  {
+    "id": "ac-abc110_c",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc110_c",
+    "title": "String Transformation",
+    "url": "https://atcoder.jp/contests/abc110/tasks/abc110_c",
+    "difficulty": "medium",
+    "rating": 949,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "encoding",
+      "anagram"
+    ],
+    "lessonIds": [
+      "anagram"
+    ],
+    "hint": "Ikki tomonlama bijeksiya kerak.",
+    "analysis": "S va T belgilarining xaritasini ikki tomonga tekshiring.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-code_festival_2017_qualc_c",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "code_festival_2017_qualc_c",
+    "title": "Inserting 'x'",
+    "url": "https://atcoder.jp/contests/code_festival_2017_qualc/tasks/code_festival_2017_qualc_c",
+    "difficulty": "medium",
+    "rating": 975,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "center",
+      "pal-dp",
+      "edit-distance"
+    ],
+    "lessonIds": [
+      "center",
+      "pal-dp",
+      "edit-distance"
+    ],
+    "hint": "Ikki chet farqli bo‘lsa faqat x ni o‘tkazing.",
+    "analysis": "Ikkalasi teng bo‘lsa siljing; bittasi x bo‘lsa qo‘shimcha x sanang; boshqacha imkonsiz.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-agc005_a",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "agc005_a",
+    "title": "STring",
+    "url": "https://atcoder.jp/contests/agc005/tasks/agc005_a",
+    "difficulty": "medium",
+    "rating": 1054,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "brackets",
+      "strings"
+    ],
+    "lessonIds": [
+      "brackets"
+    ],
+    "hint": "ST jufti qavs kabi o‘chiriladi.",
+    "analysis": "T kelganda oldingi S bo‘lsa pop; qolgan uzunlik.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-arc097_a",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "arc097_a",
+    "title": "K-th Substring",
+    "url": "https://atcoder.jp/contests/arc097/tasks/arc097_a",
+    "difficulty": "medium",
+    "rating": 1108,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "suffix-app",
+      "sam-app",
+      "lexsort"
+    ],
+    "lessonIds": [
+      "sam-app",
+      "suffix-app"
+    ],
+    "hint": "K kichik bo‘lgani uchun uzunlik K dan oshmagan bo‘laklarni oling.",
+    "analysis": "Set ga yig‘ib saralang; katta K da SA/SAM bloklari kerak.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": [
+      "sam-app"
+    ]
+  },
+  {
+    "id": "ac-agc048_a",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "agc048_a",
+    "title": "atcoder < S",
+    "url": "https://atcoder.jp/contests/agc048/tasks/agc048_a",
+    "difficulty": "medium",
+    "rating": 1187,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "lexsort",
+      "strings"
+    ],
+    "lessonIds": [
+      "lexsort"
+    ],
+    "hint": "S ni atcoder dan leksikografik katta qilish.",
+    "analysis": "Eng chap taqqoslashni yutadigan belgini minimal swap bilan kerakli pozitsiyaga olib keling.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc353_e",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc353_e",
+    "title": "Yet Another Sigma Problem",
+    "url": "https://atcoder.jp/contests/abc353/tasks/abc353_e",
+    "difficulty": "medium",
+    "rating": 1217,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "trie",
+      "kasai",
+      "hash-lcp"
+    ],
+    "lessonIds": [
+      "hash-lcp",
+      "kasai"
+    ],
+    "hint": "Har juft so‘zning LCP si umumiy prefiks tugunlarida hisoblanadi.",
+    "analysis": "Trie tugunlari uchun cnt*(cnt-1)/2 ni yig‘ing.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": [
+      "hash-lcp",
+      "kasai"
+    ]
+  },
+  {
+    "id": "ac-abc242_e",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc242_e",
+    "title": "(∀x∀)",
+    "url": "https://atcoder.jp/contests/abc242/tasks/abc242_e",
+    "difficulty": "medium",
+    "rating": 1365,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "center",
+      "pal-dp"
+    ],
+    "lessonIds": [
+      "center",
+      "pal-dp"
+    ],
+    "hint": "Palindrom birinchi yarim bilan aniqlanadi.",
+    "analysis": "Birinchi yarimning 26 lik qiymati va aynan akslantirilgan nomzod S dan oshmasligini tekshiring.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-arc059_b",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "arc059_b",
+    "title": "Unbalanced",
+    "url": "https://atcoder.jp/contests/arc059/tasks/arc059_b",
+    "difficulty": "medium",
+    "rating": 1374,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "anagram",
+      "window"
+    ],
+    "lessonIds": [
+      "window"
+    ],
+    "hint": "Ko‘pchilik belgili interval mavjud bo‘lsa uzunligi 2 yoki 3 bo‘lgan guvoh mavjud.",
+    "analysis": "s[i]==s[i+1] yoki s[i]==s[i+2] ni tekshiring.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc403_e",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc403_e",
+    "title": "Forbidden Prefix",
+    "url": "https://atcoder.jp/contests/abc403/tasks/abc403_e",
+    "difficulty": "medium",
+    "rating": 1447,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "trie",
+      "aho-dp"
+    ],
+    "lessonIds": [
+      "trie",
+      "aho-dp"
+    ],
+    "hint": "Taqiqlovchi prefiks Trie da avlodlarni qoplaydi.",
+    "analysis": "Ikki turdagi so‘zlarni Trie da terminal va qoplanish hisoblagichlari bilan yuriting.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": [
+      "aho-dp"
+    ]
+  },
+  {
+    "id": "ac-abc141_e",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc141_e",
+    "title": "Who Says a Pun?",
+    "url": "https://atcoder.jp/contests/abc141/tasks/abc141_e",
+    "difficulty": "medium",
+    "rating": 1459,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "hash-lcp",
+      "kasai",
+      "suffix-app",
+      "sam-app"
+    ],
+    "lessonIds": [
+      "hash-lcp",
+      "sam-app",
+      "kasai",
+      "suffix-app"
+    ],
+    "hint": "Ustma-ust tushmaydigan ikki teng bo‘lak uzunligini toping.",
+    "analysis": "Har i,j uchun min(LCP(i,j),j-i) maksimumi; hash+binary search ham mumkin.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": [
+      "sam-app",
+      "kasai"
+    ]
+  },
+  {
+    "id": "ac-abc284_f",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc284_f",
+    "title": "ABCBAC",
+    "url": "https://atcoder.jp/contests/abc284/tasks/abc284_f",
+    "difficulty": "medium",
+    "rating": 1575,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "hash",
+      "hash-lcp",
+      "zfunc",
+      "pal-hash"
+    ],
+    "lessonIds": [
+      "hash",
+      "pal-hash"
+    ],
+    "hint": "Har kesimda qolgan satr va olib tashlangan teskari bo‘lak tengmi?",
+    "analysis": "Rolling hash yoki Z orqali ikki bo‘lak tengligini tez tekshiring.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": [
+      "pal-hash"
+    ]
+  },
+  {
+    "id": "ac-abc362_g",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc362_g",
+    "title": "Count Substring Query",
+    "url": "https://atcoder.jp/contests/abc362/tasks/abc362_g",
+    "difficulty": "hard",
+    "rating": 1625,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "suffix-array",
+      "suffix-tree",
+      "aho-corasick",
+      "sam",
+      "hash-lcp"
+    ],
+    "lessonIds": [
+      "sam",
+      "suffix-array",
+      "suffix-tree"
+    ],
+    "hint": "SA da namuna prefiksli suffikslar bitta interval.",
+    "analysis": "Ikki binary search yoki AC bilan har namuna uchrash sonini hisoblang.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": [
+      "sam",
+      "suffix-tree"
+    ]
+  },
+  {
+    "id": "ac-abc331_f",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc331_f",
+    "title": "Palindrome Query",
+    "url": "https://atcoder.jp/contests/abc331/tasks/abc331_f",
+    "difficulty": "hard",
+    "rating": 1666,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "segment-hash",
+      "pal-hash"
+    ],
+    "lessonIds": [
+      "pal-hash",
+      "segment-hash"
+    ],
+    "hint": "Yangilashda oldinga va teskari hashlarni saqlang.",
+    "analysis": "Segment daraxtida tartibli merge bilan interval ikki hashini solishtiring.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": [
+      "pal-hash"
+    ]
+  },
+  {
+    "id": "ac-abc377_g",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc377_g",
+    "title": "Edit to Match",
+    "url": "https://atcoder.jp/contests/abc377/tasks/abc377_g",
+    "difficulty": "hard",
+    "rating": 1782,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "trie",
+      "edit-distance",
+      "hash-lcp"
+    ],
+    "lessonIds": [
+      "hash-lcp",
+      "edit-distance"
+    ],
+    "hint": "Tahrir narxi umumiy prefiks uzunligiga bog‘liq.",
+    "analysis": "Trie da har prefiks uchun eng qisqa oldingi so‘z uzunligi, minimum xarajatni toping.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": [
+      "hash-lcp"
+    ]
+  },
+  {
+    "id": "ac-agc047_b",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "agc047_b",
+    "title": "First Second",
+    "url": "https://atcoder.jp/contests/agc047/tasks/agc047_b",
+    "difficulty": "hard",
+    "rating": 1871,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "trie",
+      "hash",
+      "anagram"
+    ],
+    "lessonIds": [
+      "hash"
+    ],
+    "hint": "So‘zning teskari prefiksi va birinchi harf imkoniyatlarini ajrating.",
+    "analysis": "Teskari Trie yoki hash va harflar to‘plami bilan mos juftlarni sanashni ko‘ring.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": [
+      "hash"
+    ]
+  },
+  {
+    "id": "ac-abc343_g",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc343_g",
+    "title": "Compress Strings",
+    "url": "https://atcoder.jp/contests/abc343/tasks/abc343_g",
+    "difficulty": "hard",
+    "rating": 2114,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "prefix",
+      "kmp",
+      "hash-lcp",
+      "lcs"
+    ],
+    "lessonIds": [
+      "prefix",
+      "hash-lcp"
+    ],
+    "hint": "Ichki so‘zlarni olib tashlab overlap ni hisoblang.",
+    "analysis": "Qolgan so‘zlar uchun bitmask DP va maksimal suffiks-prefiks mosliklari.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": [
+      "hash-lcp"
+    ]
+  },
+  {
+    "id": "ac-abc213_f",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc213_f",
+    "title": "Common Prefixes",
+    "url": "https://atcoder.jp/contests/abc213/tasks/abc213_f",
+    "difficulty": "hard",
+    "rating": 2215,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "suffix-array",
+      "kasai",
+      "suffix-app"
+    ],
+    "lessonIds": [
+      "suffix-array",
+      "kasai",
+      "suffix-app"
+    ],
+    "hint": "LCP interval minimumlari yig‘indisi.",
+    "analysis": "SA+LCP; monoton stek orqali har suffiksning boshqalar bilan LCP yig‘indisini hisoblang.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": [
+      "kasai"
+    ]
+  },
+  {
+    "id": "ac-abc272_f",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc272_f",
+    "title": "Two Strings",
+    "url": "https://atcoder.jp/contests/abc272/tasks/abc272_f",
+    "difficulty": "hard",
+    "rating": 2238,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "suffix-array",
+      "booth",
+      "duval",
+      "kasai"
+    ],
+    "lessonIds": [
+      "suffix-array",
+      "kasai"
+    ],
+    "hint": "Ikki satrning rotatsiyalarini umumiy tartibda solishtiring.",
+    "analysis": "S+S va T+T uchun SA yoki LCP; birinchi n uzunlik teng holatlarini hisobga oling.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": [
+      "kasai"
+    ]
+  },
+  {
+    "id": "ac-abc150_f",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc150_f",
+    "title": "Xor Shift",
+    "url": "https://atcoder.jp/contests/abc150/tasks/abc150_f",
+    "difficulty": "hard",
+    "rating": 2281,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "kmp",
+      "zfunc",
+      "booth",
+      "periods"
+    ],
+    "lessonIds": [
+      "zfunc"
+    ],
+    "hint": "Qo‘shni XOR lar global XOR ni bekor qiladi.",
+    "analysis": "Siklik differensial massivlarda KMP; mos shift uchun x ni bir juftdan toping.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": [
+      "zfunc"
+    ]
+  },
+  {
+    "id": "ac-panasonic2020_e",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "panasonic2020_e",
+    "title": "Three Substrings",
+    "url": "https://atcoder.jp/contests/panasonic2020/tasks/panasonic2020_e",
+    "difficulty": "hard",
+    "rating": 2309,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "wildcard-regex",
+      "naive",
+      "shift-and"
+    ],
+    "lessonIds": [
+      "shift-and",
+      "wildcard-regex"
+    ],
+    "hint": "Har ikki satrning nisbiy siljish mosligini oldindan toping.",
+    "analysis": "Uchta bo‘lak uchun ikki offsetni tekshiring, ? barcha harflarga mos.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": [
+      "shift-and"
+    ]
+  },
+  {
+    "id": "ac-abc268_g",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc268_g",
+    "title": "Random Student ID",
+    "url": "https://atcoder.jp/contests/abc268/tasks/abc268_g",
+    "difficulty": "hard",
+    "rating": 2311,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "trie",
+      "lexsort"
+    ],
+    "lessonIds": [
+      "trie"
+    ],
+    "hint": "Prefiks va birinchi farq ehtimollarini ajrating.",
+    "analysis": "Trie orqali ajdod/avlod va prefiksga bog‘liq juftlarni sanashni ko‘ring.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc135_f",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc135_f",
+    "title": "Strings of Eternity",
+    "url": "https://atcoder.jp/contests/abc135/tasks/abc135_f",
+    "difficulty": "hard",
+    "rating": 2388,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "kmp",
+      "zfunc",
+      "periods",
+      "kmp-automaton"
+    ],
+    "lessonIds": [
+      "zfunc"
+    ],
+    "hint": "S ning siklik nusxalarida T mosliklarini toping.",
+    "analysis": "Har mos boshlanishdan len(T) ga siljish grafi; sikl bo‘lsa cheksiz, aks holda maksimal yo‘l.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": [
+      "zfunc"
+    ]
+  },
+  {
+    "id": "ac-arc055_c",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "arc055_c",
+    "title": "ABCAC",
+    "url": "https://atcoder.jp/contests/arc055/tasks/arc055_c",
+    "difficulty": "hard",
+    "rating": 2392,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "zfunc",
+      "hash-lcp",
+      "runs"
+    ],
+    "lessonIds": [
+      "zfunc",
+      "hash-lcp"
+    ],
+    "hint": "Prefiks va suffiksdagi takroriy uzunliklarni ajrating.",
+    "analysis": "Z ni asl va teskari satrda qo‘llab, kesimlarning ruxsat chegaralarini hisoblang.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": [
+      "hash-lcp"
+    ]
+  },
+  {
+    "id": "ac-arc050_d",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "arc050_d",
+    "title": "Suffix Concat",
+    "url": "https://atcoder.jp/contests/arc050/tasks/arc050_d",
+    "difficulty": "hard",
+    "rating": 2487,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "suffix-array",
+      "duval",
+      "kasai"
+    ],
+    "lessonIds": [
+      "suffix-array",
+      "kasai",
+      "duval"
+    ],
+    "hint": "Suffikslar qo‘shilgandagi tartibni tez solishtiring.",
+    "analysis": "a+b va b+a taqqoslashini LCP orqali qismlarga ajratish yo‘nalishini ko‘ring.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": [
+      "kasai",
+      "duval"
+    ]
+  },
+  {
+    "id": "ac-abc268_h",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc268_h",
+    "title": "Taboo",
+    "url": "https://atcoder.jp/contests/abc268/tasks/abc268_h",
+    "difficulty": "hard",
+    "rating": 2560,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "aho-corasick",
+      "aho-dp",
+      "trie"
+    ],
+    "lessonIds": [
+      "aho-corasick",
+      "aho-dp"
+    ],
+    "hint": "Taqiqlangan so‘zlar tugaydigan pozitsiyalarni toping.",
+    "analysis": "AC chiqishlari va DP/greedy bilan talab qilingan kesimlarni tanlashni ko‘ring.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": [
+      "aho-dp"
+    ]
+  },
+  {
+    "id": "ac-arc060_d",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "arc060_d",
+    "title": "Best Representation",
+    "url": "https://atcoder.jp/contests/arc060/tasks/arc060_d",
+    "difficulty": "hard",
+    "rating": 2804,
+    "difficultyOrigin": "estimated",
+    "candidateLessons": [
+      "periods",
+      "duval",
+      "runs"
+    ],
+    "lessonIds": [
+      "periods",
+      "duval"
+    ],
+    "hint": "Satr primitive emasligini chegaralar orqali tekshiring.",
+    "analysis": "Prefiks/suffikslarning davriyligini hisoblab primitive bo‘laklarga bo‘lishni tahlil qiling.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": [
+      "duval"
+    ]
+  },
+  {
+    "id": "ac-abc150_b",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc150_b",
+    "title": "Count ABC",
+    "url": "https://atcoder.jp/contests/abc150/tasks/abc150_b",
+    "difficulty": "medium",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "naive",
+      "kmp",
+      "zfunc"
+    ],
+    "lessonIds": [
+      "kmp",
+      "zfunc"
+    ],
+    "hint": "Har uzunligi 3 oynada ABC ni tekshiring.",
+    "analysis": "To‘g‘ridan-to‘g‘ri uchta belgi taqqoslash; O(n).",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": [
+      "kmp",
+      "zfunc"
+    ]
+  },
+  {
+    "id": "ac-abc306_a",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc306_a",
+    "title": "Echo",
+    "url": "https://atcoder.jp/contests/abc306/tasks/abc306_a",
+    "difficulty": "medium",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "strings",
+      "fastio"
+    ],
+    "lessonIds": [
+      "fastio"
+    ],
+    "hint": "Har belgini ikki marta chiqaring.",
+    "analysis": "List join yoki StringBuilder yordamida O(n).",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-abc304_a",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc304_a",
+    "title": "First Player",
+    "url": "https://atcoder.jp/contests/abc304/tasks/abc304_a",
+    "difficulty": "medium",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "booth",
+      "fastio"
+    ],
+    "lessonIds": [
+      "booth"
+    ],
+    "hint": "Eng kichik yoshdagi indeksdan siklik yuring.",
+    "analysis": "Boshlang‘ich indeksni topib n ta ismni mod n bilan chiqaring.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "ac-practice2_i",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "practice2_i",
+    "title": "Number of Substrings",
+    "url": "https://atcoder.jp/contests/practice2/tasks/practice2_i",
+    "difficulty": "medium",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "suffix-array",
+      "kasai",
+      "suffix-tree",
+      "sam",
+      "sam-app"
+    ],
+    "lessonIds": [
+      "sam",
+      "sam-app",
+      "suffix-array",
+      "suffix-tree"
+    ],
+    "hint": "n(n+1)/2 dan LCP yig‘indisini ayiring.",
+    "analysis": "SA+Kasai yoki SAM holatlaridagi len-link farqlari.",
+    "analysisType": "guide",
+    "verification": "catalog-index",
+    "sources": [
+      "https://atcoder-tags.herokuapp.com/tag_search/String"
+    ],
+    "relatedPractice": [
+      "sam",
+      "sam-app",
+      "suffix-tree"
+    ]
+  },
+  {
+    "id": "ac-abc054_b",
+    "source": "ac",
+    "sourceName": "AtCoder",
+    "externalId": "abc054_b",
+    "title": "Template Matching",
+    "url": "https://atcoder.jp/contests/abc054/tasks/abc054_b",
+    "difficulty": "medium",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "hash-2d",
+      "naive"
+    ],
+    "lessonIds": [
+      "naive",
+      "hash-2d"
+    ],
+    "hint": "Har mumkin bo‘lgan yuqori chap burchakdan shablonni tekshiring.",
+    "analysis": "Kichik N uchun katakma-katak taqqoslash yetarli; 2D rolling hash bilan tezlashtirish va aniq tasdiqlash ham mumkin.",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://atcoder.jp/contests/abc054/tasks/abc054_b"
+    ],
+    "relatedPractice": []
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "subseq-automaton-1",
+    "question": "v holati nimani bildiradi?",
+    "options": [
+      "Keyingi ruxsat etilgan indeks",
+      "Oxirgi tanlangan indeks",
+      "Namuna uzunligi",
+      "Suffiks ranki"
+    ],
+    "correct": 0,
+    "explanation": "Tanlangan i dan so‘ng v=i+1 bo‘ladi."
+  },
+  {
+    "id": "subseq-automaton-2",
+    "question": "go[n][c] qiymati?",
+    "options": [
+      "n",
+      "0",
+      "1",
+      "−1"
+    ],
+    "correct": 3,
+    "explanation": "Oxirgi belgidan keyin yangi harf topilmaydi."
+  },
+  {
+    "id": "subseq-automaton-3",
+    "question": "go qatori qaysi yo‘nalishda quriladi?",
+    "options": [
+      "Tasodifiy",
+      "BFS bilan",
+      "O‘ngdan chapga",
+      "Chapdan o‘ngga"
+    ],
+    "correct": 2,
+    "explanation": "v+1 qatoridan nusxa olinadi."
+  },
+  {
+    "id": "subseq-automaton-4",
+    "question": "abcabc va acb so‘rovida tanlangan indekslar?",
+    "options": [
+      "1,2,3",
+      "0,2,4",
+      "0,1,2",
+      "3,2,1"
+    ],
+    "correct": 1,
+    "explanation": "Eng erta a=0, c=2, keyingi b=4."
+  },
+  {
+    "id": "subseq-automaton-5",
+    "question": "Namuna aynan v=n holatida tugasa?",
+    "options": [
+      "YES",
+      "NO",
+      "Overflow",
+      "Qayta boshlash"
+    ],
+    "correct": 0,
+    "explanation": "Oxirgi harf tanlangan va boshqa belgi kerak emas."
+  },
+  {
+    "id": "subseq-automaton-6",
+    "question": "Bo‘sh namuna qabul qilinadimi?",
+    "options": [
+      "Yo‘q",
+      "Faqat S bo‘sh bo‘lsa",
+      "Faqat n juft bo‘lsa",
+      "Ha"
+    ],
+    "correct": 3,
+    "explanation": "Bo‘sh tanlov har doim yaroqli."
+  },
+  {
+    "id": "subseq-automaton-7",
+    "question": "Zich jadval xotirasi?",
+    "options": [
+      "O(1)",
+      "O(log n)",
+      "O((n+1)σ)",
+      "O(n²) doim"
+    ],
+    "correct": 2,
+    "explanation": "Har indeks uchun σ o‘tish saqlanadi."
+  },
+  {
+    "id": "subseq-automaton-8",
+    "question": "Siyrak variantda v uchun qaysi qidiruv?",
+    "options": [
+      "Faqat birinchi element",
+      "lower_bound(v)",
+      "lower_bound(v+1) har doim",
+      "Eng katta indeks"
+    ],
+    "correct": 1,
+    "explanation": "v ning o‘zi ham ruxsat etilgan indeks."
+  },
+  {
+    "id": "subseq-automaton-9",
+    "question": "O‘tishlar qanday xususiyatga ega?",
+    "options": [
+      "Holatni qat’iy oshiradi",
+      "Holatni kamaytiradi",
+      "Doim nolga qaytaradi",
+      "Sikl majburiy"
+    ],
+    "correct": 0,
+    "explanation": "i≥v bo‘lsa i+1>v, shuning uchun DAG."
+  },
+  {
+    "id": "subseq-automaton-10",
+    "question": "k-chi noyob davom bloklari uchun modul ishlatish mumkinmi?",
+    "options": [
+      "Ha, har doim",
+      "Faqat k juft bo‘lsa",
+      "Faqat alifbo 26 bo‘lsa",
+      "Yo‘q, k gacha to‘yingan sanash kerak"
+    ],
+    "correct": 3,
+    "explanation": "Modular qoldiq haqiqiy blok hajmini buzib, noto‘g‘ri tashlab o‘tishga olib keladi."
+  }
+]

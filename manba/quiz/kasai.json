@@ -1,0 +1,122 @@
+[
+  {
+    "id": "kasai-1",
+    "question": "Keyingi qo‘shni konvensiyasida LCP uzunligi?",
+    "options": [
+      "n−1 (n musbat)",
+      "n+1",
+      "n²",
+      "2n"
+    ],
+    "correct": 0,
+    "explanation": "n ta suffiks orasida n−1 qo‘shni juft mavjud."
+  },
+  {
+    "id": "kasai-2",
+    "question": "banana uchun LCP massivi?",
+    "options": [
+      "5 3 1 0 4 2",
+      "3 3 3 3 3",
+      "1 3 0 0 2",
+      "0 1 3 0 0 2"
+    ],
+    "correct": 2,
+    "explanation": "Bu darsda LCP[r] keyingi suffiks bilan hisoblanadi."
+  },
+  {
+    "id": "kasai-3",
+    "question": "Kasai i indeksini qaysi tartibda ko‘radi?",
+    "options": [
+      "Asl satr tartibida",
+      "Tasodifiy",
+      "Faqat SA tartibida",
+      "Teskari rank qiymati bo‘yicha"
+    ],
+    "correct": 0,
+    "explanation": "Birinchi belgini tashlash g‘oyasi i dan i+1 ga o‘tishda ishlaydi."
+  },
+  {
+    "id": "kasai-4",
+    "question": "h keyingi qadamda kamida qanday qiymat?",
+    "options": [
+      "2h",
+      "max(0,h−1)",
+      "h+1",
+      "n−h"
+    ],
+    "correct": 1,
+    "explanation": "Eski mos prefiksning birinchi belgisi tashlanadi; qolgan moslik saqlanadi."
+  },
+  {
+    "id": "kasai-5",
+    "question": "ranklar a<b bo‘lsa LCP so‘rovi?",
+    "options": [
+      "sum(LCP[a:b])",
+      "LCP[b]",
+      "max(LCP[a:b])",
+      "min(LCP[a:b])"
+    ],
+    "correct": 3,
+    "explanation": "Intervaldagi barcha qo‘shnilar umumiy prefiks uzunligini chegaralaydi."
+  },
+  {
+    "id": "kasai-6",
+    "question": "i=j bo‘lsa javob?",
+    "options": [
+      "0",
+      "n+i",
+      "rank[i]",
+      "n−i"
+    ],
+    "correct": 3,
+    "explanation": "Suffiks o‘zi bilan butun uzunligicha teng."
+  },
+  {
+    "id": "kasai-7",
+    "question": "Sparse Table uchun tayyorgarlik xotirasi?",
+    "options": [
+      "O(n log n)",
+      "O(1)",
+      "O(n² log n)",
+      "O(log n)"
+    ],
+    "correct": 0,
+    "explanation": "Har ikki darajali blok uzunligi uchun alohida qatlam saqlanadi."
+  },
+  {
+    "id": "kasai-8",
+    "question": "RMQ ikki ustma-ust blokdan foydalanishi nega mumkin?",
+    "options": [
+      "min idempotent",
+      "Yig‘indi nol",
+      "Ranklar noyob",
+      "Hash kolliziyasiz"
+    ],
+    "correct": 0,
+    "explanation": "min(x,x)=x, ustma-ust qism natijani o‘zgartirmaydi."
+  },
+  {
+    "id": "kasai-9",
+    "question": "banana da 1 va 3 suffikslari LCP si?",
+    "options": [
+      "3",
+      "1",
+      "0",
+      "5"
+    ],
+    "correct": 0,
+    "explanation": "anana va ana uch belgida mos."
+  },
+  {
+    "id": "kasai-10",
+    "question": "SA tayyor bo‘lsa Kasai vaqti?",
+    "options": [
+      "O(n log² n)",
+      "O(n²)",
+      "O(1)",
+      "O(n)"
+    ],
+    "correct": 3,
+    "explanation": "h ning jami ortish va kamayishlari chiziqli chegaralangan."
+  }
+]

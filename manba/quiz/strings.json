@@ -1,0 +1,122 @@
+[
+  {
+    "id": "strings-1",
+    "question": "Java String va Python str qanday obyekt?",
+    "options": [
+      "O‘zgarmas",
+      "Har doim o‘zgaruvchan",
+      "Stek",
+      "Navbat"
+    ],
+    "correct": 0,
+    "explanation": "Indeksdagi belgini joyida almashtirib bo‘lmaydi; yangi satr yoki massiv kerak."
+  },
+  {
+    "id": "strings-2",
+    "question": "Python da n belgi yig‘ish uchun ishonchli usul?",
+    "options": [
+      "list.append va join",
+      "Har qadamda ro‘yxat + [c]",
+      "Har qadamda boshiga qo‘shish",
+      "Har qadamda s[1:]"
+    ],
+    "correct": 0,
+    "explanation": "append amortizatsiyalangan O(1), yakuniy join O(n). Takroriy nusxalar yo‘q."
+  },
+  {
+    "id": "strings-3",
+    "question": "Java String qiymatini taqqoslash usuli?",
+    "options": [
+      "equals",
+      "== doim",
+      "length",
+      "hashCode tengligi"
+    ],
+    "correct": 0,
+    "explanation": "equals mazmunni tekshiradi; == havolalarni, hash esa kolliziyaga ega bo‘lishi mumkin."
+  },
+  {
+    "id": "strings-4",
+    "question": "[l,r) interval uzunligi?",
+    "options": [
+      "r-l",
+      "r-l+1",
+      "l+r",
+      "r+1"
+    ],
+    "correct": 0,
+    "explanation": "Yarim ochiq intervalda r kirmaydi. Masalan [1,4) uchta belgi."
+  },
+  {
+    "id": "strings-5",
+    "question": "abcdefg satrining [1,6) intervali teskari qilinsa?",
+    "options": [
+      "afedcbg",
+      "gfedcba",
+      "afdc ebg",
+      "abcdefg"
+    ],
+    "correct": 0,
+    "explanation": "bcdef teskari fedcb bo‘ladi; tashqi a va g saqlanadi."
+  },
+  {
+    "id": "strings-6",
+    "question": "Python list.pop(0) narxi odatda?",
+    "options": [
+      "O(n)",
+      "O(1)",
+      "O(log n)",
+      "O(n²)"
+    ],
+    "correct": 0,
+    "explanation": "Bosh element o‘chsa qolgan havolalar chapga siljiydi."
+  },
+  {
+    "id": "strings-7",
+    "question": "N ta bir belgilik qo‘shishning umumiy nusxa xavfi?",
+    "options": [
+      "O(n²)",
+      "O(log n)",
+      "O(1)",
+      "O(n log n)"
+    ],
+    "correct": 0,
+    "explanation": "Har yangi satr oldingi prefiksni ko‘chirishi mumkin; 1+...+n kvadratik."
+  },
+  {
+    "id": "strings-8",
+    "question": "Bo‘sh [l,l) intervalda nechta swap kerak?",
+    "options": [
+      "0",
+      "1",
+      "l",
+      "2"
+    ],
+    "correct": 0,
+    "explanation": "Ichki R=l-1 bo‘ladi; L<R sharti boshidan yolg‘on."
+  },
+  {
+    "id": "strings-9",
+    "question": "Qism ketma-ketlikka misol qaysi? abcde uchun.",
+    "options": [
+      "ace",
+      "eca",
+      "xyz",
+      "edc"
+    ],
+    "correct": 0,
+    "explanation": "ace da indekslar ortib boradi, belgilar yonma-yon bo‘lishi shart emas."
+  },
+  {
+    "id": "strings-10",
+    "question": "StringBuilder.toString() har iteratsiyada ishlatilsa nima bo‘lishi mumkin?",
+    "options": [
+      "Nusxalar tufayli kvadratik xarajat",
+      "Har doim O(1)",
+      "String o‘zgaruvchan bo‘ladi",
+      "Alifbo qisqaradi"
+    ],
+    "correct": 0,
+    "explanation": "toString natija uzunligiga bog‘liq ish qiladi. Uni yakunda bir marta chaqirish foydali."
+  }
+]

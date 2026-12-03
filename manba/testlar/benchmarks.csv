@@ -1,0 +1,49 @@
+﻿id,mavzu,benchmark_o‘lchami,python_ms,java_ms,natija_mos
+encoding,Belgilar va Unicode,100000 belgi,11.109,21.273,True
+strings,Satr va StringBuilder,200000 belgi,6.588,3.301,True
+fastio,Tez kiritish va chiqarish,"100000 satr, har biri 20 belgi",29.918,7.683,True
+lexsort,Leksikografik saralash,"50000 satr, uzunligi 20",19.986,44.367,True
+window,Ikki ko‘rsatkich: takrorsiz eng uzun qism satr,200000 belgi,24.235,11.835,True
+anagram,Prefiks sanash: anagramma oynalari,"200000 matn, 1000 namuna",38.437,18.258,True
+brackets,Qavslar ketma-ketligi,200000 belgi,8.005,16.408,True
+naive,Sodda qidiruv,"5000 matn, 1000 namuna (eng yomon)",258.189,38.658,True
+prefix,Prefiks funksiya,200000 belgi,39.244,22.753,True
+kmp,KMP qidiruvi,"200000 matn, 1000 namuna",29.284,12.987,True
+kmp-automaton,KMP avtomati,"200000 matn, 10000 namuna",52.433,5.886,True
+zfunc,Z-funksiya,200000 belgi,74.17,44.081,True
+periods,Satr davrlari,200000 belgi,83.469,51.682,True
+rabin-karp,Rabin–Karp,"100000 matn, 1000 namuna",117.943,9.176,True
+hash,Polinomial hash: ikki modul,"100000 belgi, 50000 so‘rov",57.014,58.275,True
+hash-lcp,Hash va binary search: LCP,"100000 belgi, 10000 so‘rov",373.841,23.755,True
+shift-and,Shift-And,"200000 matn, 63 namuna",31.768,6.733,True
+hash-2d,Ikki o‘lchamli hash,"400×400 matritsa, 20×20 namuna",75.773,19.919,True
+center,Markazdan kengaytirish,"2000 belgi, hammasi a",196.668,18.443,True
+manacher,Manacher,"200000 belgi, hammasi a",249.836,11.346,True
+eertree,Palindromik daraxt (Eertree),100000 belgi,52.949,24.418,True
+pal-dp,Palindrom DP: eng uzun palindromik qism ketma-ketlik,2000 belgi,174.025,23.897,True
+pal-hash,Hash orqali palindrom so‘rovlari,"100000 belgi, 50000 so‘rov",216.588,38.863,True
+trie,Trie: prefiks bo‘yicha sanash,"30000 so‘z va 30000 so‘rov, uzunlik 10",120.037,58.944,True
+trie-game,Trie ustida o‘yin DP,"30000 so‘z, uzunlik 10",142.413,81.42,True
+aho-corasick,Aho–Corasick: har namunaning moslik soni,"100000 matn, 10000 namuna, uzunlik 8",212.865,40.718,True
+aho-dp,Aho–Corasick ustida DP,"n=500, 100 namuna, uzunlik 10",34.021,6.449,True
+sam,Suffiks avtomat qurish: turli qism satrlar,100000 belgi,168.315,69.006,True
+sam-lcs,Suffiks avtomat: eng uzun umumiy qism satr,100000+100000 belgi,172.238,79.473,True
+suffix-array,Suffiks massiv: ikkilantirish,100000 belgi,235.144,123.777,True
+suffix-radix,Suffiks massiv: counting sort bilan ikkilantirish,100000 belgi,297.353,117.553,True
+kasai,Kasai va Sparse Table: suffiks LCP so‘rovlari,"50000 belgi, 50000 so‘rov",203.375,131.202,True
+suffix-app,Suffiks massiv: turli qism satrlar,100000 belgi,285.877,134.608,True
+booth,Booth: minimal siklik siljish,200000 belgi,19.372,5.782,True
+duval,Duval: Lyndon faktorizatsiyasi,200000 belgi,18.629,9.069,True
+runs-basic,Davrlar va takrorlanishlar: kvadrat qism satrlar,2000 belgi,537.937,46.277,True
+lcs,LCS va yo‘lni tiklash,1500×1500,295.595,46.516,True
+edit-distance,Edit distance: ikki qatorli DP,2000×2000,541.082,121.048,True
+distinct-subseq,Turli qism ketma-ketliklar soni,200000 belgi,19.78,10.52,True
+wildcard,Wildcard DP,1500×1500,142.282,31.424,True
+regex-dp,Regex DP: nuqta va yulduz,1500×1500,146.286,30.141,True
+subseq-automaton,Qism ketma-ketlik avtomati,"50000 belgi, 10000 namuna, uzunlik 20",61.889,67.478,True
+segment-hash,Segment daraxtida dinamik palindrom hash,"50000 belgi, 20000 so‘rov",217.0,100.584,True
+mo,Satrlarda Mo algoritmi: turli belgilar soni,"50000 belgi, 20000 so‘rov",1161.16,88.537,True
+parsing,Rekursiv tushish: arifmetik ifoda,"100000 belgi, qavs chuqurligi ≤100",13.245,2.397,True
+z-search,Z-funksiya orqali qidirish,"200000 matn, 1000 namuna",84.605,18.509,True
+ntt-wildcard,Joker belgili moslashtirish: NTT (FFT ning modular varianti),"20000 matn, 5000 namuna",521.639,20.427,True
+suffix-tree,Siqilgan suffiks daraxti: SA va LCP orqali,100000 belgi,337.188,172.841,True

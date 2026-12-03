@@ -1,0 +1,142 @@
+[
+  {
+    "id": "naive",
+    "frames": 148,
+    "ms": 3.91,
+    "bytes": 60150,
+    "sampleQuestions": 3
+  },
+  {
+    "id": "prefix",
+    "frames": 73,
+    "ms": 2.7,
+    "bytes": 32547,
+    "sampleQuestions": 6
+  },
+  {
+    "id": "kmp",
+    "frames": 44,
+    "ms": 0.81,
+    "bytes": 26775,
+    "sampleQuestions": 9
+  },
+  {
+    "id": "kmp-automaton",
+    "frames": 68,
+    "ms": 1.48,
+    "bytes": 37962,
+    "sampleQuestions": 7
+  },
+  {
+    "id": "zfunc",
+    "frames": 105,
+    "ms": 2.12,
+    "bytes": 47934,
+    "sampleQuestions": 11
+  },
+  {
+    "id": "hash",
+    "frames": 21,
+    "ms": 0.85,
+    "bytes": 10536,
+    "sampleQuestions": 5
+  },
+  {
+    "id": "rabin-karp",
+    "frames": 20,
+    "ms": 0.32,
+    "bytes": 8031,
+    "sampleQuestions": 5
+  },
+  {
+    "id": "shift-and",
+    "frames": 44,
+    "ms": 1.46,
+    "bytes": 26011,
+    "sampleQuestions": 7
+  },
+  {
+    "id": "trie",
+    "frames": 24,
+    "ms": 1.21,
+    "bytes": 12229,
+    "sampleQuestions": 2
+  },
+  {
+    "id": "aho-corasick",
+    "frames": 118,
+    "ms": 4.77,
+    "bytes": 143446,
+    "sampleQuestions": 8
+  },
+  {
+    "id": "center",
+    "frames": 109,
+    "ms": 0.65,
+    "bytes": 20382,
+    "sampleQuestions": 12
+  },
+  {
+    "id": "manacher",
+    "frames": 146,
+    "ms": 3.07,
+    "bytes": 68543,
+    "sampleQuestions": 14
+  },
+  {
+    "id": "eertree",
+    "frames": 112,
+    "ms": 2.18,
+    "bytes": 78182,
+    "sampleQuestions": 7
+  },
+  {
+    "id": "suffix-array",
+    "frames": 14,
+    "ms": 0.97,
+    "bytes": 10837,
+    "sampleQuestions": 2
+  },
+  {
+    "id": "kasai",
+    "frames": 71,
+    "ms": 1.93,
+    "bytes": 27118,
+    "sampleQuestions": 5
+  },
+  {
+    "id": "sam",
+    "frames": 74,
+    "ms": 7.02,
+    "bytes": 206357,
+    "sampleQuestions": 5
+  },
+  {
+    "id": "booth",
+    "frames": 42,
+    "ms": 0.76,
+    "bytes": 20054,
+    "sampleQuestions": 6
+  },
+  {
+    "id": "duval",
+    "frames": 49,
+    "ms": 0.68,
+    "bytes": 17041,
+    "sampleQuestions": 2
+  },
+  {
+    "id": "edit-distance",
+    "frames": 509,
+    "ms": 18.84,
+    "bytes": 829583,
+    "sampleQuestions": 42
+  },
+  {
+    "id": "lcs",
+    "frames": 509,
+    "ms": 17.88,
+    "bytes": 800784,
+    "sampleQuestions": 42
+  }
+]

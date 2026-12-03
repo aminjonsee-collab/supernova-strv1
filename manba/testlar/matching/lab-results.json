@@ -1,0 +1,20 @@
+{
+  "seed": 42026,
+  "random": {
+    "naive": 100,
+    "prefix": 100,
+    "kmp": 100,
+    "kmp-automaton": 100,
+    "zfunc": 100,
+    "periods": 100,
+    "rabin-karp": 100,
+    "hash": 100,
+    "hash-lcp": 100,
+    "hash-2d": 100,
+    "shift-and": 100,
+    "fft-wildcard": 100
+  },
+  "content": 12,
+  "extra": 3,
+  "invalid": 12
+}

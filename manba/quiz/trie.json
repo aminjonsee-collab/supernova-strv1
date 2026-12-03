@@ -1,0 +1,122 @@
+[
+  {
+    "id": "trie-1",
+    "question": "Trie tuguni nimani ifodalaydi?",
+    "options": [
+      "Ixtiyoriy interval",
+      "Butun lug‘at",
+      "Faqat bitta harf",
+      "Ildizdan o‘qilgan yagona prefiks"
+    ],
+    "correct": 3,
+    "explanation": "Yo‘lning barcha harflari birgalikda tugun prefiksini beradi."
+  },
+  {
+    "id": "trie-2",
+    "question": "a va ab kiritilganida a terminalmi?",
+    "options": [
+      "Yo‘q, ildiz terminal",
+      "Faqat ab o‘chirilsa",
+      "Ha, farzandi bo‘lsa ham",
+      "Yo‘q, faqat barg terminal"
+    ],
+    "correct": 2,
+    "explanation": "So‘z tugashi va farzand mavjudligi mustaqil xususiyatlar."
+  },
+  {
+    "id": "trie-3",
+    "question": "a, ab, ab, abc lug‘atida ab uchun cnt?",
+    "options": [
+      "1",
+      "3",
+      "2",
+      "4"
+    ],
+    "correct": 1,
+    "explanation": "Ikki ab va bitta abc ushbu prefiksdan o‘tadi."
+  },
+  {
+    "id": "trie-4",
+    "question": "O‘sha lug‘atda ab uchun end?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "0"
+    ],
+    "correct": 0,
+    "explanation": "Faqat aynan ab yozilgan ikki element terminalga hissa qo‘shadi."
+  },
+  {
+    "id": "trie-5",
+    "question": "L umumiy uzunlik bo‘lsa maksimal tugun soni?",
+    "options": [
+      "2L+2",
+      "L²",
+      "L−1",
+      "L+1"
+    ],
+    "correct": 3,
+    "explanation": "Har belgi ko‘pi bilan bitta yangi tugun; ildiz alohida."
+  },
+  {
+    "id": "trie-6",
+    "question": "Qirra topilmagan so‘rovda nima qilamiz?",
+    "options": [
+      "Ildizdan davom etamiz",
+      "cnt ni oshiramiz",
+      "Nol qaytaramiz",
+      "Yangi tugun yaratamiz"
+    ],
+    "correct": 2,
+    "explanation": "So‘rov lug‘atni o‘zgartirmasligi kerak."
+  },
+  {
+    "id": "trie-7",
+    "question": "Bo‘sh prefiksning cnt qiymati?",
+    "options": [
+      "Har doim nol",
+      "Barcha kiritilgan elementlar soni",
+      "Faqat bo‘sh so‘zlar",
+      "Barglar soni"
+    ],
+    "correct": 1,
+    "explanation": "Har so‘z ildizdan boshlanadi."
+  },
+  {
+    "id": "trie-8",
+    "question": "Qat’iy alifboda p so‘rovi vaqti?",
+    "options": [
+      "O(|p|)",
+      "O(L|p|)",
+      "O(L²)",
+      "O(2^|p|)"
+    ],
+    "correct": 0,
+    "explanation": "Har harf uchun bir qirra tekshiriladi."
+  },
+  {
+    "id": "trie-9",
+    "question": "Leksikografik DFS da terminal qachon chiqadi?",
+    "options": [
+      "Farzandlardan keyin",
+      "Faqat bargda",
+      "Tasodifiy",
+      "Farzandlardan oldin"
+    ],
+    "correct": 3,
+    "explanation": "Qisqa prefiks o‘z davomidan oldin turadi."
+  },
+  {
+    "id": "trie-10",
+    "question": "So‘z o‘chirishdan oldin nima tekshiriladi?",
+    "options": [
+      "Ildiz farzandsizligi",
+      "So‘z uzunligi juftligi",
+      "end musbatligi",
+      "cnt doim nol"
+    ],
+    "correct": 2,
+    "explanation": "Mavjud bo‘lmagan so‘zni o‘chirish hisoblagichni buzadi."
+  }
+]

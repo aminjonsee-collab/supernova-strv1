@@ -1,0 +1,122 @@
+[
+  {
+    "id": "pal-dp-1",
+    "question": "LPS nimani anglatadi?",
+    "options": [
+      "Palindromlar soni",
+      "Minimal kesishlar",
+      "Eng uzun palindromik qism ketma-ketlik",
+      "Eng uzun oddiy prefiks"
+    ],
+    "correct": 2,
+    "explanation": "Qism ketma-ketlikda ayrim belgilar tashlab ketilishi mumkin."
+  },
+  {
+    "id": "pal-dp-2",
+    "question": "bbbab uchun LPS uzunligi?",
+    "options": [
+      "3",
+      "5",
+      "2",
+      "4"
+    ],
+    "correct": 3,
+    "explanation": "To‘rt b belgisi palindromik qism ketma-ketlik hosil qiladi."
+  },
+  {
+    "id": "pal-dp-3",
+    "question": "Bitta belgili LPS holati?",
+    "options": [
+      "1",
+      "0",
+      "2",
+      "−1"
+    ],
+    "correct": 0,
+    "explanation": "Bitta belgi doim palindrom."
+  },
+  {
+    "id": "pal-dp-4",
+    "question": "Chekka harflar teng bo‘lsa LPS formulasi?",
+    "options": [
+      "1+d[l][r−1]",
+      "2+d[l+1][r−1]",
+      "d[l+1][r−1]",
+      "d[l+1][r]+d[l][r−1]"
+    ],
+    "correct": 1,
+    "explanation": "Optimal ichki palindromga ikki teng chekka qo‘shiladi."
+  },
+  {
+    "id": "pal-dp-5",
+    "question": "Chekka harflar farqli bo‘lsa?",
+    "options": [
+      "min(d[l+1][r],d[l][r−1])",
+      "0",
+      "max(d[l+1][r],d[l][r−1])",
+      "2+d[l+1][r−1]"
+    ],
+    "correct": 2,
+    "explanation": "Kamida bitta chekka optimal javobdan chiqariladi."
+  },
+  {
+    "id": "pal-dp-6",
+    "question": "Bir o‘lchamli DP da prev nimani saqlaydi?",
+    "options": [
+      "Yangi o‘ng chegara",
+      "Butun satr uzunligi",
+      "Javob satri",
+      "Eski diagonal"
+    ],
+    "correct": 3,
+    "explanation": "d[l+1][r−1] yangilanishdan oldingi qiymatini saqlash kerak."
+  },
+  {
+    "id": "pal-dp-7",
+    "question": "Minimal bo‘lak DP bazasi f[0]?",
+    "options": [
+      "0",
+      "1",
+      "−1",
+      "n"
+    ],
+    "correct": 0,
+    "explanation": "Bo‘sh prefiksga palindromik bo‘lak kerak emas."
+  },
+  {
+    "id": "pal-dp-8",
+    "question": "aab uchun minimal bo‘laklar soni?",
+    "options": [
+      "0",
+      "2",
+      "1",
+      "3"
+    ],
+    "correct": 1,
+    "explanation": "aa va b yaroqli; butun aab palindrom emas."
+  },
+  {
+    "id": "pal-dp-9",
+    "question": "aab uchun minimal kesishlar soni?",
+    "options": [
+      "3",
+      "0",
+      "1",
+      "2"
+    ],
+    "correct": 2,
+    "explanation": "Ikki bo‘lak orasida bitta kesish bo‘ladi."
+  },
+  {
+    "id": "pal-dp-10",
+    "question": "aaa satrida bo‘sh bo‘lmagan palindromik qism ketma-ketlik indeks tanlovlari?",
+    "options": [
+      "3",
+      "6",
+      "4",
+      "7"
+    ],
+    "correct": 3,
+    "explanation": "Barcha 2³−1 ta bo‘sh bo‘lmagan indeks tanlovi palindrom."
+  }
+]

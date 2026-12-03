@@ -1,0 +1,122 @@
+[
+  {
+    "id": "runs-1",
+    "question": "aaaa da nechta kvadrat interval mavjud?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct": 3,
+    "explanation": "Uchta aa va bitta aaaa; pozitsiyalar alohida sanaladi."
+  },
+  {
+    "id": "runs-2",
+    "question": "aaaa da nechta run bor?",
+    "options": [
+      "4",
+      "1",
+      "2",
+      "0"
+    ],
+    "correct": 1,
+    "explanation": "Butun interval minimal davri 1 bilan maksimal."
+  },
+  {
+    "id": "runs-3",
+    "question": "ababa minimal davri?",
+    "options": [
+      "2",
+      "5",
+      "1",
+      "3"
+    ],
+    "correct": 0,
+    "explanation": "Ikki qadamdagi barcha mavjud belgilar teng; uzunlik davrga bo‘linishi shart emas."
+  },
+  {
+    "id": "runs-4",
+    "question": "Chap tur uchun hi qaysi formula?",
+    "options": [
+      "min(p,a)",
+      "max(1,p−b)",
+      "min(p−1,a)",
+      "p+b"
+    ],
+    "correct": 2,
+    "explanation": "Chap o‘rta va chegarani qat’iy kesish x<p ni talab qiladi."
+  },
+  {
+    "id": "runs-5",
+    "question": "lo=2, hi=5 bo‘lsa guruh nechta kvadrat?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "2"
+    ],
+    "correct": 1,
+    "explanation": "Ikkala chegara ham kiradi: 5−2+1=4."
+  },
+  {
+    "id": "runs-6",
+    "question": "Main–Lorentz siqilgan hisob vaqti?",
+    "options": [
+      "O(n log n)",
+      "O(n²)",
+      "O(n³)",
+      "O(log n)"
+    ],
+    "correct": 0,
+    "explanation": "Har rekursiya sathida Z ishlovi chiziqli; sathlar log n."
+  },
+  {
+    "id": "runs-7",
+    "question": "100000 bir xil belgida kvadratlar soni?",
+    "options": [
+      "100000",
+      "50000",
+      "2500000000",
+      "10000000000"
+    ],
+    "correct": 2,
+    "explanation": "floor(n²/4); Java int yetmaydi."
+  },
+  {
+    "id": "runs-8",
+    "question": "Run sharti qaysi?",
+    "options": [
+      "Har qanday davr",
+      "Faqat butun satr",
+      "Faqat juft uzunlik",
+      "Minimal davr p, uzunlik≥2p va ikki tomonga maksimal"
+    ],
+    "correct": 3,
+    "explanation": "Run ikki tomonga shu davr bilan kengaymaydi."
+  },
+  {
+    "id": "runs-9",
+    "question": "Barcha kvadratlarni alohida chiqarishning xarajati?",
+    "options": [
+      "Har doim O(n)",
+      "O(K) qo‘shimcha",
+      "O(1)",
+      "O(log n)"
+    ],
+    "correct": 1,
+    "explanation": "K haqiqiy kvadratlar soni, kvadratik bo‘lishi mumkin."
+  },
+  {
+    "id": "runs-10",
+    "question": "Main–Lorentz dasturi bu loyihada nima qaytaradi?",
+    "options": [
+      "Barcha maksimal runs",
+      "Lyndon faktorlar",
+      "Kvadrat intervallar soni",
+      "Minimal rotatsiya"
+    ],
+    "correct": 2,
+    "explanation": "Siqilgan start guruhlarining hajmini yig‘adi; runs alohida tushuncha."
+  }
+]

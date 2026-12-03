@@ -1,0 +1,4 @@
+/* Tizim shriftlari bilan oflayn ishlaydi. Mahalliy WOFF2 o‘rnatish uchun:
+   python manba/install_fonts.py; python manba/build.py
+   Skript bu faylni faqat mahalliy @font-face qoidalari bilan yangilaydi. */
+:root{--font-ui:system-ui,-apple-system,"Segoe UI",sans-serif;--font-code:ui-monospace,Consolas,"Liberation Mono",monospace}

@@ -1,0 +1,80 @@
+{
+  "python": "3.13.5",
+  "java": "openjdk version \"21.0.12.1\" 2026-08-18",
+  "random_per_language": 100,
+  "method": "100 ta mustaqil oracle sinovi, maxsus testlar va CLI namuna. Yangi dasturlar uchun solve() vaqti: I/O va JVM start kirmaydi; katta testlarda tillararo javoblar solishtirildi.",
+  "results": [
+    {
+      "id": "segment-hash",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "special_per_language": 4,
+      "exhaustive_per_language": 0,
+      "benchmark": "n=50000, q=10000",
+      "python_ms": 174.739,
+      "java_ms": 48.661,
+      "benchmark_equal": true
+    },
+    {
+      "id": "segment-double-hash",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "special_per_language": 4,
+      "exhaustive_per_language": 0,
+      "benchmark": "n=50000, q=10000",
+      "python_ms": 184.063,
+      "java_ms": 25.928,
+      "benchmark_equal": true
+    },
+    {
+      "id": "mo",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "special_per_language": 3,
+      "exhaustive_per_language": 0,
+      "benchmark": "n=50000, q=4000",
+      "python_ms": 939.01,
+      "java_ms": 55.274,
+      "benchmark_equal": true
+    },
+    {
+      "id": "mo-pairs",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "special_per_language": 3,
+      "exhaustive_per_language": 0,
+      "benchmark": "n=50000, q=4000",
+      "python_ms": 859.654,
+      "java_ms": 58.166,
+      "benchmark_equal": true
+    },
+    {
+      "id": "parsing",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "special_per_language": 6,
+      "exhaustive_per_language": 0,
+      "benchmark": "50000 operand",
+      "python_ms": 13.324,
+      "java_ms": 3.405,
+      "benchmark_equal": true
+    },
+    {
+      "id": "parser-extended",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "special_per_language": 16,
+      "exhaustive_per_language": 0,
+      "benchmark": "50000 operand",
+      "python_ms": 39.187,
+      "java_ms": 5.758,
+      "benchmark_equal": true
+    }
+  ]
+}

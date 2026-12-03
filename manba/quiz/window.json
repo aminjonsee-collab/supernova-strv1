@@ -1,0 +1,122 @@
+[
+  {
+    "id": "window-1",
+    "question": "[l,r] yopiq oynaning uzunligi?",
+    "options": [
+      "r-l+1",
+      "r-l",
+      "l+r",
+      "r"
+    ],
+    "correct": 0,
+    "explanation": "Ikkala chegara ham kiradi, shuning uchun bir qo‘shiladi."
+  },
+  {
+    "id": "window-2",
+    "question": "abba satrining eng uzun takrorsiz bo‘lagi uzunligi?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "correct": 0,
+    "explanation": "ab va ba yaroqli, uzunligi uch bo‘lgan bo‘laklarda takror mavjud."
+  },
+  {
+    "id": "window-3",
+    "question": "last algoritmida max(l,last[c]+1) nega kerak?",
+    "options": [
+      "l orqaga ketmasligi uchun",
+      "r kamayishi uchun",
+      "Chastota nol bo‘lishi uchun",
+      "Satr saralanishi uchun"
+    ],
+    "correct": 0,
+    "explanation": "Eski uchrash oyna tashqarisida bo‘lsa, chap chegarani oldingi qiymatda saqlash zarur."
+  },
+  {
+    "id": "window-4",
+    "question": "abac satrida ko‘pi bilan 2 turli harfli bo‘laklar soni?",
+    "options": [
+      "8",
+      "10",
+      "4",
+      "6"
+    ],
+    "correct": 0,
+    "explanation": "O‘ng chegaralar bo‘yicha 1+2+3+2=8."
+  },
+  {
+    "id": "window-5",
+    "question": "Oynadan harf chiqsa distinct qachon kamayadi?",
+    "options": [
+      "Chastota nolga tushganda",
+      "Har doim",
+      "Chastota bir bo‘lganda",
+      "Hech qachon"
+    ],
+    "correct": 0,
+    "explanation": "Harfdan boshqa nusxa oynada qolsa, u hanuz turli harflar soniga kiradi."
+  },
+  {
+    "id": "window-6",
+    "question": "Ichki while bo‘lsa ham umumiy vaqt nima uchun O(n)?",
+    "options": [
+      "Har ikki ko‘rsatkich ko‘pi bilan n marta yuradi",
+      "While ishlamaydi",
+      "Har doim faqat bitta iteratsiya",
+      "Satr saralangan"
+    ],
+    "correct": 0,
+    "explanation": "Amortizatsiya: l orqaga qaytmaydi, jami n marta o‘sadi."
+  },
+  {
+    "id": "window-7",
+    "question": "Aynan k turli harfli bo‘laklar formulasi?",
+    "options": [
+      "atMost(k)-atMost(k-1)",
+      "atMost(k)+atMost(k-1)",
+      "atMost(k)/2",
+      "n-k"
+    ],
+    "correct": 0,
+    "explanation": "Kichikroq to‘plamni ayirsak faqat aynan k qoladi."
+  },
+  {
+    "id": "window-8",
+    "question": "k=0 uchun bo‘sh bo‘lmagan qism satrlar soni?",
+    "options": [
+      "0",
+      "n",
+      "1",
+      "n(n+1)/2"
+    ],
+    "correct": 0,
+    "explanation": "Har bir bo‘sh bo‘lmagan satrda kamida bitta turli belgi bor."
+  },
+  {
+    "id": "window-9",
+    "question": "200000 uzunlikda bo‘laklar soni uchun Java turi?",
+    "options": [
+      "long",
+      "int",
+      "short",
+      "char"
+    ],
+    "correct": 0,
+    "explanation": "Maksimal son 20000100000; int ga sig‘maydi."
+  },
+  {
+    "id": "window-10",
+    "question": "Oddiy siljuvchi oyna qachon ishlamasligi mumkin?",
+    "options": [
+      "Yaroqlilik monoton bo‘lmasa",
+      "Alifbo 26 bo‘lsa",
+      "Satr bo‘sh bo‘lsa",
+      "r faqat o‘ngga yursa"
+    ],
+    "correct": 0,
+    "explanation": "Manfiy element qo‘shish noto‘g‘ri oynani to‘g‘rilashi mumkin; chapni tashlash optimal yechimni yo‘qotadi."
+  }
+]

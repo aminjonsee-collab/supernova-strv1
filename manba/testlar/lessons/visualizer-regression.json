@@ -1,0 +1,208 @@
+{
+  "seed": 20261203,
+  "algorithms": [
+    {
+      "id": "naive",
+      "cases": 106,
+      "random": 100,
+      "examples": 2,
+      "edge": 4,
+      "invalid": 1,
+      "maxFrames": 30,
+      "ms": 12.11
+    },
+    {
+      "id": "prefix",
+      "cases": 106,
+      "random": 100,
+      "examples": 2,
+      "edge": 4,
+      "invalid": 1,
+      "maxFrames": 18,
+      "ms": 12.46
+    },
+    {
+      "id": "kmp",
+      "cases": 106,
+      "random": 100,
+      "examples": 2,
+      "edge": 4,
+      "invalid": 1,
+      "maxFrames": 18,
+      "ms": 8.86
+    },
+    {
+      "id": "kmp-automaton",
+      "cases": 106,
+      "random": 100,
+      "examples": 2,
+      "edge": 4,
+      "invalid": 1,
+      "maxFrames": 20,
+      "ms": 8.45
+    },
+    {
+      "id": "zfunc",
+      "cases": 106,
+      "random": 100,
+      "examples": 2,
+      "edge": 4,
+      "invalid": 1,
+      "maxFrames": 31,
+      "ms": 9.48
+    },
+    {
+      "id": "hash",
+      "cases": 106,
+      "random": 100,
+      "examples": 2,
+      "edge": 4,
+      "invalid": 1,
+      "maxFrames": 10,
+      "ms": 4.31
+    },
+    {
+      "id": "rabin-karp",
+      "cases": 106,
+      "random": 100,
+      "examples": 2,
+      "edge": 4,
+      "invalid": 1,
+      "maxFrames": 16,
+      "ms": 4.53
+    },
+    {
+      "id": "shift-and",
+      "cases": 106,
+      "random": 100,
+      "examples": 2,
+      "edge": 4,
+      "invalid": 1,
+      "maxFrames": 18,
+      "ms": 7.5
+    },
+    {
+      "id": "trie",
+      "cases": 106,
+      "random": 100,
+      "examples": 2,
+      "edge": 4,
+      "invalid": 1,
+      "maxFrames": 21,
+      "ms": 21.34
+    },
+    {
+      "id": "aho-corasick",
+      "cases": 106,
+      "random": 100,
+      "examples": 2,
+      "edge": 4,
+      "invalid": 1,
+      "maxFrames": 43,
+      "ms": 60.85
+    },
+    {
+      "id": "center",
+      "cases": 106,
+      "random": 100,
+      "examples": 2,
+      "edge": 4,
+      "invalid": 1,
+      "maxFrames": 53,
+      "ms": 9.78
+    },
+    {
+      "id": "manacher",
+      "cases": 106,
+      "random": 100,
+      "examples": 2,
+      "edge": 4,
+      "invalid": 1,
+      "maxFrames": 47,
+      "ms": 22.64
+    },
+    {
+      "id": "eertree",
+      "cases": 106,
+      "random": 100,
+      "examples": 2,
+      "edge": 4,
+      "invalid": 1,
+      "maxFrames": 29,
+      "ms": 30.6
+    },
+    {
+      "id": "suffix-array",
+      "cases": 106,
+      "random": 100,
+      "examples": 2,
+      "edge": 4,
+      "invalid": 1,
+      "maxFrames": 8,
+      "ms": 3.53
+    },
+    {
+      "id": "kasai",
+      "cases": 106,
+      "random": 100,
+      "examples": 2,
+      "edge": 4,
+      "invalid": 1,
+      "maxFrames": 17,
+      "ms": 7.6
+    },
+    {
+      "id": "sam",
+      "cases": 106,
+      "random": 100,
+      "examples": 2,
+      "edge": 4,
+      "invalid": 1,
+      "maxFrames": 20,
+      "ms": 24.24
+    },
+    {
+      "id": "booth",
+      "cases": 106,
+      "random": 100,
+      "examples": 2,
+      "edge": 4,
+      "invalid": 1,
+      "maxFrames": 23,
+      "ms": 8.25
+    },
+    {
+      "id": "duval",
+      "cases": 106,
+      "random": 100,
+      "examples": 2,
+      "edge": 4,
+      "invalid": 1,
+      "maxFrames": 17,
+      "ms": 6.12
+    },
+    {
+      "id": "edit-distance",
+      "cases": 106,
+      "random": 100,
+      "examples": 2,
+      "edge": 4,
+      "invalid": 1,
+      "maxFrames": 52,
+      "ms": 28.35
+    },
+    {
+      "id": "lcs",
+      "cases": 106,
+      "random": 100,
+      "examples": 2,
+      "edge": 4,
+      "invalid": 1,
+      "maxFrames": 54,
+      "ms": 20.26
+    }
+  ],
+  "player": "PASS",
+  "totalCases": 2120,
+  "invalidCases": 20
+}

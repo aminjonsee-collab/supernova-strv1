@@ -1,0 +1,122 @@
+[
+  {
+    "id": "distinct-subseq-1",
+    "question": "aba ning turli bo‘sh bo‘lmagan qism ketma-ketliklari soni?",
+    "options": [
+      "7",
+      "8",
+      "3",
+      "6"
+    ],
+    "correct": 3,
+    "explanation": "a,b,ab,aa,ba,aba oltita yozilish."
+  },
+  {
+    "id": "distinct-subseq-2",
+    "question": "D boshlang‘ich qiymati?",
+    "options": [
+      "−1",
+      "2",
+      "1",
+      "0"
+    ],
+    "correct": 2,
+    "explanation": "Bo‘sh ketma-ketlik to‘plamda mavjud."
+  },
+  {
+    "id": "distinct-subseq-3",
+    "question": "last[c] nimani saqlaydi?",
+    "options": [
+      "Faqat c soni",
+      "Oldingi c dan avvalgi D",
+      "Joriy c dan keyingi D",
+      "Har doim indeks"
+    ],
+    "correct": 1,
+    "explanation": "Takroriy yozilishlar soni oldingi c dan avvalgi prefiks hajmiga teng."
+  },
+  {
+    "id": "distinct-subseq-4",
+    "question": "Noyob yozilishlar yangilanishi?",
+    "options": [
+      "2D−last[c]",
+      "2D+last[c]",
+      "D+1 har doim",
+      "D²"
+    ],
+    "correct": 0,
+    "explanation": "Eski va yangi to‘plam kesishmasi ayiriladi."
+  },
+  {
+    "id": "distinct-subseq-5",
+    "question": "aaaa da noyob bo‘sh bo‘lmagan yozilishlar soni?",
+    "options": [
+      "15",
+      "16",
+      "10",
+      "4"
+    ],
+    "correct": 3,
+    "explanation": "a,aa,aaa,aaaa mavjud."
+  },
+  {
+    "id": "distinct-subseq-6",
+    "question": "aaaa dan aa ni indeks tanlovlari bilan necha usulda hosil qilamiz?",
+    "options": [
+      "4",
+      "8",
+      "6",
+      "1"
+    ],
+    "correct": 2,
+    "explanation": "To‘rt indeksdan ikkitasini tanlash C(4,2)=6."
+  },
+  {
+    "id": "distinct-subseq-7",
+    "question": "Namuna DP da j qaysi yo‘nalishda yuradi?",
+    "options": [
+      "Faqat j=0",
+      "Kattadan kichikka",
+      "Kichikdan kattaga",
+      "Tasodifiy"
+    ],
+    "correct": 1,
+    "explanation": "Bitta S belgisini bir necha marta ishlatmaslik uchun eski qator saqlanadi."
+  },
+  {
+    "id": "distinct-subseq-8",
+    "question": "Bo‘sh T namunasining indeks tanlovlari soni?",
+    "options": [
+      "1",
+      "0",
+      "2^n",
+      "n"
+    ],
+    "correct": 0,
+    "explanation": "Hech bir indeksni tanlamaslik yagona usul."
+  },
+  {
+    "id": "distinct-subseq-9",
+    "question": "Java da ayirishdan keyin modular qoldiq manfiy bo‘lishi mumkinmi?",
+    "options": [
+      "Yo‘q",
+      "Faqat bo‘sh satrda",
+      "Faqat n juft bo‘lsa",
+      "Ha"
+    ],
+    "correct": 3,
+    "explanation": "Java % belgisi manfiy operand uchun manfiy qoldiq qaytarishi mumkin."
+  },
+  {
+    "id": "distinct-subseq-10",
+    "question": "E[c] modelida yangi c kelganda E[c] nima bo‘ladi?",
+    "options": [
+      "0",
+      "Eski E[c]−1",
+      "Eski D",
+      "Eski D+E[c]"
+    ],
+    "correct": 2,
+    "explanation": "Barcha eski yozilishlarga c qo‘shish aynan D ta yangi c bilan tugaydigan yozilish beradi."
+  }
+]

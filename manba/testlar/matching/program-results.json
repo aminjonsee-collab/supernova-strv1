@@ -1,0 +1,248 @@
+{
+  "python": "3.13.5",
+  "java": "openjdk version \"21.0.12.1\" 2026-08-18",
+  "random_per_language": 100,
+  "method": "100 ta mustaqil oracle sinovi, CLI namuna. Yangi dasturlar uchun solve() vaqti: I/O va JVM start kirmaydi; katta testlarda tillararo javoblar solishtirildi.",
+  "results": [
+    {
+      "id": "naive",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "benchmark": "Avvalgi katalog benchmark o‘lchami",
+      "python_ms": 268.765,
+      "java_ms": 28.55,
+      "benchmark_equal": true
+    },
+    {
+      "id": "naive-hamming",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "benchmark": "n=5000,m=1000",
+      "python_ms": 265.313,
+      "java_ms": 22.663,
+      "benchmark_equal": true
+    },
+    {
+      "id": "prefix",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "benchmark": "Avvalgi katalog benchmark o‘lchami",
+      "python_ms": 43.422,
+      "java_ms": 41.234,
+      "benchmark_equal": true
+    },
+    {
+      "id": "prefix-borders",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "benchmark": "n=200000",
+      "python_ms": 59.297,
+      "java_ms": 33.046,
+      "benchmark_equal": true
+    },
+    {
+      "id": "kmp",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "benchmark": "Avvalgi katalog benchmark o‘lchami",
+      "python_ms": 28.952,
+      "java_ms": 19.478,
+      "benchmark_equal": true
+    },
+    {
+      "id": "kmp-count",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "benchmark": "n=200000,m=1000",
+      "python_ms": 20.658,
+      "java_ms": 14.602,
+      "benchmark_equal": true
+    },
+    {
+      "id": "kmp-automaton",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "benchmark": "Avvalgi katalog benchmark o‘lchami",
+      "python_ms": 44.987,
+      "java_ms": 25.268,
+      "benchmark_equal": true
+    },
+    {
+      "id": "automaton-dp",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "benchmark": "n=1000,m=200",
+      "python_ms": 38.187,
+      "java_ms": 8.487,
+      "benchmark_equal": true
+    },
+    {
+      "id": "zfunc",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "benchmark": "Avvalgi katalog benchmark o‘lchami",
+      "python_ms": 70.395,
+      "java_ms": 19.491,
+      "benchmark_equal": true
+    },
+    {
+      "id": "z-search",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "benchmark": "Avvalgi katalog benchmark o‘lchami",
+      "python_ms": 77.43,
+      "java_ms": 13.813,
+      "benchmark_equal": true
+    },
+    {
+      "id": "periods",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "benchmark": "Avvalgi katalog benchmark o‘lchami",
+      "python_ms": 103.912,
+      "java_ms": 28.938,
+      "benchmark_equal": true
+    },
+    {
+      "id": "periods-root",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "benchmark": "n=200000",
+      "python_ms": 22.794,
+      "java_ms": 10.914,
+      "benchmark_equal": true
+    },
+    {
+      "id": "rabin-karp",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "benchmark": "Avvalgi katalog benchmark o‘lchami",
+      "python_ms": 131.552,
+      "java_ms": 14.817,
+      "benchmark_equal": true
+    },
+    {
+      "id": "rk-rolling",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "benchmark": "n=200000,m=1000",
+      "python_ms": 43.09,
+      "java_ms": 15.089,
+      "benchmark_equal": true
+    },
+    {
+      "id": "hash",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "benchmark": "Avvalgi katalog benchmark o‘lchami",
+      "python_ms": 90.123,
+      "java_ms": 104.034,
+      "benchmark_equal": true
+    },
+    {
+      "id": "hash-mersenne",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "benchmark": "n=q=100000",
+      "python_ms": 143.551,
+      "java_ms": 53.747,
+      "benchmark_equal": true
+    },
+    {
+      "id": "hash-lcp",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "benchmark": "Avvalgi katalog benchmark o‘lchami",
+      "python_ms": 372.175,
+      "java_ms": 24.557,
+      "benchmark_equal": true
+    },
+    {
+      "id": "hash-lexcompare",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "benchmark": "n=q=100000",
+      "python_ms": 910.942,
+      "java_ms": 119.724,
+      "benchmark_equal": true
+    },
+    {
+      "id": "hash-2d",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "benchmark": "Avvalgi katalog benchmark o‘lchami",
+      "python_ms": 69.237,
+      "java_ms": 17.715,
+      "benchmark_equal": true
+    },
+    {
+      "id": "hash2d-double",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "benchmark": "h=w=400,x=y=30",
+      "python_ms": 131.78,
+      "java_ms": 45.513,
+      "benchmark_equal": true
+    },
+    {
+      "id": "shift-and",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "benchmark": "Avvalgi katalog benchmark o‘lchami",
+      "python_ms": 33.553,
+      "java_ms": 13.132,
+      "benchmark_equal": true
+    },
+    {
+      "id": "shift-and-wide",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "benchmark": "n=200000,m=256",
+      "python_ms": 25.919,
+      "java_ms": 4.104,
+      "benchmark_equal": true
+    },
+    {
+      "id": "ntt-wildcard",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "benchmark": "Avvalgi katalog benchmark o‘lchami",
+      "python_ms": 543.391,
+      "java_ms": 20.25,
+      "benchmark_equal": true
+    },
+    {
+      "id": "fft-wildcard",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "benchmark": "n=20000,m=5000",
+      "python_ms": 486.431,
+      "java_ms": 13.484,
+      "benchmark_equal": true
+    }
+  ]
+}

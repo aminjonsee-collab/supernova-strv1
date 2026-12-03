@@ -1,0 +1,103 @@
+# ID|title|estimated difficulty|lesson IDs|hint|analysis
+abc230_a|AtCoder Quiz 3|-1358|encoding,fastio,strings|42 raqamini tashlab o‘ting va 3 xonali formatlang.|n>=42 bo‘lsa n+1; AGC prefiksi bilan nol to‘ldirish.
+abc222_a|Four Digits|-1316|encoding,fastio,strings|Raqamni to‘rt xonaga chapdan nol bilan to‘ldiring.|Format yoki string uzunligidan foydalaning.
+abc224_a|Tires|-1263|strings,naive|Oxirgi belgi r yoki r emasligini ko‘ring.|Suffiks er/ist bo‘yicha javobni ajrating.
+abc279_a|wwwvvvvvv|-1224|encoding,anagram|v uchun 1, w uchun 2 qo‘shing.|Satrni bir marta yuring.
+abc236_a|chukodai|-1207|strings|Ikki bir asosli indeksni nol asosliga o‘tkazing.|Belgilarni almashtirib satrni chiqaring.
+abc388_a|?UPC|-1184|strings,encoding|Faqat birinchi harf kerak.|Birinchi harfga UPC ni birlashtiring.
+abc335_a|202<s>3</s>|-1139|strings|Oxirgi belgini 4 ga almashtiring.|Birinchi uch belgi saqlanadi.
+abc235_a|Rotate|-1104|booth,strings,encoding|Uch xonali sonning uchta rotatsiyasi.|Raqamlarning har biri yuzlik, o‘nlik, birlikda bir martadan keladi.
+abc379_a|Cyclic|-1053|booth,strings|Ikki siklik siljishni yozing.|s[1:]+s[:1] va s[2:]+s[:2].
+abc377_a|Rearranging ABC|-1012|lexsort,anagram|Belgilarni saralang.|Saralangan satr ABC ga tengmi.
+abc315_a|tcdr|-997|encoding,strings|Unlilarni olib tashlang.|a,e,i,o,u to‘plamida bo‘lmagan belgilarni yig‘ing.
+abc160_a|Coffee|-986|naive,encoding|Uchinchi-to‘rtinchi va beshinchi-oltinchi belgilar.|Ikki juftlik tengligini tekshiring.
+abc151_a|Next Alphabet|-966|encoding|Harf kodiga bir qo‘shing.|ord/char orqali keyingi belgini oling.
+abc226_a|Round decimals|-930|parsing,fastio|Birinchi kasr raqamiga e’tibor bering.|Butun qismni o‘qib kasrning birinchi raqami >=5 bo‘lsa oshiring.
+abc154_b|I miss you...|-915|strings,encoding|Uzunlikni saqlang, belgilarni x ga almashtiring.|n marta x chiqaring.
+abc380_a|123233|-880|anagram,encoding|1,2,3 chastotalari kerak.|Mos ravishda 1,2,3 marta uchrashini tekshiring.
+abc168_b|... (Triple Dots)|-769|strings,fastio|Uzunlik K dan oshadimi?|Oshsa dastlabki K belgi va uch nuqta, aks holda asl satr.
+abc167_a|Registration|-765|prefix,strings,naive|T ning oxirgi belgisisiz qismi S mi?|Uzunlik va prefiks tengligini tekshiring.
+abc257_a|A to Z String 2|-754|encoding,strings|Har harf N martadan keladi.|(X-1)//N harf indeksini beradi.
+abc192_b|uNrEaDaBlE sTrInG|-748|encoding,naive|Indeks pariteti registrni belgilaydi.|Nol asosli juft indeks kichik, toq indeks katta.
+abc233_b|A Reverse|-748|strings|Faqat [L,R] intervalni teskarilang.|Oldingi va keyingi qismlar o‘zgarmaydi.
+abc268_b|Prefix?|-696|prefix,naive,trie|S ning hamma belgisi T boshiga mosmi?|Uzunlikni tekshirib, startsWith yoki sikl ishlating.
+abc357_b|Uppercase and Lowercase|-687|encoding,anagram|Registrlar chastotasini taqqoslang.|Ko‘pchilik registriga barcha harflarni o‘tkazing.
+abc380_b|Hurdle Parsing|-683|parsing,fastio,runs|Vertikal chiziqlar orasidagi tirelarni sanang.|Har vertikal chiziqda oldingi blok uzunligini yakunlang.
+abc148_b|Strings with the Same Length|-640|strings,fastio|Ikki satrni navbat bilan qo‘shing.|Har i uchun S[i],T[i] ni chiqaring.
+abc230_b|Triple Metre|-550|naive,kmp,periods,zfunc|oxx davrining uchta mumkin boshlanishi.|Har ofsetda S[i] ni period[(i+offset)%3] bilan tekshiring.
+abc279_b|LOOKUP|-533|naive,kmp,zfunc,rabin-karp|T S ichida bormi?|Substring tekshiruvi; katta satrlarda KMP.
+abc147_b|Palindrome-philia|-481|center,manacher|Faqat qarama-qarshi juftliklarni tekshiring.|Har teng bo‘lmagan juftlik uchun bitta o‘zgartirish kerak.
+abc145_b|Echo|-436|periods,runs,naive|Uzunlik juft bo‘lsin.|Ikki yarim tengligini tekshiring.
+abc322_b|Prefix and Suffix|-398|prefix,kmp,zfunc,naive|Prefiks va suffiks shartlarini mustaqil tekshiring.|Ikki mantiqiy qiymatga ko‘ra to‘rtta javob holati.
+abc221_b|typo|-371|strings,naive|Birinchi farqda yonma-yon almashtirish.|Bitta swap qilib qolgan satr tengligini tekshiring.
+abc280_c|Extra Character|-333|strings,naive,edit-distance|Chapdan birinchi farqni toping.|Agar hammasi mos bo‘lsa qo‘shilgan belgi oxirda.
+abc143_c|Slimes|-322|runs,strings|Faqat yangi guruh boshlanganda sanang.|S[i]!=S[i-1] bo‘lsa yangi guruh.
+abc069_b|i18n|-317|strings,encoding|Birinchi va oxirgi harf orasidagi belgilar soni.|s[0]+str(n-2)+s[-1].
+abc072_b|OddString|-297|strings,encoding|Bir asosli toq indekslar.|Nol asosli 0,2,4,... indekslarni chiqaring.
+abc146_b|ROT N|-265|encoding,strings|A..Z kodlarini mod 26 siljiting.|Koddan A ni ayirib N qo‘shing va mod 26.
+abc320_b|Longest Palindrome|-225|center,manacher,pal-hash,eertree|Barcha markazlar bo‘yicha kengaying.|Kichik n da sodda interval tekshiruvi ham yetarli; uzunlik maksimumi.
+abc223_b|String Shifting|-213|booth,duval,lexsort|Barcha rotatsiyalar orasida min va max.|Kichik n da s+s kesimlari; katta n da Booth/Duval.
+abc159_b|String Palindrome|-190|center,pal-hash|Butun satr va ikkala belgilangan yarim palindrommi?|Har uch qismni teskari ko‘rinishi bilan taqqoslang.
+abc063_b|Varied|-140|anagram,window|Takroriy harf bormi?|Set hajmi n ga teng bo‘lishi kerak.
+abc122_b|ATCoder|-122|window,runs,encoding|Faqat A,C,G,T dan iborat maksimal uzluksiz guruh.|Yaroqsiz belgida uzunlikni nolga tushiring.
+abc299_c|Dango|104|runs,window|o lar blokini va - mavjudligini tekshiring.|Maksimal o bloki, kamida bitta - va kamida bitta o bo‘lishi kerak.
+abc103_b|String Rotation|110|booth,duval,kmp,periods|S+S ichida T ni qidiring.|Uzunlik teng bo‘lsa rotatsiya shu ikki nusxada mavjud.
+abc071_b|Not Found|115|encoding,anagram|a dan z gacha birinchi yo‘q harf.|26 ta chastota yoki boolean massiv.
+abc187_c|1-SAT|137|parsing,anagram,trie|! prefiksli va prefikssiz tokenlarni alohida saqlang.|Ikki set kesishmasidan bir element yoki satisfiable.
+abc058_b|∵∴∵|155|strings|Ikki satr belgilarini navbat bilan yozing.|O satri E dan bitta uzun bo‘lishi mumkin.
+abc059_b|Comparison|158|lexsort,encoding|Katta butun sonlarni satr sifatida taqqoslang.|Avval uzunlik, teng bo‘lsa leksikografik tartib.
+abc237_c|kasaka|239|center,pal-hash|Chap va o‘ng chekkadagi a lar sonini ajrating.|Chap a lar o‘ngdan ko‘p bo‘lsa imkonsiz; qolgan o‘rta palindrom bo‘lishi shart.
+abc044_b|Beautiful Strings|243|anagram,center|Barcha belgilar juft marta uchrashi kerak.|Har chastota mod 2 nol bo‘lsa YES.
+abc091_b|Two Colors Card Game|310|anagram,fastio|Ko‘k so‘z uchun +1, qizil uchun -1.|Xarita qiymatlari va nol orasidagi maksimum.
+abc300_b|Same Map in the RPG World|350|hash-2d,booth,naive|Qator va ustun bo‘yicha barcha siklik siljishlar.|Kichik H,W da har siljish uchun kataklarni mod bilan tekshiring; katta holatda 2D hash.
+abc098_b|Cut and Count|358|anagram,window|Har kesimning ikki tomonidagi belgi to‘plamlari.|Kesishma hajmining maksimumini toping, chastotani har kesimda yangilang.
+abc066_b|ss|384|runs,periods,naive|To‘liq satrdan qisqa juft prefikslarni ko‘ring.|Yarimlari teng eng uzun prefiksni toping.
+abc199_c|IPFL|436|strings,booth,segment-hash|Yarimlarni darhol ko‘chirmang.|Flip flag va fizik indeksni mod 2N bilan xaritalang; swap ni joyida bajaring.
+abc018_2|文字列の反転|469|strings,segment-hash|Har berilgan intervalni teskarilang.|Kichik chegarada list reversal; katta dinamik holatda implicit treap.
+abc043_b|Unhappy Hacking (ABC Edit)|512|strings,brackets|B belgisi backspace.|Stekda 0/1 qo‘shing, B da mavjud oxirgi belgini olib tashlang.
+agc006_a|Prefix and Suffix|516|prefix,kmp,hash-lcp|S suffiksi va T prefiksi maksimal ustma-ust tushsin.|Overlap k ni kattadan kichikka tekshiring; n*2-k javob.
+abc300_c|Cross|534|hash-2d,naive|To‘rt diagonal bo‘ylab xoch o‘lchamini tekshiring.|Markazdan to‘rtta diagonal bir vaqtda # bo‘lguncha kengaying.
+abc019_2|高橋くんと文字列圧縮|534|runs,strings|Bir xil ketma-ket belgilarni guruhlang.|Har guruh uchun belgi va uzunlikni birlashtiring.
+abc017_2|choku語|547|parsing,kmp-automaton|ch, o, k, u tokenlari.|Chapdan eng yaqin valid tokenni yuting, boshqasida rad eting.
+abc137_c|Green Bin|597|anagram,lexsort,hash|Anagramma imzosini kanonik qiling.|Har so‘zni saralang, avvalgi shu imzolar sonini javobga qo‘shing.
+abc042_b|Iroha Loves Strings (ABC Edition)|616|lexsort,duval|Teng uzunlikli so‘zlarni saralang.|Saralangan so‘zlarni ketma-ket birlashtiring.
+abc045_b|Card Game for Three (ABC Edit)|635|strings,parsing|Har o‘yinchining joriy indeksini saqlang.|Kimning navbati bo‘lsa uning keyingi harfi navbatni belgilaydi; bo‘sh bo‘lsa g‘olib.
+arc071_a|Dubious Document|680|anagram,lexsort|Har belgining barcha so‘zlardagi minimal chastotasi.|Min chastotalar bo‘yicha alifbo tartibida chiqaring.
+zone2021_d|Message from Aliens|719|strings,brackets|R uchun yo‘nalish flag, teng qo‘shnida o‘chirish.|Deque ga tegishli tomondan qo‘shib, teng qo‘shni bo‘lsa pop; oxirida yo‘nalishni hisobga oling.
+arc141_a|Periodic Number|734|periods,runs,duval|Davriy sonning blok uzunligi butun uzunlikni bo‘ladi.|Har bo‘luvchi uchun yetakchi blokni takrorlang; oshib ketsa blokni birga kamaytiring.
+agc022_a|Diverse Word|738|lexsort,duval|26 dan kam bo‘lsa eng kichik ishlatilmagan harf.|To‘liq permutatsiyada o‘ngdan kattaroq almashtirish topib suffiksni kesing.
+abc033_c|数式の書き換え|755|parsing,fastio|Ifoda qo‘shiluvchi termlarga bo‘linadi.|+ bo‘yicha ajratib, 0 ga ko‘paytirilmagan termlar sonini hisoblang.
+digitalarts_1|C-Filter|808|wildcard-regex,naive,shift-and|Har so‘zga teng uzunlikdagi maskalarni tekshiring.|* istalgan bitta belgiga mos, to‘liq maska mos bo‘lsa so‘zni yulduzlarga aylantiring.
+diverta2019_c|AB Substrings|922|naive,strings|Ichki AB lar va chegaradagi A/B larni sanang.|Oxiri A va boshi B bo‘lgan toifalarni birlashtirishdan maksimal yangi AB hosil qiling.
+arc065_a|Daydream|930|trie,aho-dp,parsing|So‘zlar o‘ngdan bir qiymatli tanlanadi.|dream, dreamer, erase, eraser ni teskari satrda greedy ajrating yoki DP.
+abc110_c|String Transformation|949|encoding,anagram|Ikki tomonlama bijeksiya kerak.|S va T belgilarining xaritasini ikki tomonga tekshiring.
+code_festival_2017_qualc_c|Inserting 'x'|975|center,pal-dp,edit-distance|Ikki chet farqli bo‘lsa faqat x ni o‘tkazing.|Ikkalasi teng bo‘lsa siljing; bittasi x bo‘lsa qo‘shimcha x sanang; boshqacha imkonsiz.
+agc005_a|STring|1054|brackets,strings|ST jufti qavs kabi o‘chiriladi.|T kelganda oldingi S bo‘lsa pop; qolgan uzunlik.
+arc097_a|K-th Substring|1108|suffix-app,sam-app,lexsort|K kichik bo‘lgani uchun uzunlik K dan oshmagan bo‘laklarni oling.|Set ga yig‘ib saralang; katta K da SA/SAM bloklari kerak.
+agc048_a|atcoder < S|1187|lexsort,strings|S ni atcoder dan leksikografik katta qilish.|Eng chap taqqoslashni yutadigan belgini minimal swap bilan kerakli pozitsiyaga olib keling.
+abc353_e|Yet Another Sigma Problem|1217|trie,kasai,hash-lcp|Har juft so‘zning LCP si umumiy prefiks tugunlarida hisoblanadi.|Trie tugunlari uchun cnt*(cnt-1)/2 ni yig‘ing.
+abc242_e|(∀x∀)|1365|center,pal-dp|Palindrom birinchi yarim bilan aniqlanadi.|Birinchi yarimning 26 lik qiymati va aynan akslantirilgan nomzod S dan oshmasligini tekshiring.
+arc059_b|Unbalanced|1374|anagram,window|Ko‘pchilik belgili interval mavjud bo‘lsa uzunligi 2 yoki 3 bo‘lgan guvoh mavjud.|s[i]==s[i+1] yoki s[i]==s[i+2] ni tekshiring.
+abc403_e|Forbidden Prefix|1447|trie,aho-dp|Taqiqlovchi prefiks Trie da avlodlarni qoplaydi.|Ikki turdagi so‘zlarni Trie da terminal va qoplanish hisoblagichlari bilan yuriting.
+abc141_e|Who Says a Pun?|1459|hash-lcp,kasai,suffix-app,sam-app|Ustma-ust tushmaydigan ikki teng bo‘lak uzunligini toping.|Har i,j uchun min(LCP(i,j),j-i) maksimumi; hash+binary search ham mumkin.
+abc284_f|ABCBAC|1575|hash,hash-lcp,zfunc,pal-hash|Har kesimda qolgan satr va olib tashlangan teskari bo‘lak tengmi?|Rolling hash yoki Z orqali ikki bo‘lak tengligini tez tekshiring.
+abc362_g|Count Substring Query|1625|suffix-array,suffix-tree,aho-corasick,sam,hash-lcp|SA da namuna prefiksli suffikslar bitta interval.|Ikki binary search yoki AC bilan har namuna uchrash sonini hisoblang.
+abc331_f|Palindrome Query|1666|segment-hash,pal-hash|Yangilashda oldinga va teskari hashlarni saqlang.|Segment daraxtida tartibli merge bilan interval ikki hashini solishtiring.
+abc377_g|Edit to Match|1782|trie,edit-distance,hash-lcp|Tahrir narxi umumiy prefiks uzunligiga bog‘liq.|Trie da har prefiks uchun eng qisqa oldingi so‘z uzunligi, minimum xarajatni toping.
+agc047_b|First Second|1871|trie,hash,anagram|So‘zning teskari prefiksi va birinchi harf imkoniyatlarini ajrating.|Teskari Trie yoki hash va harflar to‘plami bilan mos juftlarni sanashni ko‘ring.
+abc343_g|Compress Strings|2114|prefix,kmp,hash-lcp,lcs|Ichki so‘zlarni olib tashlab overlap ni hisoblang.|Qolgan so‘zlar uchun bitmask DP va maksimal suffiks-prefiks mosliklari.
+abc213_f|Common Prefixes|2215|suffix-array,kasai,suffix-app|LCP interval minimumlari yig‘indisi.|SA+LCP; monoton stek orqali har suffiksning boshqalar bilan LCP yig‘indisini hisoblang.
+abc272_f|Two Strings|2238|suffix-array,booth,duval,kasai|Ikki satrning rotatsiyalarini umumiy tartibda solishtiring.|S+S va T+T uchun SA yoki LCP; birinchi n uzunlik teng holatlarini hisobga oling.
+abc150_f|Xor Shift|2281|kmp,zfunc,booth,periods|Qo‘shni XOR lar global XOR ni bekor qiladi.|Siklik differensial massivlarda KMP; mos shift uchun x ni bir juftdan toping.
+panasonic2020_e|Three Substrings|2309|wildcard-regex,naive,shift-and|Har ikki satrning nisbiy siljish mosligini oldindan toping.|Uchta bo‘lak uchun ikki offsetni tekshiring, ? barcha harflarga mos.
+abc268_g|Random Student ID|2311|trie,lexsort|Prefiks va birinchi farq ehtimollarini ajrating.|Trie orqali ajdod/avlod va prefiksga bog‘liq juftlarni sanashni ko‘ring.
+abc135_f|Strings of Eternity|2388|kmp,zfunc,periods,kmp-automaton|S ning siklik nusxalarida T mosliklarini toping.|Har mos boshlanishdan len(T) ga siljish grafi; sikl bo‘lsa cheksiz, aks holda maksimal yo‘l.
+arc055_c|ABCAC|2392|zfunc,hash-lcp,runs|Prefiks va suffiksdagi takroriy uzunliklarni ajrating.|Z ni asl va teskari satrda qo‘llab, kesimlarning ruxsat chegaralarini hisoblang.
+arc050_d|Suffix Concat|2487|suffix-array,duval,kasai|Suffikslar qo‘shilgandagi tartibni tez solishtiring.|a+b va b+a taqqoslashini LCP orqali qismlarga ajratish yo‘nalishini ko‘ring.
+abc268_h|Taboo|2560|aho-corasick,aho-dp,trie|Taqiqlangan so‘zlar tugaydigan pozitsiyalarni toping.|AC chiqishlari va DP/greedy bilan talab qilingan kesimlarni tanlashni ko‘ring.
+arc060_d|Best Representation|2804|periods,duval,runs|Satr primitive emasligini chegaralar orqali tekshiring.|Prefiks/suffikslarning davriyligini hisoblab primitive bo‘laklarga bo‘lishni tahlil qiling.
+abc150_b|Count ABC|NA|naive,kmp,zfunc|Har uzunligi 3 oynada ABC ni tekshiring.|To‘g‘ridan-to‘g‘ri uchta belgi taqqoslash; O(n).
+abc306_a|Echo|NA|strings,fastio|Har belgini ikki marta chiqaring.|List join yoki StringBuilder yordamida O(n).
+abc304_a|First Player|NA|booth,fastio|Eng kichik yoshdagi indeksdan siklik yuring.|Boshlang‘ich indeksni topib n ta ismni mod n bilan chiqaring.
+practice2_i|Number of Substrings|NA|suffix-array,kasai,suffix-tree,sam,sam-app|n(n+1)/2 dan LCP yig‘indisini ayiring.|SA+Kasai yoki SAM holatlaridagi len-link farqlari.
+abc054_b|Template Matching|NA|hash-2d,naive|Har mumkin bo‘lgan yuqori chap burchakdan shablonni tekshiring.|Kichik N uchun katakma-katak taqqoslash yetarli; 2D rolling hash bilan tezlashtirish va aniq tasdiqlash ham mumkin.

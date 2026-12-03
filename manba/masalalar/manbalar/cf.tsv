@@ -1,0 +1,114 @@
+# ID|title|rating|lesson IDs|hint|analysis
+126B|Password|1700|prefix,kmp,zfunc,periods|Eng uzun ichkarida ham uchragan borderni toping.|Pi zanjiridagi chegaralarni ichki prefiks maksimumi bilan tekshiring.
+432D|Prefixes and Suffixes|2000|prefix,kmp,periods|Har prefiksning uchrashlar sonini yig‘ing.|Pi daraxtida hisoblarni uzun prefiksdan qisqasiga uzating, border zanjirini chiqaring.
+471D|MUH and Cube Walls|1800|kmp,zfunc,naive|Balandliklar o‘rniga qo‘shni farqlarni oling.|Namuna farqlari ketma-ketligini matn farqlarida KMP bilan qidiring; m=1 alohida.
+631D|Messenger|2100|kmp,strings,naive|Bir xil qo‘shni harflarning runlarini birlashtiring.|Ichki runlar aniq teng, birinchi va oxirgi run yetarlicha uzun bo‘lishi kerak; KMP ishlating.
+535D|Tavas and Malekas|1900|zfunc,periods,kmp|Majburiy nusxalarning kesishishini tekshiring.|Z orqali ustma-ust prefiks-suffiks mosligini tekshiring; bo‘sh joylar uchun 26 darajasini hisoblang.
+514C|Watto and Mechanism|2000|trie,hash,rabin-karp|Aynan bitta harf farqli bo‘lishi kerak.|Har pozitsiyadagi boshqa belgilar bilan hash so‘rovi yoki Trie bo‘ylab bitta xato bilan yurish.
+1200E|Compress Words|2000|prefix,kmp,zfunc,hash-lcp|Joriy javob suffiksi va yangi so‘z prefiksini tutashtiring.|Eng uzun overlapni prefiks funksiyasi bilan topib, faqat qolgan belgilarni qo‘shing.
+1326D1|Prefix-Suffix Palindrome (Easy version)|1500|center,manacher,pal-hash|Ikki uchdagi teng belgilarni ajrating.|Qolgan intervalning eng uzun palindromik prefiksi yoki suffiksini tanlang.
+1326D2|Prefix-Suffix Palindrome (Hard version)|1800|manacher,pal-hash,eertree,prefix|Tashqi mos juftlarni saqlang.|Ichki interval uchun Manacher yoki prefiks funksiya orqali maksimal palindromik chekka bo‘lakni toping.
+1537E1|Erase and Extend (Easy Version)|1600|lexsort,booth,duval,periods|Takrorlanadigan eng yaxshi prefiksni tanlang.|Har prefiksning k belgigacha takrorlangan variantini taqqoslash mumkin.
+1537E2|Erase and Extend (Hard Version)|2200|duval,booth,hash-lcp,periods|Eng yaxshi prefiksni chiziqli taqqoslash bilan tanlang.|Joriy prefiksning davriy davomiga keyingi belgini solishtirib nomzodni qisqartiring; k belgigacha takrorlang.
+1968G1|Division + LCP (easy version)|1900|zfunc,hash-lcp,kmp|Berilgan uzunlikdagi prefiksning kesishmaydigan uchrashlarini sanang.|Z va greedy yordamida tekshirish; uzunlik bo‘yicha binary search.
+1968G2|Division + LCP (hard version)|2200|zfunc,hash-lcp,segment-hash|Ko‘p k uchun prefiks uzunligining monotonligini ishlating.|Z qiymatlari bilan keyingi yetarli uchrashni topadigan tuzilma quring; k va uzunlik chegaralari bo‘yicha javoblarni tezlashtiring.
+2010C2|Message Transmission Error (hard version)|1700|prefix,zfunc,periods|Overlap satr uzunligining yarmidan katta bo‘lishi kerak.|Eng uzun xos border uzunligini tekshirib, mos nusxani chiqaring.
+963D|Frequency of String|2500|aho-corasick,window,aho-dp|Har namunaning uchrash indekslarini tartibda saqlang.|AC yordamida uchrashlar ro‘yxatini tuzing; k ta ketma-ket uchrashni qamrovchi eng qisqa intervalni toping.
+710F|String Set Queries|2400|aho-corasick,aho-dp,trie|Dinamik namunalar to‘plamini logarifmik guruhlarga ajrating.|Qo‘shish va o‘chirishlar uchun alohida binar guruh AC avtomatlari; ikki hisobning ayirmasi.
+1437G|Death DBMS|2600|aho-corasick,aho-dp,segment-hash|Failure daraxtida ajdodlar so‘rovi kerak.|AC holatlari uchun failure daraxtini qurib, og‘ir-yengil ajratish va maksimum tuzilmasi bilan vaznlarni boshqaring.
+1327G|Letters and Question Marks|2800|aho-dp,aho-corasick,wildcard-regex|Jokerlarga berilgan harflar niqobini DP ga kiriting.|AC holati va ishlatilgan harflar maskasi bo‘yicha maksimal ball DP; chiqish qiymatini o‘tishda qo‘shing.
+1202E|You Are Given Some Strings...|2400|aho-corasick,aho-dp,prefix|Kesimning chapida tugaydigan va o‘ngida boshlanadigan namunalarni sanang.|Matn va teskari matnda AC hisoblari; har kesim uchun ikki hisobni ko‘paytiring.
+914F|Substrings in a String|3000|shift-and,segment-hash,naive|Har harf uchun pozitsiyalar bitsetini saqlang.|Namuna harflari bitsetlarini siljitib AND qiling; intervaldagi mos boshlanishlarni sanang.
+86C|Genetic engineering|2500|aho-dp,aho-corasick,kmp-automaton|Namunalar bilan qoplangan oxirgi pozitsiyani holatga kiriting.|AC holati va qoplanmagan suffiks uzunligi bo‘yicha DP; qoplovchi namuna kelganda yangilang.
+455B|A Lot of Games|1900|trie-game,trie|Yutish va yutqazish mumkinligini alohida hisoblang.|Trie barglaridan normal va teskari terminal shartli ikki DP yuriting; ildiz holatlari va k pariteti javob beradi.
+528D|Fuzzy Search|2500|fft-wildcard,shift-and,naive|Har harf uchun k masofada uchrash indikatorini yasang.|Matn indikatorlarini namunaning teskari indikatorlari bilan konvolyutsiya qiling; barcha pozitsiyalar qoplanishini tekshiring.
+827E|Rusty String|2700|fft-wildcard,periods,runs|Ikki zid belgining qaysi masofada uchrashini aniqlang.|Konvolyutsiya yordamida taqiqlangan masofalarni toping; har davrning karralarini tekshiring.
+954I|Yet Another String Matching Problem|H|fft-wildcard,shift-and,naive|Har ikki harf uchun tekislanishdagi to‘qnashuvni toping.|Konvolyutsiyalar bilan har siljishdagi harflar grafigini hosil qiling; komponentlar orqali almashtirish sonini toping.
+472G|Design Tutorial: Increase the Constraints|H|shift-and,fft-wildcard,hash-lcp|Ko‘p bitlarni bitta mashina so‘zida qayta ishlang.|Ikkilik bo‘laklarning Hamming masofasini XOR va popcount bloklari bilan hisoblashni ko‘rib chiqing.
+754E|Dasha and cyclic table|2600|hash-2d,fft-wildcard,booth|Siklik matritsadagi siljishlarni konvolyutsiya bilan tekshiring.|Matnni kerakli o‘lchamgacha davriy kengaytiring. Har harf uchun indikator matritsasini teskari namuna indikatori bilan konvolyutsiya qiling; barcha yig‘indi joker bo‘lmagan kataklar soniga teng bo‘lsa moslik. Qatorlar orasida yetarli nol joy qoldirib 1D FFT ham mumkin.
+744E|Hongcow Masters the Cyclic Shift|3200|booth,duval,lexsort|So‘zlar konkatenatsiyasining qaysi siklik kesimlari yana lug‘at bilan ajratilishini o‘ylang.|Yo‘nalish: so‘z chegaralaridan tashqaridagi siklik kesim va lug‘at segmentatsiyasi konfliktlarini izlang. Oddiy minimal rotatsiya kifoya emas; to‘liq editorial tasdiqlanmagan.
+580E|Kefa and Watch|2500|segment-hash,periods,hash|Davr d uchun siljigan ikki interval tengligini tekshiring.|Lazy segment daraxtida intervalni bitta raqamga tayinlash va hash so‘rovi; [l,r-d) va [l+d,r) ni solishtiring.
+128B|String|2100|sam-app,suffix-app,lexsort|Qism satrlar leksikografik bloklar hosil qiladi.|Suffix trie yoki SA/SAM da uchrashlar og‘irliklarini hisobga olib k-chi elementni toping; takroriy bo‘laklar ham sanalishini unutmang.
+123D|String|2300|sam,suffix-app,kasai|Har qism satrning uchrash soni muhim.|SAM endpos chastotalari yoki LCP daraxti orqali bir xil bo‘laklarni guruhlab kombinatorik hissa hisoblang.
+316G3|Good Substrings|2400|sam,suffix-tree,suffix-app|Har qism satrning barcha qoida satrlaridagi uchrash soni kerak.|Barcha satrlar uchun turli ajratgichli umumlashgan suffiks daraxti quring. Har tugunda manbalar bo‘yicha barg sonini yig‘ing; qirra ichidagi barcha prefikslar bir xil chastota vektoriga ega. s da uchraydigan va har [l,r] shartini qanoatlantiruvchi qirra uzunligini, ajratgichgacha bo‘lgan qismini qo‘shing.
+316G2|Good Substrings|2200|sam,suffix-tree,suffix-app|Har qism satrning barcha qoida satrlaridagi uchrash soni kerak.|Barcha satrlar uchun turli ajratgichli umumlashgan suffiks daraxti quring. Har tugunda manbalar bo‘yicha barg sonini yig‘ing; qirra ichidagi barcha prefikslar bir xil chastota vektoriga ega. s da uchraydigan va har [l,r] shartini qanoatlantiruvchi qirra uzunligini, ajratgichgacha bo‘lgan qismini qo‘shing.
+235C|Cyclical Quest|2700|sam,sam-app,booth|Namunaning siklik rotatsiyalarini matnda qidiring.|SAM da ikki nusxali namuna bo‘ylab yurib uzunligi m ga mos holatlarning endpos sonini yig‘ing; takroriy rotatsiyani bir marta sanang.
+932G|Palindrome Partition|2900|eertree,pal-dp,periods|Satr uchlaridan navbat bilan belgi olib yangi satr tuzing.|Yangi T da s ning chap va o‘ng uchidan navbatlab belgilar yoziladi. Masala T ni juft uzunlikdagi palindromlarga bo‘lish usullari soniga aylanadi. Prefiks DP ni palindromik suffikslar bo‘yicha yuriting; Eertree series link bilan O(n log n) guruhlang.
+825F|String Compression|2400|periods,runs,pal-dp|Har intervalning eng kichik davrini biling.|Har startdan prefix/Z bilan davrlarni hisoblang; prefiks DP da kodlangan interval narxini minimallashtiring.
+526D|Om Nom and Necklace|2200|periods,zfunc,runs|Takroriy prefikslar va qolgan qismini tekshiring.|Z yoki prefiks funksiya bilan davr karralaridagi takrorlanishlarni topib, yaroqli uzunliklarni interval sifatida belgilang.
+427D|Match & Catch|2200|suffix-array,kasai,suffix-app|Ikki satrda aynan bittadan uchraydigan umumiy bo‘lak kerak.|LCP orqali umumiy prefiks va har manbadagi boshqa suffikslar bilan moslik chegaralarini solishtiring.
+452E|Three strings|2400|suffix-array,kasai,sam|Uch manbaning uchrash chastotalarini ko‘paytiring.|LCP daraxti yoki DSU birlashishlarida uch manbaga tegishli suffiks sonlarini yig‘ing.
+873F|Forbidden Indices|2400|sam,suffix-array,kasai|Faqat ruxsatli oxirgi indekslarni sanang.|SAM endpos hisobiga faqat ruxsatli prefikslarni qo‘shib, uzunlik va chastota ko‘paytmasini maksimallashtiring.
+633C|Spy Syndrome 2|1900|trie,aho-dp,hash|Lug‘at yordamida kodlangan satrni ajrating.|So‘zlarni masaladagi normalizatsiya bilan Trie ga joylang; prefiks DP va oldingi tanlov orqali javobni tiklang.
+727E|Games on a CD|2300|hash,booth,anagram|Har bir blok uchun hash va asl indeks kerak.|Har siklik offsetda bloklarni lug‘at bilan solishtiring; bir indeksni qayta ishlatmaslikni tekshiring.
+1984D|"a" String Problem|2000|zfunc,periods,runs|Birinchi va oxirgi a bo‘lmagan belgilar orasidagi takroriy yadroni aniqlang.|Faqat a bo‘lsa javob n−1. Aks holda birinchi a bo‘lmagan belgidan boshlanuvchi, oxiri ham a bo‘lmagan yadrolarni sinang. Z va keyingi a bo‘lmagan indeks bilan barcha yadrolarning tengligini tekshiring; yadro orasidagi minimal a bo‘shlig‘i chap/ort qo‘shimchalar yig‘indisini chegaralaydi. Bosh va oxir a sonlari ichida shu tengsizlikdagi juftlarni sanang.
+1721E|Prefix Function Queries|2200|prefix,kmp-automaton,kmp|Asosiy prefiks funksiyasini har so‘rovda boshidan hisoblamang.|Asosiy satr uchun avtomat o‘tishlarini tayyorlang; qo‘shimcha satrda yangi prefiks qiymatlarini hisoblang.
+2050E|Three Strings|1500|lcs,edit-distance,distinct-subseq|Ikki satrni birlashtirishdagi (i,j) holatini saqlang.|DP[i][j] da c ning i+j prefiksiga mos kelmaydigan belgilar minimumi; a yoki b dan navbatdagi belgini tanlang.
+1999D|Slavic's Exam|1100|subseq-automaton,wildcard-regex,window|Namuna belgilarini eng erta mos pozitsiyaga qo‘ying.|? ni navbatdagi zarur belgiga almashtiring; qolgan ? larni ixtiyoriy harf bilan to‘ldiring.
+1709C|Recover an RBS|1800|brackets,strings|? belgilarini balansga qarab to‘ldiring.|Kerakli ochuvchi qavslarni avval joylashtiring; chegaradagi oxirgi ochuvchi va birinchi yopuvchini almashtirish yaroqliligini tekshiring.
+1886C|Decreasing String|1600|lexsort,strings|Joriy uzunlikdan qaysi bo‘lak kerakligini toping.|Monoton stek bilan kerakli miqdorda o‘chiring, qolgan indeksni o‘qing.
+1660F1|Promising String (easy version)|1700|anagram,mo|Prefiks balanslaridan interval xossasini oling.|Kichik variantda barcha intervallarni tekshirib, manfiy balans va uchga bo‘linish shartini tekshiring.
+1660F2|Promising String (hard version)|2100|anagram,mo,segment-hash|Prefiks balanslarini modulo 3 bo‘yicha guruhlang.|Har qoldiq uchun tartiblangan prefiks balanslarini Fenwick orqali sanang.
+2008E|Alternating String|1500|anagram,window|Juft va toq indekslar chastotalarini ajrating.|Juft uzunlikda har paritet uchun maksimum; toqda bir o‘chirishdan keyingi paritet almashinuvini prefiks/suffiks bilan tekshiring.
+2005C|Lazy Narek|1800|kmp-automaton,aho-dp,distinct-subseq|Narek so‘zining qaysi belgisi kutilayotganini holatda saqlang.|Har satrni olish yoki tashlash bo‘yicha 5 holatli DP; to‘liq sikl va ortiqcha belgilar ballini hisoblang.
+1624E|Masha-forgetful|2000|trie,hash,parsing|Uzunligi 2 yoki 3 bo‘lgan bo‘laklar yetarli.|Bo‘laklarga manba indekslarini bog‘lang, maqsad prefiksini 2/3 uzunliklar bilan DP orqali tiklang.
+1781C|Equal Frequencies|1600|anagram,lexsort|Turli harflar soni n ni bo‘lishi kerak.|Har mumkin bo‘lgan alifbo hajmida eng katta chastotalarni tanlang va almashtirishlarni minimallashtiring.
+1748B|Diverse Substrings|1400|window,anagram|Raqamli alifboda yaroqli uzunlik chegaralangan.|Har startdan ko‘pi bilan 100 belgini tekshiring; maksimal chastota turli belgilar sonidan oshmasin.
+1789B|Serval and Inversion Magic|800|center,pal-hash|Simmetrik juftlarning farqini yozing.|Mos kelmaydigan juftlar bitta uzluksiz blok bo‘lishi kerak.
+1676C|Most Similar Words|800|naive,encoding,fft-wildcard|Har ikki so‘z uchun harflar masofasini yig‘ing.|Barcha juftliklarni va har pozitsiyadagi mutlaq kod farqini tekshirib minimumni oling.
+1674C|Infinite Replacement|1000|strings,periods|Almashtiruvchi satrda a borligini tekshiring.|t=a bo‘lsa 1; t ichida a bo‘lsa cheksiz; aks holda 2^len(s).
+1796B|Asterisk-Minor Template|1000|wildcard-regex,naive|Umumiy chekka harf yoki ikki belgili bo‘lak qidiring.|Birinchi yoki oxirgi harflar tengligi, so‘ng umumiy uzunligi 2 bo‘lgan qism satrni tekshiring.
+1697C|awoo's Favorite Problem|1400|strings,window,subseq-automaton|b larni olib tashlab qolgan tartibni tekshiring.|a faqat o‘ngga, c faqat chapga siljiy oladi; b siz ketma-ketlik va indeks shartlarini solishtiring.
+1609B|William the Vigilant|1100|segment-hash,naive,window|Bir o‘zgarish faqat uchta abc oynasiga ta’sir qiladi.|Yangilashdan oldin va keyin i atrofidagi startlarni tekshirib global sonni saqlang.
+1619A|Square String?|800|runs,periods,strings|Uzunlik juft va ikki yarmi teng bo‘lishi kerak.|Satrni teng ikkiga ajratib bevosita taqqoslang.
+71A|Way Too Long Words|800|strings,fastio,encoding|Uzun so‘zning birinchi va oxirgi harfini saqlang.|Uzunlik 10 dan katta bo‘lsa ichki belgilar sonini ikki chekka orasiga yozing.
+112A|Petya and Strings|800|encoding,lexsort,strings|Katta-kichik harflarni bir xil shaklga keltiring.|Lowercase qilib leksikografik taqqoslang.
+236A|Boy or Girl|800|encoding,anagram|Turli harflarni sanang.|Set yoki 26 bitli niqob va paritet.
+339A|Helpful Maths|800|parsing,lexsort,strings|Operandlarni ajratib saralang.|Raqamlarni ajrating, saralang va + bilan birlashtiring.
+281A|Word Capitalization|800|encoding,strings|Faqat birinchi belgini katta qiling.|Birinchi harfni uppercase, qolgan suffiksni o‘zgartirmang.
+59A|Word|800|encoding,anagram|Katta va kichik harflar sonini solishtiring.|Ko‘pchilik shakliga o‘tkazing; tenglikda lowercase.
+118A|String Task|1000|encoding,strings,fastio|Unlilarni olib tashlang.|Kichik harfga aylantiring; qolgan harf oldiga nuqta qo‘shing.
+734A|Anton and Danik|800|anagram,fastio|A va D sonini sanang.|Ikki chastotani taqqoslab g‘olib yoki tenglikni chiqaring.
+96A|Football|900|window,runs,periods|Ketma-ket bir xil belgilar uzunligini kuzating.|Run uzunligi kamida 7 bo‘lsa YES.
+41A|Translation|800|strings,center|Ikkinchi satr birinchining teskarisimi?|Teskari tartibda to‘liq taqqoslang.
+58A|Chat room|1000|subseq-automaton,distinct-subseq,strings|hello harflarini tartib bilan qidiring.|Bitta ko‘rsatkichni kerakli harf uchraganda oshiring.
+520A|Pangram|800|encoding,anagram|26 harfning barchasi uchrashi kerak.|Lowercase va set/bitmask yordamida tekshiring.
+141A|Amusing Joke|800|anagram,strings|Ikki ismning umumiy chastotasi bilan uchinchisini solishtiring.|Har bir harf sonini tenglikka tekshiring.
+2132A|Homework|800|strings,fastio|Har belgi qaysi uchga qo‘shilishini kuzating.|Deque orqali oldiga yoki oxiriga qo‘shing.
+2125A|Difficult Contest|800|lexsort,strings|Taqiqlangan ketma-ketliklarni buzadigan tartib tanlang.|Harflarni kamayish tartibida saralash orqali FFT va NTT bo‘laklarini yo‘qoting.
+2044B|Normal Problem|800|strings,encoding|Teskari satrda p va q ni almashtiring.|Reverse qilib p/q ni o‘zaro almashtiring, w o‘zgarmaydi.
+2039B|Shohag Loves Strings|1000|center,manacher,eertree|Uzunligi 2 yoki 3 bo‘lgan kichik bo‘laklarni tekshiring.|Qo‘shni teng harflar yoki uchta turli harfli bo‘lakni toping; aks holda -1.
+2000A|Primary Task|800|parsing,strings|10 prefiksi va keyingi daraja yozuvini tekshiring.|Daraja 2 dan kam emas va boshlang‘ich nol yo‘q bo‘lishi kerak.
+1997A|Strong Password|800|strings,window|Qo‘shni teng harflar orasiga boshqa harf qo‘shing.|Birinchi teng qo‘shni juftlikni ajrating; bo‘lmasa uchiga farqli harf qo‘shing.
+1985A|Creating Words|800|strings,fastio|Birinchi harflarni o‘zaro almashtiring.|Satrlarning qolgan belgilarini saqlang.
+1922A|Tricky Template|800|wildcard-regex,encoding|Bir pozitsiyada c harfi a va b dan farqli bo‘lsin.|Shu pozitsiyaga katta harfli cheklov, qolganiga a/b ga mos shablon tanlash mumkin.
+1915D|Unnatural Language Processing|900|parsing,strings|Bo‘g‘inlarni CV yoki CVC ko‘rinishida ajrating.|Oxirdan qarab unli bo‘lsa CV, undosh bo‘lsa CVC uzunligida ajrating.
+1914A|Problemsolving Log|800|encoding,anagram|Har masala harfi uchun talab qilinadigan uchrash soni bor.|A uchun 1, B uchun 2 va hokazo chegarani tekshiring.
+1907B|YetnotherrokenKeoard|1000|strings,parsing|b va B mos registrdagi oxirgi belgini o‘chiradi.|Katta va kichik indekslar uchun alohida stek; tirik indekslarni tartibda chiqaring.
+1898A|Milica and String|800|anagram,strings|B lar sonini maqsad bilan solishtiring.|Birinchi yetarli miqdordagi A yoki B ni topib, prefiksni qarama-qarshi harfga aylantiring.
+1862A|Gift Carpet|800|hash-2d,subseq-automaton|Ustunlar bo‘ylab vika ketma-ketligini qidiring.|Har ustunda navbatdagi harfni qidiring; topilsa keyingi harfga o‘ting.
+1850C|Word on the Paper|800|hash-2d,encoding,fastio|Matritsadagi nuqta bo‘lmagan harflarni o‘qing.|Qatorlar bo‘yicha skanerlab harflarni yig‘ing.
+1846B|Rudolph and Tic-Tac-Toe|800|hash-2d,naive|Qator, ustun va diagonallarni tekshiring.|Uch teng nuqta bo‘lmagan belgi yutadi.
+1840A|Cipher Shifer|800|strings,window|Har bo‘lakning boshlanish va tugash harfi teng.|Birinchi harfni yozib, uning navbatdagi uchrashigacha sakrang.
+1833A|Musical Puzzle|800|hash,rabin-karp,strings|Uzunligi 2 bo‘lgan turli bo‘laklarni sanang.|Har qo‘shni juftlikni set ga qo‘shing.
+1829A|Love Story|800|naive,encoding|codeforces bilan har indeksni solishtiring.|Farqli belgilar sonini hisoblang.
+1821C|Tear It Apart|1300|runs,window|Har harf uchun u uchramaydigan eng uzun bo‘lakni toping.|Maksimal bo‘shliqning ikkiga qisqarish bosqichlari sonini minimallashtiring.
+1820A|Yura's New Name|800|strings,brackets|Ketma-ket pastki chiziqlarni ajrating.|Bosh/oxir va qo‘shni _ lar uchun yetishmaydigan ^ larni sanang; yolg‘iz ^ alohida.
+1807C|Find and Replace|800|encoding,anagram|Har harf faqat bitta indeks paritetida kelishi kerak.|Har harf uchun birinchi paritetni saqlab ziddiyatni tekshiring.
+1800A|Is It a Cat?|800|strings,parsing,runs|Registrni normallashtiring va qo‘shni takrorlarni siqing.|Siqilgan satr meow ga teng bo‘lishi kerak.
+1796A|Typical Interview Problem|800|kmp,naive,rabin-karp|FB takroriy ketma-ketligida namunani qidiring.|Yetarli uzun F/B matnini yaratib substring tekshiring.
+1795A|Two Towers|800|strings,brackets|Ikki minorani birlashtirib qo‘shni tenglarni sanang.|Ikkinchi satrni teskari ulab, teng qo‘shnilar soni ko‘pi bilan bir ekanini tekshiring.
+1791A|Codeforces Checking|800|encoding,naive|Harf codeforces ichidami?|Oddiy membership tekshiruvi.
+1790A|Polycarp and the Day of Pi|800|prefix,naive|Pi raqamlari bilan birinchi farqqacha yuring.|Umumiy prefiks uzunligini chiqaring.
+1760B|Atilla's Favorite Problem|800|encoding,fastio|Eng katta harf kodini toping.|a dan maksimal harfgacha alifbo uzunligini chiqaring.
+1759A|Yes-Yes?|800|periods,naive,rabin-karp|Yes davriy matnida namunani qidiring.|Yetarlicha takrorlangan Yes ichida moslik borligini tekshiring.
+1741A|Compare T-Shirt Sizes|800|lexsort,parsing|Oxirgi S/M/L turi, keyin X soni muhim.|S uchun ko‘proq X kichikroq, L uchun kattaroq o‘lcham.
+1737A|Ela Sorting Books|900|lexsort,anagram|Harflar chastotasidan guruhlarni optimal to‘ldiring.|Guruh uzunligi n/k; kichik harflarni ketma-ket ajratib mex ni toping.
+1703C|Cypher|800|parsing,encoding|U va D aylana bo‘ylab raqamni o‘zgartiradi.|Mod 10 orqali har raqamning o‘zgarishlarini yig‘ing.
+1703A|YES or YES?|800|encoding,strings|Registrni hisobga olmang.|Lowercase natijani yes bilan taqqoslang.
+1650A|Deletions of Two Adjacent Letters|800|strings,window|Qoladigan belgining indeksi juft bo‘lishi kerak.|Maqsad harfi juft nolinchi indeksda borligini tekshiring.
+1607A|Linear Keyboard|800|encoding,anagram|Har harfning klaviaturadagi indeksini saqlang.|Qo‘shni yoziladigan harflar indekslari mutlaq farqlarini yig‘ing.
+220B|Little Elephant and Array|1800|mo|Chastotasi o‘z qiymatiga teng sonlar hisoblagichini saqlang.|Mo da add/remove oldidan eski tenglik hissasini olib, keyin yangi hissani qo‘shing.
+86D|Powerful array|2200|mo|Har qiymatning x·cnt² hissasini yangilang.|Oyna siljiganda faqat bitta qiymatning kvadrat hissasi o‘zgaradi; long ishlating.
+617E|XOR and Favorite Number|2200|mo,anagram|Prefiks XOR juftliklariga o‘ting.|Mo oynasida x qo‘shilganda cnt[x XOR k] ni javobga qo‘shing; o‘chirishda avval cnt[x] ni kamaytiring.
+375D|Tree and Queries|2400|mo|Subtree ni Euler tartibida intervalga aylantiring.|Mo bilan rang chastotalari va kamida k marta uchraydigan ranglar sonini yuriting.

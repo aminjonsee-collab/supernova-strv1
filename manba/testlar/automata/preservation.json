@@ -1,0 +1,15 @@
+{
+  "previous": 473,
+  "unchanged": 465,
+  "changed": [
+    "README.md",
+    "assets/js/content.js",
+    "index.html",
+    "manba/catalog-qoshimcha.json",
+    "manba/curriculum.json",
+    "manba/lugat.json",
+    "manba/testlar/palindromes/test_content.js",
+    "sw.js"
+  ],
+  "missing": []
+}

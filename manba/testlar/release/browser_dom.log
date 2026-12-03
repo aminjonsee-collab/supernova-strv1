@@ -1,0 +1,19 @@
+PASS desktop bosh sahifa va 45 roadmap katagi
+PASS roadmap ochish/yopish
+PASS Ctrl+K, masala turi, Enter marshrut
+PASS progress va takrorlash bosh sahifada
+PASS qidiruv klaviatura, Escape va fokus qaytishi
+PASS dars bo‘limiga chuqur havola va fokus
+PASS algoritm yordamchisi va 90 qatorli jadval
+PASS shablonlar, til, qidiruv va clipboard handler (test clipboard)
+PASS lug‘at chuqur havola
+PASS 45 dars va masalalar DOM regressiyasi
+PASS 20 visualizer va Step Player DOM regressiyasi
+PASS Kanban due filter va pointer drag/drop
+PASS dark mavzu va test-storage
+PASS 390px mobil navigatsiya, dark, shablon
+PASS mobil dars mundarijasi
+PASS mobil Kanban holati, overflow
+PASS export Blob va eski JSON import mosligi
+PASS 404 marshruti
+PASS JS pageerror yo‘q

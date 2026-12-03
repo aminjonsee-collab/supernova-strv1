@@ -1,0 +1,3390 @@
+[
+  {
+    "id": "cf-126B",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "126B",
+    "title": "Password",
+    "url": "https://codeforces.com/problemset/problem/126/B",
+    "difficulty": "medium",
+    "rating": 1700,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "prefix",
+      "kmp",
+      "zfunc",
+      "periods"
+    ],
+    "lessonIds": [
+      "prefix"
+    ],
+    "hint": "Eng uzun ichkarida ham uchragan borderni toping.",
+    "analysis": "Pi zanjiridagi chegaralarni ichki prefiks maksimumi bilan tekshiring.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-432D",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "432D",
+    "title": "Prefixes and Suffixes",
+    "url": "https://codeforces.com/problemset/problem/432/D",
+    "difficulty": "hard",
+    "rating": 2000,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "prefix",
+      "kmp",
+      "periods"
+    ],
+    "lessonIds": [
+      "prefix",
+      "kmp",
+      "periods"
+    ],
+    "hint": "Har prefiksning uchrashlar sonini yig‘ing.",
+    "analysis": "Pi daraxtida hisoblarni uzun prefiksdan qisqasiga uzating, border zanjirini chiqaring.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": [
+      "kmp"
+    ]
+  },
+  {
+    "id": "cf-471D",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "471D",
+    "title": "MUH and Cube Walls",
+    "url": "https://codeforces.com/problemset/problem/471/D",
+    "difficulty": "medium",
+    "rating": 1800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "kmp",
+      "zfunc",
+      "naive"
+    ],
+    "lessonIds": [
+      "kmp",
+      "zfunc"
+    ],
+    "hint": "Balandliklar o‘rniga qo‘shni farqlarni oling.",
+    "analysis": "Namuna farqlari ketma-ketligini matn farqlarida KMP bilan qidiring; m=1 alohida.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": [
+      "zfunc"
+    ]
+  },
+  {
+    "id": "cf-631D",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "631D",
+    "title": "Messenger",
+    "url": "https://codeforces.com/problemset/problem/631/D",
+    "difficulty": "hard",
+    "rating": 2100,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "kmp",
+      "strings",
+      "naive"
+    ],
+    "lessonIds": [
+      "kmp"
+    ],
+    "hint": "Bir xil qo‘shni harflarning runlarini birlashtiring.",
+    "analysis": "Ichki runlar aniq teng, birinchi va oxirgi run yetarlicha uzun bo‘lishi kerak; KMP ishlating.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-535D",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "535D",
+    "title": "Tavas and Malekas",
+    "url": "https://codeforces.com/problemset/problem/535/D",
+    "difficulty": "medium",
+    "rating": 1900,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "zfunc",
+      "periods",
+      "kmp"
+    ],
+    "lessonIds": [
+      "kmp",
+      "zfunc"
+    ],
+    "hint": "Majburiy nusxalarning kesishishini tekshiring.",
+    "analysis": "Z orqali ustma-ust prefiks-suffiks mosligini tekshiring; bo‘sh joylar uchun 26 darajasini hisoblang.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": [
+      "kmp"
+    ]
+  },
+  {
+    "id": "cf-514C",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "514C",
+    "title": "Watto and Mechanism",
+    "url": "https://codeforces.com/problemset/problem/514/C",
+    "difficulty": "hard",
+    "rating": 2000,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "trie",
+      "hash",
+      "rabin-karp"
+    ],
+    "lessonIds": [
+      "rabin-karp",
+      "hash"
+    ],
+    "hint": "Aynan bitta harf farqli bo‘lishi kerak.",
+    "analysis": "Har pozitsiyadagi boshqa belgilar bilan hash so‘rovi yoki Trie bo‘ylab bitta xato bilan yurish.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": [
+      "rabin-karp",
+      "hash"
+    ]
+  },
+  {
+    "id": "cf-1200E",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1200E",
+    "title": "Compress Words",
+    "url": "https://codeforces.com/problemset/problem/1200/E",
+    "difficulty": "hard",
+    "rating": 2000,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "prefix",
+      "kmp",
+      "zfunc",
+      "hash-lcp"
+    ],
+    "lessonIds": [
+      "hash-lcp"
+    ],
+    "hint": "Joriy javob suffiksi va yangi so‘z prefiksini tutashtiring.",
+    "analysis": "Eng uzun overlapni prefiks funksiyasi bilan topib, faqat qolgan belgilarni qo‘shing.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": [
+      "hash-lcp"
+    ]
+  },
+  {
+    "id": "cf-1326D1",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1326D1",
+    "title": "Prefix-Suffix Palindrome (Easy version)",
+    "url": "https://codeforces.com/problemset/problem/1326/D1",
+    "difficulty": "medium",
+    "rating": 1500,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "center",
+      "manacher",
+      "pal-hash"
+    ],
+    "lessonIds": [
+      "center",
+      "manacher",
+      "pal-hash"
+    ],
+    "hint": "Ikki uchdagi teng belgilarni ajrating.",
+    "analysis": "Qolgan intervalning eng uzun palindromik prefiksi yoki suffiksini tanlang.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": [
+      "manacher",
+      "pal-hash"
+    ]
+  },
+  {
+    "id": "cf-1326D2",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1326D2",
+    "title": "Prefix-Suffix Palindrome (Hard version)",
+    "url": "https://codeforces.com/problemset/problem/1326/D2",
+    "difficulty": "medium",
+    "rating": 1800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "manacher",
+      "pal-hash",
+      "eertree",
+      "prefix"
+    ],
+    "lessonIds": [
+      "manacher",
+      "eertree",
+      "pal-hash"
+    ],
+    "hint": "Tashqi mos juftlarni saqlang.",
+    "analysis": "Ichki interval uchun Manacher yoki prefiks funksiya orqali maksimal palindromik chekka bo‘lakni toping.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": [
+      "eertree",
+      "pal-hash"
+    ]
+  },
+  {
+    "id": "cf-1537E1",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1537E1",
+    "title": "Erase and Extend (Easy Version)",
+    "url": "https://codeforces.com/problemset/problem/1537/E1",
+    "difficulty": "medium",
+    "rating": 1600,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "lexsort",
+      "booth",
+      "duval",
+      "periods"
+    ],
+    "lessonIds": [
+      "duval"
+    ],
+    "hint": "Takrorlanadigan eng yaxshi prefiksni tanlang.",
+    "analysis": "Har prefiksning k belgigacha takrorlangan variantini taqqoslash mumkin.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": [
+      "duval"
+    ]
+  },
+  {
+    "id": "cf-1537E2",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1537E2",
+    "title": "Erase and Extend (Hard Version)",
+    "url": "https://codeforces.com/problemset/problem/1537/E2",
+    "difficulty": "hard",
+    "rating": 2200,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "duval",
+      "booth",
+      "hash-lcp",
+      "periods"
+    ],
+    "lessonIds": [
+      "hash-lcp"
+    ],
+    "hint": "Eng yaxshi prefiksni chiziqli taqqoslash bilan tanlang.",
+    "analysis": "Joriy prefiksning davriy davomiga keyingi belgini solishtirib nomzodni qisqartiring; k belgigacha takrorlang.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": [
+      "hash-lcp"
+    ]
+  },
+  {
+    "id": "cf-1968G1",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1968G1",
+    "title": "Division + LCP (easy version)",
+    "url": "https://codeforces.com/problemset/problem/1968/G1",
+    "difficulty": "medium",
+    "rating": 1900,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "zfunc",
+      "hash-lcp",
+      "kmp"
+    ],
+    "lessonIds": [
+      "kmp",
+      "zfunc",
+      "hash-lcp"
+    ],
+    "hint": "Berilgan uzunlikdagi prefiksning kesishmaydigan uchrashlarini sanang.",
+    "analysis": "Z va greedy yordamida tekshirish; uzunlik bo‘yicha binary search.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": [
+      "kmp",
+      "hash-lcp"
+    ]
+  },
+  {
+    "id": "cf-1968G2",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1968G2",
+    "title": "Division + LCP (hard version)",
+    "url": "https://codeforces.com/problemset/problem/1968/G2",
+    "difficulty": "hard",
+    "rating": 2200,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "zfunc",
+      "hash-lcp",
+      "segment-hash"
+    ],
+    "lessonIds": [
+      "zfunc",
+      "hash-lcp",
+      "segment-hash"
+    ],
+    "hint": "Ko‘p k uchun prefiks uzunligining monotonligini ishlating.",
+    "analysis": "Z qiymatlari bilan keyingi yetarli uchrashni topadigan tuzilma quring; k va uzunlik chegaralari bo‘yicha javoblarni tezlashtiring.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": [
+      "hash-lcp",
+      "segment-hash"
+    ]
+  },
+  {
+    "id": "cf-2010C2",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "2010C2",
+    "title": "Message Transmission Error (hard version)",
+    "url": "https://codeforces.com/problemset/problem/2010/C2",
+    "difficulty": "medium",
+    "rating": 1700,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "prefix",
+      "zfunc",
+      "periods"
+    ],
+    "lessonIds": [
+      "prefix",
+      "zfunc",
+      "periods"
+    ],
+    "hint": "Overlap satr uzunligining yarmidan katta bo‘lishi kerak.",
+    "analysis": "Eng uzun xos border uzunligini tekshirib, mos nusxani chiqaring.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": [
+      "zfunc"
+    ]
+  },
+  {
+    "id": "cf-963D",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "963D",
+    "title": "Frequency of String",
+    "url": "https://codeforces.com/problemset/problem/963/D",
+    "difficulty": "hard",
+    "rating": 2500,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "aho-corasick",
+      "window",
+      "aho-dp"
+    ],
+    "lessonIds": [
+      "aho-corasick"
+    ],
+    "hint": "Har namunaning uchrash indekslarini tartibda saqlang.",
+    "analysis": "AC yordamida uchrashlar ro‘yxatini tuzing; k ta ketma-ket uchrashni qamrovchi eng qisqa intervalni toping.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-710F",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "710F",
+    "title": "String Set Queries",
+    "url": "https://codeforces.com/problemset/problem/710/F",
+    "difficulty": "hard",
+    "rating": 2400,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "aho-corasick",
+      "aho-dp",
+      "trie"
+    ],
+    "lessonIds": [
+      "aho-corasick",
+      "aho-dp"
+    ],
+    "hint": "Dinamik namunalar to‘plamini logarifmik guruhlarga ajrating.",
+    "analysis": "Qo‘shish va o‘chirishlar uchun alohida binar guruh AC avtomatlari; ikki hisobning ayirmasi.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": [
+      "aho-dp"
+    ]
+  },
+  {
+    "id": "cf-1437G",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1437G",
+    "title": "Death DBMS",
+    "url": "https://codeforces.com/problemset/problem/1437/G",
+    "difficulty": "hard",
+    "rating": 2600,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "aho-corasick",
+      "aho-dp",
+      "segment-hash"
+    ],
+    "lessonIds": [
+      "aho-corasick",
+      "aho-dp",
+      "segment-hash"
+    ],
+    "hint": "Failure daraxtida ajdodlar so‘rovi kerak.",
+    "analysis": "AC holatlari uchun failure daraxtini qurib, og‘ir-yengil ajratish va maksimum tuzilmasi bilan vaznlarni boshqaring.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": [
+      "aho-dp",
+      "segment-hash"
+    ]
+  },
+  {
+    "id": "cf-1327G",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1327G",
+    "title": "Letters and Question Marks",
+    "url": "https://codeforces.com/problemset/problem/1327/G",
+    "difficulty": "hard",
+    "rating": 2800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "aho-dp",
+      "aho-corasick",
+      "wildcard-regex"
+    ],
+    "lessonIds": [
+      "aho-corasick",
+      "aho-dp",
+      "wildcard-regex"
+    ],
+    "hint": "Jokerlarga berilgan harflar niqobini DP ga kiriting.",
+    "analysis": "AC holati va ishlatilgan harflar maskasi bo‘yicha maksimal ball DP; chiqish qiymatini o‘tishda qo‘shing.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": [
+      "aho-corasick"
+    ]
+  },
+  {
+    "id": "cf-1202E",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1202E",
+    "title": "You Are Given Some Strings...",
+    "url": "https://codeforces.com/problemset/problem/1202/E",
+    "difficulty": "hard",
+    "rating": 2400,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "aho-corasick",
+      "aho-dp",
+      "prefix"
+    ],
+    "lessonIds": [
+      "prefix",
+      "aho-corasick",
+      "aho-dp"
+    ],
+    "hint": "Kesimning chapida tugaydigan va o‘ngida boshlanadigan namunalarni sanang.",
+    "analysis": "Matn va teskari matnda AC hisoblari; har kesim uchun ikki hisobni ko‘paytiring.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": [
+      "prefix",
+      "aho-dp"
+    ]
+  },
+  {
+    "id": "cf-914F",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "914F",
+    "title": "Substrings in a String",
+    "url": "https://codeforces.com/problemset/problem/914/F",
+    "difficulty": "hard",
+    "rating": 3000,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "shift-and",
+      "segment-hash",
+      "naive"
+    ],
+    "lessonIds": [
+      "shift-and",
+      "segment-hash"
+    ],
+    "hint": "Har harf uchun pozitsiyalar bitsetini saqlang.",
+    "analysis": "Namuna harflari bitsetlarini siljitib AND qiling; intervaldagi mos boshlanishlarni sanang.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": [
+      "segment-hash"
+    ]
+  },
+  {
+    "id": "cf-86C",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "86C",
+    "title": "Genetic engineering",
+    "url": "https://codeforces.com/problemset/problem/86/C",
+    "difficulty": "hard",
+    "rating": 2500,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "aho-dp",
+      "aho-corasick",
+      "kmp-automaton"
+    ],
+    "lessonIds": [
+      "kmp-automaton",
+      "aho-corasick",
+      "aho-dp"
+    ],
+    "hint": "Namunalar bilan qoplangan oxirgi pozitsiyani holatga kiriting.",
+    "analysis": "AC holati va qoplanmagan suffiks uzunligi bo‘yicha DP; qoplovchi namuna kelganda yangilang.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": [
+      "kmp-automaton",
+      "aho-corasick"
+    ]
+  },
+  {
+    "id": "cf-455B",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "455B",
+    "title": "A Lot of Games",
+    "url": "https://codeforces.com/problemset/problem/455/B",
+    "difficulty": "medium",
+    "rating": 1900,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "trie-game",
+      "trie"
+    ],
+    "lessonIds": [
+      "trie",
+      "trie-game"
+    ],
+    "hint": "Yutish va yutqazish mumkinligini alohida hisoblang.",
+    "analysis": "Trie barglaridan normal va teskari terminal shartli ikki DP yuriting; ildiz holatlari va k pariteti javob beradi.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset/problem/455/B"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-528D",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "528D",
+    "title": "Fuzzy Search",
+    "url": "https://codeforces.com/problemset/problem/528/D",
+    "difficulty": "hard",
+    "rating": 2500,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "fft-wildcard",
+      "shift-and",
+      "naive"
+    ],
+    "lessonIds": [
+      "shift-and",
+      "fft-wildcard"
+    ],
+    "hint": "Har harf uchun k masofada uchrash indikatorini yasang.",
+    "analysis": "Matn indikatorlarini namunaning teskari indikatorlari bilan konvolyutsiya qiling; barcha pozitsiyalar qoplanishini tekshiring.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset/problem/528/D"
+    ],
+    "relatedPractice": [
+      "shift-and"
+    ]
+  },
+  {
+    "id": "cf-827E",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "827E",
+    "title": "Rusty String",
+    "url": "https://codeforces.com/problemset/problem/827/E",
+    "difficulty": "hard",
+    "rating": 2700,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "fft-wildcard",
+      "periods",
+      "runs"
+    ],
+    "lessonIds": [
+      "fft-wildcard"
+    ],
+    "hint": "Ikki zid belgining qaysi masofada uchrashini aniqlang.",
+    "analysis": "Konvolyutsiya yordamida taqiqlangan masofalarni toping; har davrning karralarini tekshiring.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset/problem/827/E"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-954I",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "954I",
+    "title": "Yet Another String Matching Problem",
+    "url": "https://codeforces.com/problemset/problem/954/I",
+    "difficulty": "hard",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "fft-wildcard",
+      "shift-and",
+      "naive"
+    ],
+    "lessonIds": [
+      "shift-and",
+      "fft-wildcard"
+    ],
+    "hint": "Har ikki harf uchun tekislanishdagi to‘qnashuvni toping.",
+    "analysis": "Konvolyutsiyalar bilan har siljishdagi harflar grafigini hosil qiling; komponentlar orqali almashtirish sonini toping.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset/problem/954/I"
+    ],
+    "relatedPractice": [
+      "shift-and"
+    ]
+  },
+  {
+    "id": "cf-472G",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "472G",
+    "title": "Design Tutorial: Increase the Constraints",
+    "url": "https://codeforces.com/problemset/problem/472/G",
+    "difficulty": "hard",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "shift-and",
+      "fft-wildcard",
+      "hash-lcp"
+    ],
+    "lessonIds": [
+      "hash-lcp",
+      "shift-and",
+      "fft-wildcard"
+    ],
+    "hint": "Ko‘p bitlarni bitta mashina so‘zida qayta ishlang.",
+    "analysis": "Ikkilik bo‘laklarning Hamming masofasini XOR va popcount bloklari bilan hisoblashni ko‘rib chiqing.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset/problem/472/G"
+    ],
+    "relatedPractice": [
+      "hash-lcp",
+      "fft-wildcard"
+    ]
+  },
+  {
+    "id": "cf-754E",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "754E",
+    "title": "Dasha and cyclic table",
+    "url": "https://codeforces.com/problemset/problem/754/E",
+    "difficulty": "hard",
+    "rating": 2600,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "hash-2d",
+      "fft-wildcard",
+      "booth"
+    ],
+    "lessonIds": [
+      "hash-2d",
+      "fft-wildcard",
+      "booth"
+    ],
+    "hint": "Siklik matritsadagi siljishlarni konvolyutsiya bilan tekshiring.",
+    "analysis": "Matnni kerakli o‘lchamgacha davriy kengaytiring. Har harf uchun indikator matritsasini teskari namuna indikatori bilan konvolyutsiya qiling; barcha yig‘indi joker bo‘lmagan kataklar soniga teng bo‘lsa moslik. Qatorlar orasida yetarli nol joy qoldirib 1D FFT ham mumkin.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset/problem/754/E"
+    ],
+    "relatedPractice": [
+      "fft-wildcard",
+      "booth"
+    ]
+  },
+  {
+    "id": "cf-744E",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "744E",
+    "title": "Hongcow Masters the Cyclic Shift",
+    "url": "https://codeforces.com/problemset/problem/744/E",
+    "difficulty": "hard",
+    "rating": 3200,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "booth",
+      "duval",
+      "lexsort"
+    ],
+    "lessonIds": [
+      "duval"
+    ],
+    "hint": "So‘zlar konkatenatsiyasining qaysi siklik kesimlari yana lug‘at bilan ajratilishini o‘ylang.",
+    "analysis": "Yo‘nalish: so‘z chegaralaridan tashqaridagi siklik kesim va lug‘at segmentatsiyasi konfliktlarini izlang. Oddiy minimal rotatsiya kifoya emas; to‘liq editorial tasdiqlanmagan.",
+    "analysisType": "preliminary",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset/problem/744/E"
+    ],
+    "relatedPractice": [
+      "duval"
+    ]
+  },
+  {
+    "id": "cf-580E",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "580E",
+    "title": "Kefa and Watch",
+    "url": "https://codeforces.com/problemset/problem/580/E",
+    "difficulty": "hard",
+    "rating": 2500,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "segment-hash",
+      "periods",
+      "hash"
+    ],
+    "lessonIds": [
+      "hash",
+      "segment-hash"
+    ],
+    "hint": "Davr d uchun siljigan ikki interval tengligini tekshiring.",
+    "analysis": "Lazy segment daraxtida intervalni bitta raqamga tayinlash va hash so‘rovi; [l,r-d) va [l+d,r) ni solishtiring.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset/problem/580/E"
+    ],
+    "relatedPractice": [
+      "hash"
+    ]
+  },
+  {
+    "id": "cf-128B",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "128B",
+    "title": "String",
+    "url": "https://codeforces.com/problemset/problem/128/B",
+    "difficulty": "hard",
+    "rating": 2100,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "sam-app",
+      "suffix-app",
+      "lexsort"
+    ],
+    "lessonIds": [
+      "sam-app",
+      "suffix-app"
+    ],
+    "hint": "Qism satrlar leksikografik bloklar hosil qiladi.",
+    "analysis": "Suffix trie yoki SA/SAM da uchrashlar og‘irliklarini hisobga olib k-chi elementni toping; takroriy bo‘laklar ham sanalishini unutmang.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-123D",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "123D",
+    "title": "String",
+    "url": "https://codeforces.com/problemset/problem/123/D",
+    "difficulty": "hard",
+    "rating": 2300,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "sam",
+      "suffix-app",
+      "kasai"
+    ],
+    "lessonIds": [
+      "sam",
+      "kasai",
+      "suffix-app"
+    ],
+    "hint": "Har qism satrning uchrash soni muhim.",
+    "analysis": "SAM endpos chastotalari yoki LCP daraxti orqali bir xil bo‘laklarni guruhlab kombinatorik hissa hisoblang.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": [
+      "kasai"
+    ]
+  },
+  {
+    "id": "cf-316G3",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "316G3",
+    "title": "Good Substrings",
+    "url": "https://codeforces.com/problemset/problem/316/G3",
+    "difficulty": "hard",
+    "rating": 2400,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "sam",
+      "suffix-tree",
+      "suffix-app"
+    ],
+    "lessonIds": [
+      "sam",
+      "suffix-app",
+      "suffix-tree"
+    ],
+    "hint": "Har qism satrning barcha qoida satrlaridagi uchrash soni kerak.",
+    "analysis": "Barcha satrlar uchun turli ajratgichli umumlashgan suffiks daraxti quring. Har tugunda manbalar bo‘yicha barg sonini yig‘ing; qirra ichidagi barcha prefikslar bir xil chastota vektoriga ega. s da uchraydigan va har [l,r] shartini qanoatlantiruvchi qirra uzunligini, ajratgichgacha bo‘lgan qismini qo‘shing.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset/problem/316/G3"
+    ],
+    "relatedPractice": [
+      "suffix-tree"
+    ]
+  },
+  {
+    "id": "cf-316G2",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "316G2",
+    "title": "Good Substrings",
+    "url": "https://codeforces.com/problemset/problem/316/G2",
+    "difficulty": "hard",
+    "rating": 2200,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "sam",
+      "suffix-tree",
+      "suffix-app"
+    ],
+    "lessonIds": [
+      "sam",
+      "suffix-app",
+      "suffix-tree"
+    ],
+    "hint": "Har qism satrning barcha qoida satrlaridagi uchrash soni kerak.",
+    "analysis": "Barcha satrlar uchun turli ajratgichli umumlashgan suffiks daraxti quring. Har tugunda manbalar bo‘yicha barg sonini yig‘ing; qirra ichidagi barcha prefikslar bir xil chastota vektoriga ega. s da uchraydigan va har [l,r] shartini qanoatlantiruvchi qirra uzunligini, ajratgichgacha bo‘lgan qismini qo‘shing.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset/problem/316/G2"
+    ],
+    "relatedPractice": [
+      "suffix-tree"
+    ]
+  },
+  {
+    "id": "cf-235C",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "235C",
+    "title": "Cyclical Quest",
+    "url": "https://codeforces.com/problemset/problem/235/C",
+    "difficulty": "hard",
+    "rating": 2700,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "sam",
+      "sam-app",
+      "booth"
+    ],
+    "lessonIds": [
+      "sam",
+      "sam-app",
+      "booth"
+    ],
+    "hint": "Namunaning siklik rotatsiyalarini matnda qidiring.",
+    "analysis": "SAM da ikki nusxali namuna bo‘ylab yurib uzunligi m ga mos holatlarning endpos sonini yig‘ing; takroriy rotatsiyani bir marta sanang.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": [
+      "sam-app",
+      "booth"
+    ]
+  },
+  {
+    "id": "cf-932G",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "932G",
+    "title": "Palindrome Partition",
+    "url": "https://codeforces.com/problemset/problem/932/G",
+    "difficulty": "hard",
+    "rating": 2900,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "eertree",
+      "pal-dp",
+      "periods"
+    ],
+    "lessonIds": [
+      "eertree",
+      "pal-dp"
+    ],
+    "hint": "Satr uchlaridan navbat bilan belgi olib yangi satr tuzing.",
+    "analysis": "Yangi T da s ning chap va o‘ng uchidan navbatlab belgilar yoziladi. Masala T ni juft uzunlikdagi palindromlarga bo‘lish usullari soniga aylanadi. Prefiks DP ni palindromik suffikslar bo‘yicha yuriting; Eertree series link bilan O(n log n) guruhlang.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset/problem/932/G",
+      "https://codeforces.com/blog/OtterZ"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-825F",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "825F",
+    "title": "String Compression",
+    "url": "https://codeforces.com/problemset/problem/825/F",
+    "difficulty": "hard",
+    "rating": 2400,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "periods",
+      "runs",
+      "pal-dp"
+    ],
+    "lessonIds": [
+      "periods",
+      "pal-dp"
+    ],
+    "hint": "Har intervalning eng kichik davrini biling.",
+    "analysis": "Har startdan prefix/Z bilan davrlarni hisoblang; prefiks DP da kodlangan interval narxini minimallashtiring.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-526D",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "526D",
+    "title": "Om Nom and Necklace",
+    "url": "https://codeforces.com/problemset/problem/526/D",
+    "difficulty": "hard",
+    "rating": 2200,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "periods",
+      "zfunc",
+      "runs"
+    ],
+    "lessonIds": [
+      "zfunc"
+    ],
+    "hint": "Takroriy prefikslar va qolgan qismini tekshiring.",
+    "analysis": "Z yoki prefiks funksiya bilan davr karralaridagi takrorlanishlarni topib, yaroqli uzunliklarni interval sifatida belgilang.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": [
+      "zfunc"
+    ]
+  },
+  {
+    "id": "cf-427D",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "427D",
+    "title": "Match & Catch",
+    "url": "https://codeforces.com/problemset/problem/427/D",
+    "difficulty": "hard",
+    "rating": 2200,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "suffix-array",
+      "kasai",
+      "suffix-app"
+    ],
+    "lessonIds": [
+      "suffix-array",
+      "kasai",
+      "suffix-app"
+    ],
+    "hint": "Ikki satrda aynan bittadan uchraydigan umumiy bo‘lak kerak.",
+    "analysis": "LCP orqali umumiy prefiks va har manbadagi boshqa suffikslar bilan moslik chegaralarini solishtiring.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": [
+      "kasai"
+    ]
+  },
+  {
+    "id": "cf-452E",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "452E",
+    "title": "Three strings",
+    "url": "https://codeforces.com/problemset/problem/452/E",
+    "difficulty": "hard",
+    "rating": 2400,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "suffix-array",
+      "kasai",
+      "sam"
+    ],
+    "lessonIds": [
+      "sam",
+      "suffix-array",
+      "kasai"
+    ],
+    "hint": "Uch manbaning uchrash chastotalarini ko‘paytiring.",
+    "analysis": "LCP daraxti yoki DSU birlashishlarida uch manbaga tegishli suffiks sonlarini yig‘ing.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": [
+      "sam",
+      "kasai"
+    ]
+  },
+  {
+    "id": "cf-873F",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "873F",
+    "title": "Forbidden Indices",
+    "url": "https://codeforces.com/problemset/problem/873/F",
+    "difficulty": "hard",
+    "rating": 2400,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "sam",
+      "suffix-array",
+      "kasai"
+    ],
+    "lessonIds": [
+      "sam",
+      "suffix-array",
+      "kasai"
+    ],
+    "hint": "Faqat ruxsatli oxirgi indekslarni sanang.",
+    "analysis": "SAM endpos hisobiga faqat ruxsatli prefikslarni qo‘shib, uzunlik va chastota ko‘paytmasini maksimallashtiring.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": [
+      "suffix-array",
+      "kasai"
+    ]
+  },
+  {
+    "id": "cf-633C",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "633C",
+    "title": "Spy Syndrome 2",
+    "url": "https://codeforces.com/problemset/problem/633/C",
+    "difficulty": "medium",
+    "rating": 1900,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "trie",
+      "aho-dp",
+      "hash"
+    ],
+    "lessonIds": [
+      "hash",
+      "aho-dp"
+    ],
+    "hint": "Lug‘at yordamida kodlangan satrni ajrating.",
+    "analysis": "So‘zlarni masaladagi normalizatsiya bilan Trie ga joylang; prefiks DP va oldingi tanlov orqali javobni tiklang.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": [
+      "hash",
+      "aho-dp"
+    ]
+  },
+  {
+    "id": "cf-727E",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "727E",
+    "title": "Games on a CD",
+    "url": "https://codeforces.com/problemset/problem/727/E",
+    "difficulty": "hard",
+    "rating": 2300,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "hash",
+      "booth",
+      "anagram"
+    ],
+    "lessonIds": [
+      "hash",
+      "booth"
+    ],
+    "hint": "Har bir blok uchun hash va asl indeks kerak.",
+    "analysis": "Har siklik offsetda bloklarni lug‘at bilan solishtiring; bir indeksni qayta ishlatmaslikni tekshiring.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": [
+      "booth"
+    ]
+  },
+  {
+    "id": "cf-1984D",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1984D",
+    "title": "\"a\" String Problem",
+    "url": "https://codeforces.com/problemset/problem/1984/D",
+    "difficulty": "hard",
+    "rating": 2000,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "zfunc",
+      "periods",
+      "runs"
+    ],
+    "lessonIds": [
+      "zfunc",
+      "periods"
+    ],
+    "hint": "Birinchi va oxirgi a bo‘lmagan belgilar orasidagi takroriy yadroni aniqlang.",
+    "analysis": "Faqat a bo‘lsa javob n−1. Aks holda birinchi a bo‘lmagan belgidan boshlanuvchi, oxiri ham a bo‘lmagan yadrolarni sinang. Z va keyingi a bo‘lmagan indeks bilan barcha yadrolarning tengligini tekshiring; yadro orasidagi minimal a bo‘shlig‘i chap/ort qo‘shimchalar yig‘indisini chegaralaydi. Bosh va oxir a sonlari ichida shu tengsizlikdagi juftlarni sanang.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset/problem/1984/D"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-1721E",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1721E",
+    "title": "Prefix Function Queries",
+    "url": "https://codeforces.com/problemset/problem/1721/E",
+    "difficulty": "hard",
+    "rating": 2200,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "prefix",
+      "kmp-automaton",
+      "kmp"
+    ],
+    "lessonIds": [
+      "prefix",
+      "kmp",
+      "kmp-automaton"
+    ],
+    "hint": "Asosiy prefiks funksiyasini har so‘rovda boshidan hisoblamang.",
+    "analysis": "Asosiy satr uchun avtomat o‘tishlarini tayyorlang; qo‘shimcha satrda yangi prefiks qiymatlarini hisoblang.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": [
+      "kmp",
+      "kmp-automaton"
+    ]
+  },
+  {
+    "id": "cf-2050E",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "2050E",
+    "title": "Three Strings",
+    "url": "https://codeforces.com/problemset/problem/2050/E",
+    "difficulty": "medium",
+    "rating": 1500,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "lcs",
+      "edit-distance",
+      "distinct-subseq"
+    ],
+    "lessonIds": [
+      "lcs",
+      "edit-distance",
+      "distinct-subseq"
+    ],
+    "hint": "Ikki satrni birlashtirishdagi (i,j) holatini saqlang.",
+    "analysis": "DP[i][j] da c ning i+j prefiksiga mos kelmaydigan belgilar minimumi; a yoki b dan navbatdagi belgini tanlang.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-1999D",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1999D",
+    "title": "Slavic's Exam",
+    "url": "https://codeforces.com/problemset/problem/1999/D",
+    "difficulty": "easy",
+    "rating": 1100,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "subseq-automaton",
+      "wildcard-regex",
+      "window"
+    ],
+    "lessonIds": [
+      "wildcard-regex",
+      "subseq-automaton"
+    ],
+    "hint": "Namuna belgilarini eng erta mos pozitsiyaga qo‘ying.",
+    "analysis": "? ni navbatdagi zarur belgiga almashtiring; qolgan ? larni ixtiyoriy harf bilan to‘ldiring.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-1709C",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1709C",
+    "title": "Recover an RBS",
+    "url": "https://codeforces.com/problemset/problem/1709/C",
+    "difficulty": "medium",
+    "rating": 1800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "brackets",
+      "strings"
+    ],
+    "lessonIds": [
+      "brackets"
+    ],
+    "hint": "? belgilarini balansga qarab to‘ldiring.",
+    "analysis": "Kerakli ochuvchi qavslarni avval joylashtiring; chegaradagi oxirgi ochuvchi va birinchi yopuvchini almashtirish yaroqliligini tekshiring.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-1886C",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1886C",
+    "title": "Decreasing String",
+    "url": "https://codeforces.com/problemset/problem/1886/C",
+    "difficulty": "medium",
+    "rating": 1600,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "lexsort",
+      "strings"
+    ],
+    "lessonIds": [
+      "lexsort"
+    ],
+    "hint": "Joriy uzunlikdan qaysi bo‘lak kerakligini toping.",
+    "analysis": "Monoton stek bilan kerakli miqdorda o‘chiring, qolgan indeksni o‘qing.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-1660F1",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1660F1",
+    "title": "Promising String (easy version)",
+    "url": "https://codeforces.com/problemset/problem/1660/F1",
+    "difficulty": "medium",
+    "rating": 1700,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "anagram",
+      "mo"
+    ],
+    "lessonIds": [
+      "mo"
+    ],
+    "hint": "Prefiks balanslaridan interval xossasini oling.",
+    "analysis": "Kichik variantda barcha intervallarni tekshirib, manfiy balans va uchga bo‘linish shartini tekshiring.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": [
+      "mo"
+    ]
+  },
+  {
+    "id": "cf-1660F2",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1660F2",
+    "title": "Promising String (hard version)",
+    "url": "https://codeforces.com/problemset/problem/1660/F2",
+    "difficulty": "hard",
+    "rating": 2100,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "anagram",
+      "mo",
+      "segment-hash"
+    ],
+    "lessonIds": [
+      "segment-hash",
+      "mo"
+    ],
+    "hint": "Prefiks balanslarini modulo 3 bo‘yicha guruhlang.",
+    "analysis": "Har qoldiq uchun tartiblangan prefiks balanslarini Fenwick orqali sanang.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": [
+      "segment-hash",
+      "mo"
+    ]
+  },
+  {
+    "id": "cf-2008E",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "2008E",
+    "title": "Alternating String",
+    "url": "https://codeforces.com/problemset/problem/2008/E",
+    "difficulty": "medium",
+    "rating": 1500,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "anagram",
+      "window"
+    ],
+    "lessonIds": [
+      "window"
+    ],
+    "hint": "Juft va toq indekslar chastotalarini ajrating.",
+    "analysis": "Juft uzunlikda har paritet uchun maksimum; toqda bir o‘chirishdan keyingi paritet almashinuvini prefiks/suffiks bilan tekshiring.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-2005C",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "2005C",
+    "title": "Lazy Narek",
+    "url": "https://codeforces.com/problemset/problem/2005/C",
+    "difficulty": "medium",
+    "rating": 1800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "kmp-automaton",
+      "aho-dp",
+      "distinct-subseq"
+    ],
+    "lessonIds": [
+      "kmp-automaton",
+      "aho-dp",
+      "distinct-subseq"
+    ],
+    "hint": "Narek so‘zining qaysi belgisi kutilayotganini holatda saqlang.",
+    "analysis": "Har satrni olish yoki tashlash bo‘yicha 5 holatli DP; to‘liq sikl va ortiqcha belgilar ballini hisoblang.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": [
+      "aho-dp"
+    ]
+  },
+  {
+    "id": "cf-1624E",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1624E",
+    "title": "Masha-forgetful",
+    "url": "https://codeforces.com/problemset/problem/1624/E",
+    "difficulty": "hard",
+    "rating": 2000,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "trie",
+      "hash",
+      "parsing"
+    ],
+    "lessonIds": [
+      "hash"
+    ],
+    "hint": "Uzunligi 2 yoki 3 bo‘lgan bo‘laklar yetarli.",
+    "analysis": "Bo‘laklarga manba indekslarini bog‘lang, maqsad prefiksini 2/3 uzunliklar bilan DP orqali tiklang.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": [
+      "hash"
+    ]
+  },
+  {
+    "id": "cf-1781C",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1781C",
+    "title": "Equal Frequencies",
+    "url": "https://codeforces.com/problemset/problem/1781/C",
+    "difficulty": "medium",
+    "rating": 1600,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "anagram",
+      "lexsort"
+    ],
+    "lessonIds": [
+      "lexsort"
+    ],
+    "hint": "Turli harflar soni n ni bo‘lishi kerak.",
+    "analysis": "Har mumkin bo‘lgan alifbo hajmida eng katta chastotalarni tanlang va almashtirishlarni minimallashtiring.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-1748B",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1748B",
+    "title": "Diverse Substrings",
+    "url": "https://codeforces.com/problemset/problem/1748/B",
+    "difficulty": "medium",
+    "rating": 1400,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "window",
+      "anagram"
+    ],
+    "lessonIds": [
+      "window"
+    ],
+    "hint": "Raqamli alifboda yaroqli uzunlik chegaralangan.",
+    "analysis": "Har startdan ko‘pi bilan 100 belgini tekshiring; maksimal chastota turli belgilar sonidan oshmasin.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-1789B",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1789B",
+    "title": "Serval and Inversion Magic",
+    "url": "https://codeforces.com/problemset/problem/1789/B",
+    "difficulty": "easy",
+    "rating": 800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "center",
+      "pal-hash"
+    ],
+    "lessonIds": [
+      "center",
+      "pal-hash"
+    ],
+    "hint": "Simmetrik juftlarning farqini yozing.",
+    "analysis": "Mos kelmaydigan juftlar bitta uzluksiz blok bo‘lishi kerak.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": [
+      "pal-hash"
+    ]
+  },
+  {
+    "id": "cf-1676C",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1676C",
+    "title": "Most Similar Words",
+    "url": "https://codeforces.com/problemset/problem/1676/C",
+    "difficulty": "easy",
+    "rating": 800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "naive",
+      "encoding",
+      "fft-wildcard"
+    ],
+    "lessonIds": [
+      "fft-wildcard"
+    ],
+    "hint": "Har ikki so‘z uchun harflar masofasini yig‘ing.",
+    "analysis": "Barcha juftliklarni va har pozitsiyadagi mutlaq kod farqini tekshirib minimumni oling.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": [
+      "fft-wildcard"
+    ]
+  },
+  {
+    "id": "cf-1674C",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1674C",
+    "title": "Infinite Replacement",
+    "url": "https://codeforces.com/problemset/problem/1674/C",
+    "difficulty": "easy",
+    "rating": 1000,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "strings",
+      "periods"
+    ],
+    "lessonIds": [
+      "periods"
+    ],
+    "hint": "Almashtiruvchi satrda a borligini tekshiring.",
+    "analysis": "t=a bo‘lsa 1; t ichida a bo‘lsa cheksiz; aks holda 2^len(s).",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-1796B",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1796B",
+    "title": "Asterisk-Minor Template",
+    "url": "https://codeforces.com/problemset/problem/1796/B",
+    "difficulty": "easy",
+    "rating": 1000,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "wildcard-regex",
+      "naive"
+    ],
+    "lessonIds": [
+      "wildcard-regex"
+    ],
+    "hint": "Umumiy chekka harf yoki ikki belgili bo‘lak qidiring.",
+    "analysis": "Birinchi yoki oxirgi harflar tengligi, so‘ng umumiy uzunligi 2 bo‘lgan qism satrni tekshiring.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-1697C",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1697C",
+    "title": "awoo's Favorite Problem",
+    "url": "https://codeforces.com/problemset/problem/1697/C",
+    "difficulty": "medium",
+    "rating": 1400,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "strings",
+      "window",
+      "subseq-automaton"
+    ],
+    "lessonIds": [
+      "subseq-automaton"
+    ],
+    "hint": "b larni olib tashlab qolgan tartibni tekshiring.",
+    "analysis": "a faqat o‘ngga, c faqat chapga siljiy oladi; b siz ketma-ketlik va indeks shartlarini solishtiring.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-1609B",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1609B",
+    "title": "William the Vigilant",
+    "url": "https://codeforces.com/problemset/problem/1609/B",
+    "difficulty": "easy",
+    "rating": 1100,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "segment-hash",
+      "naive",
+      "window"
+    ],
+    "lessonIds": [
+      "segment-hash"
+    ],
+    "hint": "Bir o‘zgarish faqat uchta abc oynasiga ta’sir qiladi.",
+    "analysis": "Yangilashdan oldin va keyin i atrofidagi startlarni tekshirib global sonni saqlang.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-1619A",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1619A",
+    "title": "Square String?",
+    "url": "https://codeforces.com/problemset/problem/1619/A",
+    "difficulty": "easy",
+    "rating": 800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "runs",
+      "periods",
+      "strings"
+    ],
+    "lessonIds": [
+      "periods"
+    ],
+    "hint": "Uzunlik juft va ikki yarmi teng bo‘lishi kerak.",
+    "analysis": "Satrni teng ikkiga ajratib bevosita taqqoslang.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-71A",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "71A",
+    "title": "Way Too Long Words",
+    "url": "https://codeforces.com/problemset/problem/71/A",
+    "difficulty": "easy",
+    "rating": 800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "strings",
+      "fastio",
+      "encoding"
+    ],
+    "lessonIds": [],
+    "hint": "Uzun so‘zning birinchi va oxirgi harfini saqlang.",
+    "analysis": "Uzunlik 10 dan katta bo‘lsa ichki belgilar sonini ikki chekka orasiga yozing.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-112A",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "112A",
+    "title": "Petya and Strings",
+    "url": "https://codeforces.com/problemset/problem/112/A",
+    "difficulty": "easy",
+    "rating": 800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "encoding",
+      "lexsort",
+      "strings"
+    ],
+    "lessonIds": [
+      "lexsort"
+    ],
+    "hint": "Katta-kichik harflarni bir xil shaklga keltiring.",
+    "analysis": "Lowercase qilib leksikografik taqqoslang.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-236A",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "236A",
+    "title": "Boy or Girl",
+    "url": "https://codeforces.com/problemset/problem/236/A",
+    "difficulty": "easy",
+    "rating": 800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "encoding",
+      "anagram"
+    ],
+    "lessonIds": [
+      "anagram"
+    ],
+    "hint": "Turli harflarni sanang.",
+    "analysis": "Set yoki 26 bitli niqob va paritet.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-339A",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "339A",
+    "title": "Helpful Maths",
+    "url": "https://codeforces.com/problemset/problem/339/A",
+    "difficulty": "easy",
+    "rating": 800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "parsing",
+      "lexsort",
+      "strings"
+    ],
+    "lessonIds": [
+      "lexsort"
+    ],
+    "hint": "Operandlarni ajratib saralang.",
+    "analysis": "Raqamlarni ajrating, saralang va + bilan birlashtiring.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-281A",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "281A",
+    "title": "Word Capitalization",
+    "url": "https://codeforces.com/problemset/problem/281/A",
+    "difficulty": "easy",
+    "rating": 800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "encoding",
+      "strings"
+    ],
+    "lessonIds": [
+      "strings"
+    ],
+    "hint": "Faqat birinchi belgini katta qiling.",
+    "analysis": "Birinchi harfni uppercase, qolgan suffiksni o‘zgartirmang.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-59A",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "59A",
+    "title": "Word",
+    "url": "https://codeforces.com/problemset/problem/59/A",
+    "difficulty": "easy",
+    "rating": 800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "encoding",
+      "anagram"
+    ],
+    "lessonIds": [
+      "anagram"
+    ],
+    "hint": "Katta va kichik harflar sonini solishtiring.",
+    "analysis": "Ko‘pchilik shakliga o‘tkazing; tenglikda lowercase.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-118A",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "118A",
+    "title": "String Task",
+    "url": "https://codeforces.com/problemset/problem/118/A",
+    "difficulty": "easy",
+    "rating": 1000,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "encoding",
+      "strings",
+      "fastio"
+    ],
+    "lessonIds": [
+      "fastio"
+    ],
+    "hint": "Unlilarni olib tashlang.",
+    "analysis": "Kichik harfga aylantiring; qolgan harf oldiga nuqta qo‘shing.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-734A",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "734A",
+    "title": "Anton and Danik",
+    "url": "https://codeforces.com/problemset/problem/734/A",
+    "difficulty": "easy",
+    "rating": 800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "anagram",
+      "fastio"
+    ],
+    "lessonIds": [
+      "fastio"
+    ],
+    "hint": "A va D sonini sanang.",
+    "analysis": "Ikki chastotani taqqoslab g‘olib yoki tenglikni chiqaring.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-96A",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "96A",
+    "title": "Football",
+    "url": "https://codeforces.com/problemset/problem/96/A",
+    "difficulty": "easy",
+    "rating": 900,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "window",
+      "runs",
+      "periods"
+    ],
+    "lessonIds": [
+      "periods"
+    ],
+    "hint": "Ketma-ket bir xil belgilar uzunligini kuzating.",
+    "analysis": "Run uzunligi kamida 7 bo‘lsa YES.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-41A",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "41A",
+    "title": "Translation",
+    "url": "https://codeforces.com/problemset/problem/41/A",
+    "difficulty": "easy",
+    "rating": 800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "strings",
+      "center"
+    ],
+    "lessonIds": [
+      "center"
+    ],
+    "hint": "Ikkinchi satr birinchining teskarisimi?",
+    "analysis": "Teskari tartibda to‘liq taqqoslang.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-58A",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "58A",
+    "title": "Chat room",
+    "url": "https://codeforces.com/problemset/problem/58/A",
+    "difficulty": "easy",
+    "rating": 1000,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "subseq-automaton",
+      "distinct-subseq",
+      "strings"
+    ],
+    "lessonIds": [
+      "distinct-subseq",
+      "subseq-automaton"
+    ],
+    "hint": "hello harflarini tartib bilan qidiring.",
+    "analysis": "Bitta ko‘rsatkichni kerakli harf uchraganda oshiring.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-520A",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "520A",
+    "title": "Pangram",
+    "url": "https://codeforces.com/problemset/problem/520/A",
+    "difficulty": "easy",
+    "rating": 800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "encoding",
+      "anagram"
+    ],
+    "lessonIds": [
+      "encoding"
+    ],
+    "hint": "26 harfning barchasi uchrashi kerak.",
+    "analysis": "Lowercase va set/bitmask yordamida tekshiring.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-141A",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "141A",
+    "title": "Amusing Joke",
+    "url": "https://codeforces.com/problemset/problem/141/A",
+    "difficulty": "easy",
+    "rating": 800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "anagram",
+      "strings"
+    ],
+    "lessonIds": [
+      "anagram"
+    ],
+    "hint": "Ikki ismning umumiy chastotasi bilan uchinchisini solishtiring.",
+    "analysis": "Har bir harf sonini tenglikka tekshiring.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-2132A",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "2132A",
+    "title": "Homework",
+    "url": "https://codeforces.com/problemset/problem/2132/A",
+    "difficulty": "easy",
+    "rating": 800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "strings",
+      "fastio"
+    ],
+    "lessonIds": [
+      "fastio"
+    ],
+    "hint": "Har belgi qaysi uchga qo‘shilishini kuzating.",
+    "analysis": "Deque orqali oldiga yoki oxiriga qo‘shing.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-2125A",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "2125A",
+    "title": "Difficult Contest",
+    "url": "https://codeforces.com/problemset/problem/2125/A",
+    "difficulty": "easy",
+    "rating": 800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "lexsort",
+      "strings"
+    ],
+    "lessonIds": [
+      "lexsort"
+    ],
+    "hint": "Taqiqlangan ketma-ketliklarni buzadigan tartib tanlang.",
+    "analysis": "Harflarni kamayish tartibida saralash orqali FFT va NTT bo‘laklarini yo‘qoting.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-2044B",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "2044B",
+    "title": "Normal Problem",
+    "url": "https://codeforces.com/problemset/problem/2044/B",
+    "difficulty": "easy",
+    "rating": 800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "strings",
+      "encoding"
+    ],
+    "lessonIds": [
+      "strings"
+    ],
+    "hint": "Teskari satrda p va q ni almashtiring.",
+    "analysis": "Reverse qilib p/q ni o‘zaro almashtiring, w o‘zgarmaydi.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-2039B",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "2039B",
+    "title": "Shohag Loves Strings",
+    "url": "https://codeforces.com/problemset/problem/2039/B",
+    "difficulty": "easy",
+    "rating": 1000,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "center",
+      "manacher",
+      "eertree"
+    ],
+    "lessonIds": [
+      "manacher",
+      "eertree"
+    ],
+    "hint": "Uzunligi 2 yoki 3 bo‘lgan kichik bo‘laklarni tekshiring.",
+    "analysis": "Qo‘shni teng harflar yoki uchta turli harfli bo‘lakni toping; aks holda -1.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": [
+      "manacher",
+      "eertree"
+    ]
+  },
+  {
+    "id": "cf-2000A",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "2000A",
+    "title": "Primary Task",
+    "url": "https://codeforces.com/problemset/problem/2000/A",
+    "difficulty": "easy",
+    "rating": 800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "parsing",
+      "strings"
+    ],
+    "lessonIds": [
+      "parsing"
+    ],
+    "hint": "10 prefiksi va keyingi daraja yozuvini tekshiring.",
+    "analysis": "Daraja 2 dan kam emas va boshlang‘ich nol yo‘q bo‘lishi kerak.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-1997A",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1997A",
+    "title": "Strong Password",
+    "url": "https://codeforces.com/problemset/problem/1997/A",
+    "difficulty": "easy",
+    "rating": 800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "strings",
+      "window"
+    ],
+    "lessonIds": [
+      "window"
+    ],
+    "hint": "Qo‘shni teng harflar orasiga boshqa harf qo‘shing.",
+    "analysis": "Birinchi teng qo‘shni juftlikni ajrating; bo‘lmasa uchiga farqli harf qo‘shing.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-1985A",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1985A",
+    "title": "Creating Words",
+    "url": "https://codeforces.com/problemset/problem/1985/A",
+    "difficulty": "easy",
+    "rating": 800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "strings",
+      "fastio"
+    ],
+    "lessonIds": [
+      "fastio"
+    ],
+    "hint": "Birinchi harflarni o‘zaro almashtiring.",
+    "analysis": "Satrlarning qolgan belgilarini saqlang.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-1922A",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1922A",
+    "title": "Tricky Template",
+    "url": "https://codeforces.com/problemset/problem/1922/A",
+    "difficulty": "easy",
+    "rating": 800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "wildcard-regex",
+      "encoding"
+    ],
+    "lessonIds": [
+      "wildcard-regex"
+    ],
+    "hint": "Bir pozitsiyada c harfi a va b dan farqli bo‘lsin.",
+    "analysis": "Shu pozitsiyaga katta harfli cheklov, qolganiga a/b ga mos shablon tanlash mumkin.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-1915D",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1915D",
+    "title": "Unnatural Language Processing",
+    "url": "https://codeforces.com/problemset/problem/1915/D",
+    "difficulty": "easy",
+    "rating": 900,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "parsing",
+      "strings"
+    ],
+    "lessonIds": [
+      "parsing"
+    ],
+    "hint": "Bo‘g‘inlarni CV yoki CVC ko‘rinishida ajrating.",
+    "analysis": "Oxirdan qarab unli bo‘lsa CV, undosh bo‘lsa CVC uzunligida ajrating.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-1914A",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1914A",
+    "title": "Problemsolving Log",
+    "url": "https://codeforces.com/problemset/problem/1914/A",
+    "difficulty": "easy",
+    "rating": 800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "encoding",
+      "anagram"
+    ],
+    "lessonIds": [
+      "encoding"
+    ],
+    "hint": "Har masala harfi uchun talab qilinadigan uchrash soni bor.",
+    "analysis": "A uchun 1, B uchun 2 va hokazo chegarani tekshiring.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-1907B",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1907B",
+    "title": "YetnotherrokenKeoard",
+    "url": "https://codeforces.com/problemset/problem/1907/B",
+    "difficulty": "easy",
+    "rating": 1000,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "strings",
+      "parsing"
+    ],
+    "lessonIds": [
+      "parsing"
+    ],
+    "hint": "b va B mos registrdagi oxirgi belgini o‘chiradi.",
+    "analysis": "Katta va kichik indekslar uchun alohida stek; tirik indekslarni tartibda chiqaring.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-1898A",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1898A",
+    "title": "Milica and String",
+    "url": "https://codeforces.com/problemset/problem/1898/A",
+    "difficulty": "easy",
+    "rating": 800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "anagram",
+      "strings"
+    ],
+    "lessonIds": [
+      "anagram"
+    ],
+    "hint": "B lar sonini maqsad bilan solishtiring.",
+    "analysis": "Birinchi yetarli miqdordagi A yoki B ni topib, prefiksni qarama-qarshi harfga aylantiring.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-1862A",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1862A",
+    "title": "Gift Carpet",
+    "url": "https://codeforces.com/problemset/problem/1862/A",
+    "difficulty": "easy",
+    "rating": 800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "hash-2d",
+      "subseq-automaton"
+    ],
+    "lessonIds": [
+      "hash-2d",
+      "subseq-automaton"
+    ],
+    "hint": "Ustunlar bo‘ylab vika ketma-ketligini qidiring.",
+    "analysis": "Har ustunda navbatdagi harfni qidiring; topilsa keyingi harfga o‘ting.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": [
+      "hash-2d"
+    ]
+  },
+  {
+    "id": "cf-1850C",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1850C",
+    "title": "Word on the Paper",
+    "url": "https://codeforces.com/problemset/problem/1850/C",
+    "difficulty": "easy",
+    "rating": 800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "hash-2d",
+      "encoding",
+      "fastio"
+    ],
+    "lessonIds": [
+      "hash-2d"
+    ],
+    "hint": "Matritsadagi nuqta bo‘lmagan harflarni o‘qing.",
+    "analysis": "Qatorlar bo‘yicha skanerlab harflarni yig‘ing.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": [
+      "hash-2d"
+    ]
+  },
+  {
+    "id": "cf-1846B",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1846B",
+    "title": "Rudolph and Tic-Tac-Toe",
+    "url": "https://codeforces.com/problemset/problem/1846/B",
+    "difficulty": "easy",
+    "rating": 800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "hash-2d",
+      "naive"
+    ],
+    "lessonIds": [
+      "hash-2d"
+    ],
+    "hint": "Qator, ustun va diagonallarni tekshiring.",
+    "analysis": "Uch teng nuqta bo‘lmagan belgi yutadi.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": [
+      "hash-2d"
+    ]
+  },
+  {
+    "id": "cf-1840A",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1840A",
+    "title": "Cipher Shifer",
+    "url": "https://codeforces.com/problemset/problem/1840/A",
+    "difficulty": "easy",
+    "rating": 800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "strings",
+      "window"
+    ],
+    "lessonIds": [
+      "window"
+    ],
+    "hint": "Har bo‘lakning boshlanish va tugash harfi teng.",
+    "analysis": "Birinchi harfni yozib, uning navbatdagi uchrashigacha sakrang.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-1833A",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1833A",
+    "title": "Musical Puzzle",
+    "url": "https://codeforces.com/problemset/problem/1833/A",
+    "difficulty": "easy",
+    "rating": 800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "hash",
+      "rabin-karp",
+      "strings"
+    ],
+    "lessonIds": [
+      "rabin-karp",
+      "hash"
+    ],
+    "hint": "Uzunligi 2 bo‘lgan turli bo‘laklarni sanang.",
+    "analysis": "Har qo‘shni juftlikni set ga qo‘shing.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": [
+      "rabin-karp"
+    ]
+  },
+  {
+    "id": "cf-1829A",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1829A",
+    "title": "Love Story",
+    "url": "https://codeforces.com/problemset/problem/1829/A",
+    "difficulty": "easy",
+    "rating": 800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "naive",
+      "encoding"
+    ],
+    "lessonIds": [
+      "naive"
+    ],
+    "hint": "codeforces bilan har indeksni solishtiring.",
+    "analysis": "Farqli belgilar sonini hisoblang.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-1821C",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1821C",
+    "title": "Tear It Apart",
+    "url": "https://codeforces.com/problemset/problem/1821/C",
+    "difficulty": "medium",
+    "rating": 1300,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "runs",
+      "window"
+    ],
+    "lessonIds": [
+      "runs"
+    ],
+    "hint": "Har harf uchun u uchramaydigan eng uzun bo‘lakni toping.",
+    "analysis": "Maksimal bo‘shliqning ikkiga qisqarish bosqichlari sonini minimallashtiring.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-1820A",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1820A",
+    "title": "Yura's New Name",
+    "url": "https://codeforces.com/problemset/problem/1820/A",
+    "difficulty": "easy",
+    "rating": 800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "strings",
+      "brackets"
+    ],
+    "lessonIds": [
+      "brackets"
+    ],
+    "hint": "Ketma-ket pastki chiziqlarni ajrating.",
+    "analysis": "Bosh/oxir va qo‘shni _ lar uchun yetishmaydigan ^ larni sanang; yolg‘iz ^ alohida.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-1807C",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1807C",
+    "title": "Find and Replace",
+    "url": "https://codeforces.com/problemset/problem/1807/C",
+    "difficulty": "easy",
+    "rating": 800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "encoding",
+      "anagram"
+    ],
+    "lessonIds": [
+      "encoding"
+    ],
+    "hint": "Har harf faqat bitta indeks paritetida kelishi kerak.",
+    "analysis": "Har harf uchun birinchi paritetni saqlab ziddiyatni tekshiring.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-1800A",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1800A",
+    "title": "Is It a Cat?",
+    "url": "https://codeforces.com/problemset/problem/1800/A",
+    "difficulty": "easy",
+    "rating": 800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "strings",
+      "parsing",
+      "runs"
+    ],
+    "lessonIds": [
+      "runs"
+    ],
+    "hint": "Registrni normallashtiring va qo‘shni takrorlarni siqing.",
+    "analysis": "Siqilgan satr meow ga teng bo‘lishi kerak.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": [
+      "runs"
+    ]
+  },
+  {
+    "id": "cf-1796A",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1796A",
+    "title": "Typical Interview Problem",
+    "url": "https://codeforces.com/problemset/problem/1796/A",
+    "difficulty": "easy",
+    "rating": 800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "kmp",
+      "naive",
+      "rabin-karp"
+    ],
+    "lessonIds": [
+      "kmp",
+      "rabin-karp"
+    ],
+    "hint": "FB takroriy ketma-ketligida namunani qidiring.",
+    "analysis": "Yetarli uzun F/B matnini yaratib substring tekshiring.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": [
+      "rabin-karp"
+    ]
+  },
+  {
+    "id": "cf-1795A",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1795A",
+    "title": "Two Towers",
+    "url": "https://codeforces.com/problemset/problem/1795/A",
+    "difficulty": "easy",
+    "rating": 800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "strings",
+      "brackets"
+    ],
+    "lessonIds": [
+      "brackets"
+    ],
+    "hint": "Ikki minorani birlashtirib qo‘shni tenglarni sanang.",
+    "analysis": "Ikkinchi satrni teskari ulab, teng qo‘shnilar soni ko‘pi bilan bir ekanini tekshiring.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-1791A",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1791A",
+    "title": "Codeforces Checking",
+    "url": "https://codeforces.com/problemset/problem/1791/A",
+    "difficulty": "easy",
+    "rating": 800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "encoding",
+      "naive"
+    ],
+    "lessonIds": [
+      "naive"
+    ],
+    "hint": "Harf codeforces ichidami?",
+    "analysis": "Oddiy membership tekshiruvi.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-1790A",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1790A",
+    "title": "Polycarp and the Day of Pi",
+    "url": "https://codeforces.com/problemset/problem/1790/A",
+    "difficulty": "easy",
+    "rating": 800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "prefix",
+      "naive"
+    ],
+    "lessonIds": [
+      "prefix"
+    ],
+    "hint": "Pi raqamlari bilan birinchi farqqacha yuring.",
+    "analysis": "Umumiy prefiks uzunligini chiqaring.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-1760B",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1760B",
+    "title": "Atilla's Favorite Problem",
+    "url": "https://codeforces.com/problemset/problem/1760/B",
+    "difficulty": "easy",
+    "rating": 800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "encoding",
+      "fastio"
+    ],
+    "lessonIds": [
+      "fastio"
+    ],
+    "hint": "Eng katta harf kodini toping.",
+    "analysis": "a dan maksimal harfgacha alifbo uzunligini chiqaring.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-1759A",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1759A",
+    "title": "Yes-Yes?",
+    "url": "https://codeforces.com/problemset/problem/1759/A",
+    "difficulty": "easy",
+    "rating": 800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "periods",
+      "naive",
+      "rabin-karp"
+    ],
+    "lessonIds": [
+      "periods",
+      "rabin-karp"
+    ],
+    "hint": "Yes davriy matnida namunani qidiring.",
+    "analysis": "Yetarlicha takrorlangan Yes ichida moslik borligini tekshiring.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": [
+      "rabin-karp"
+    ]
+  },
+  {
+    "id": "cf-1741A",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1741A",
+    "title": "Compare T-Shirt Sizes",
+    "url": "https://codeforces.com/problemset/problem/1741/A",
+    "difficulty": "easy",
+    "rating": 800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "lexsort",
+      "parsing"
+    ],
+    "lessonIds": [
+      "lexsort"
+    ],
+    "hint": "Oxirgi S/M/L turi, keyin X soni muhim.",
+    "analysis": "S uchun ko‘proq X kichikroq, L uchun kattaroq o‘lcham.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-1737A",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1737A",
+    "title": "Ela Sorting Books",
+    "url": "https://codeforces.com/problemset/problem/1737/A",
+    "difficulty": "easy",
+    "rating": 900,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "lexsort",
+      "anagram"
+    ],
+    "lessonIds": [
+      "lexsort"
+    ],
+    "hint": "Harflar chastotasidan guruhlarni optimal to‘ldiring.",
+    "analysis": "Guruh uzunligi n/k; kichik harflarni ketma-ket ajratib mex ni toping.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-1703C",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1703C",
+    "title": "Cypher",
+    "url": "https://codeforces.com/problemset/problem/1703/C",
+    "difficulty": "easy",
+    "rating": 800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "parsing",
+      "encoding"
+    ],
+    "lessonIds": [
+      "parsing"
+    ],
+    "hint": "U va D aylana bo‘ylab raqamni o‘zgartiradi.",
+    "analysis": "Mod 10 orqali har raqamning o‘zgarishlarini yig‘ing.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-1703A",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1703A",
+    "title": "YES or YES?",
+    "url": "https://codeforces.com/problemset/problem/1703/A",
+    "difficulty": "easy",
+    "rating": 800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "encoding",
+      "strings"
+    ],
+    "lessonIds": [
+      "strings"
+    ],
+    "hint": "Registrni hisobga olmang.",
+    "analysis": "Lowercase natijani yes bilan taqqoslang.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-1650A",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1650A",
+    "title": "Deletions of Two Adjacent Letters",
+    "url": "https://codeforces.com/problemset/problem/1650/A",
+    "difficulty": "easy",
+    "rating": 800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "strings",
+      "window"
+    ],
+    "lessonIds": [
+      "window"
+    ],
+    "hint": "Qoladigan belgining indeksi juft bo‘lishi kerak.",
+    "analysis": "Maqsad harfi juft nolinchi indeksda borligini tekshiring.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-1607A",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "1607A",
+    "title": "Linear Keyboard",
+    "url": "https://codeforces.com/problemset/problem/1607/A",
+    "difficulty": "easy",
+    "rating": 800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "encoding",
+      "anagram"
+    ],
+    "lessonIds": [
+      "encoding"
+    ],
+    "hint": "Har harfning klaviaturadagi indeksini saqlang.",
+    "analysis": "Qo‘shni yoziladigan harflar indekslari mutlaq farqlarini yig‘ing.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset?tags=strings,implementation",
+      "https://codeforces.com/problemset?tags=string%20suffix%20structures",
+      "https://codeforces.com/problemset?order=BY_SOLVED_DESC&tags=data%20structures%2C2200-2600"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cf-220B",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "220B",
+    "title": "Little Elephant and Array",
+    "url": "https://codeforces.com/problemset/problem/220/B",
+    "difficulty": "medium",
+    "rating": 1800,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "mo"
+    ],
+    "lessonIds": [
+      "mo"
+    ],
+    "hint": "Chastotasi o‘z qiymatiga teng sonlar hisoblagichini saqlang.",
+    "analysis": "Mo da add/remove oldidan eski tenglik hissasini olib, keyin yangi hissani qo‘shing.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset/problem/220/B"
+    ],
+    "relatedPractice": [
+      "mo"
+    ]
+  },
+  {
+    "id": "cf-86D",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "86D",
+    "title": "Powerful array",
+    "url": "https://codeforces.com/problemset/problem/86/D",
+    "difficulty": "hard",
+    "rating": 2200,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "mo"
+    ],
+    "lessonIds": [
+      "mo"
+    ],
+    "hint": "Har qiymatning x·cnt² hissasini yangilang.",
+    "analysis": "Oyna siljiganda faqat bitta qiymatning kvadrat hissasi o‘zgaradi; long ishlating.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset/problem/86/D"
+    ],
+    "relatedPractice": [
+      "mo"
+    ]
+  },
+  {
+    "id": "cf-617E",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "617E",
+    "title": "XOR and Favorite Number",
+    "url": "https://codeforces.com/problemset/problem/617/E",
+    "difficulty": "hard",
+    "rating": 2200,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "mo",
+      "anagram"
+    ],
+    "lessonIds": [
+      "mo"
+    ],
+    "hint": "Prefiks XOR juftliklariga o‘ting.",
+    "analysis": "Mo oynasida x qo‘shilganda cnt[x XOR k] ni javobga qo‘shing; o‘chirishda avval cnt[x] ni kamaytiring.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset/problem/617/E"
+    ],
+    "relatedPractice": [
+      "mo"
+    ]
+  },
+  {
+    "id": "cf-375D",
+    "source": "cf",
+    "sourceName": "Codeforces",
+    "externalId": "375D",
+    "title": "Tree and Queries",
+    "url": "https://codeforces.com/problemset/problem/375/D",
+    "difficulty": "hard",
+    "rating": 2400,
+    "difficultyOrigin": "official",
+    "candidateLessons": [
+      "mo"
+    ],
+    "lessonIds": [
+      "mo"
+    ],
+    "hint": "Subtree ni Euler tartibida intervalga aylantiring.",
+    "analysis": "Mo bilan rang chastotalari va kamida k marta uchraydigan ranglar sonini yuriting.",
+    "analysisType": "guide",
+    "verification": "official-index",
+    "sources": [
+      "https://codeforces.com/problemset/problem/375/D"
+    ],
+    "relatedPractice": [
+      "mo"
+    ]
+  }
+]

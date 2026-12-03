@@ -1,0 +1,32 @@
+name: SatrLab QA
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python -m pip install -r manba/requirements.txt
+      - run: python manba/build.py
+      - run: python manba/testlar/release/run_release.py --core
+      - run: python manba/testlar/release/verify_static.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: satrlab-regression
+          path: manba/testlar/release/recheck/

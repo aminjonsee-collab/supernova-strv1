@@ -1,0 +1,1257 @@
+[
+  {
+    "id": "cses-1731",
+    "source": "cses",
+    "sourceName": "CSES",
+    "externalId": "1731",
+    "title": "Word Combinations",
+    "url": "https://cses.fi/problemset/task/1731/",
+    "difficulty": "hard",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "trie",
+      "aho-corasick",
+      "aho-dp"
+    ],
+    "lessonIds": [
+      "aho-corasick",
+      "aho-dp"
+    ],
+    "hint": "dp[i] prefiksni lug‘atdan yasash usullari soni.",
+    "analysis": "Har yaroqli i dan Trie bo‘ylab yurib terminalda dp[j+1]+=dp[i]; modulo.",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://cses.fi/problemset/task/1731/"
+    ],
+    "relatedPractice": [
+      "aho-corasick",
+      "aho-dp"
+    ]
+  },
+  {
+    "id": "cses-1753",
+    "source": "cses",
+    "sourceName": "CSES",
+    "externalId": "1753",
+    "title": "String Matching",
+    "url": "https://cses.fi/problemset/task/1753/",
+    "difficulty": "medium",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "naive",
+      "prefix",
+      "kmp",
+      "zfunc",
+      "rabin-karp",
+      "shift-and"
+    ],
+    "lessonIds": [
+      "rabin-karp"
+    ],
+    "hint": "Mosliklar ustma-ust kelishi mumkin.",
+    "analysis": "KMP da moslikdan so‘ng j=pi[m-1]; O(n+m).",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://cses.fi/problemset/task/1753/"
+    ],
+    "relatedPractice": [
+      "rabin-karp"
+    ]
+  },
+  {
+    "id": "cses-1732",
+    "source": "cses",
+    "sourceName": "CSES",
+    "externalId": "1732",
+    "title": "Finding Borders",
+    "url": "https://cses.fi/problemset/task/1732/",
+    "difficulty": "medium",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "prefix",
+      "kmp",
+      "zfunc",
+      "periods"
+    ],
+    "lessonIds": [
+      "kmp"
+    ],
+    "hint": "pi[n-1] dan chegaralar zanjiri bo‘ylab qayting.",
+    "analysis": "Har b uchun b=pi[b-1]; teskari tartibda chiqaring. O(n).",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://cses.fi/problemset/task/1732/"
+    ],
+    "relatedPractice": [
+      "kmp"
+    ]
+  },
+  {
+    "id": "cses-1733",
+    "source": "cses",
+    "sourceName": "CSES",
+    "externalId": "1733",
+    "title": "Finding Periods",
+    "url": "https://cses.fi/problemset/task/1733/",
+    "difficulty": "medium",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "periods",
+      "prefix",
+      "zfunc",
+      "runs"
+    ],
+    "lessonIds": [
+      "prefix"
+    ],
+    "hint": "Davr p bo‘lsa n-p uzunlikli chegara mavjud.",
+    "analysis": "Z[p]>=n-p bo‘lgan p lar va n ni chiqaring.",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://cses.fi/problemset/task/1733/"
+    ],
+    "relatedPractice": [
+      "prefix"
+    ]
+  },
+  {
+    "id": "cses-1110",
+    "source": "cses",
+    "sourceName": "CSES",
+    "externalId": "1110",
+    "title": "Minimal Rotation",
+    "url": "https://cses.fi/problemset/task/1110/",
+    "difficulty": "hard",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "booth",
+      "duval",
+      "suffix-array"
+    ],
+    "lessonIds": [
+      "suffix-array",
+      "booth",
+      "duval"
+    ],
+    "hint": "Ikki nusxada leksikografik minimal n uzunlikli kesim.",
+    "analysis": "Booth yoki Duval bilan nomzodlarni chiziqli vaqtda chiqarib tashlang.",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://cses.fi/problemset/task/1110/"
+    ],
+    "relatedPractice": [
+      "suffix-array",
+      "duval"
+    ]
+  },
+  {
+    "id": "cses-1111",
+    "source": "cses",
+    "sourceName": "CSES",
+    "externalId": "1111",
+    "title": "Longest Palindrome",
+    "url": "https://cses.fi/problemset/task/1111/",
+    "difficulty": "medium",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "center",
+      "manacher",
+      "pal-hash",
+      "eertree"
+    ],
+    "lessonIds": [
+      "manacher",
+      "eertree",
+      "pal-hash"
+    ],
+    "hint": "Toq va juft radiuslarning maksimumi.",
+    "analysis": "Manacher bilan d1,d2 hisoblab eng uzun intervalni chiqaring. O(n).",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://cses.fi/problemset/task/1111/"
+    ],
+    "relatedPractice": [
+      "manacher",
+      "eertree",
+      "pal-hash"
+    ]
+  },
+  {
+    "id": "cses-3138",
+    "source": "cses",
+    "sourceName": "CSES",
+    "externalId": "3138",
+    "title": "All Palindromes",
+    "url": "https://cses.fi/problemset/task/3138/",
+    "difficulty": "hard",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "eertree",
+      "manacher",
+      "center"
+    ],
+    "lessonIds": [
+      "manacher",
+      "eertree"
+    ],
+    "hint": "Har prefiksning eng uzun palindromik suffiksi kerak.",
+    "analysis": "Eertree last tugunining uzunligini har yangi belgidan keyin yozing; O(n) kichik alifboda.",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://cses.fi/problemset/task/3138/"
+    ],
+    "relatedPractice": [
+      "manacher"
+    ]
+  },
+  {
+    "id": "cses-1112",
+    "source": "cses",
+    "sourceName": "CSES",
+    "externalId": "1112",
+    "title": "Required Substring",
+    "url": "https://cses.fi/problemset/task/1112/",
+    "difficulty": "hard",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "kmp-automaton",
+      "aho-dp",
+      "kmp"
+    ],
+    "lessonIds": [
+      "kmp",
+      "kmp-automaton"
+    ],
+    "hint": "Hech qachon to‘liq namuna holatiga o‘tmaydigan satrlarni sanang.",
+    "analysis": "26^n dan KMP avtomat DP orqali topilgan taqiqlangan namunasiz satrlarni ayiring.",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://cses.fi/problemset/task/1112/"
+    ],
+    "relatedPractice": [
+      "kmp"
+    ]
+  },
+  {
+    "id": "cses-2420",
+    "source": "cses",
+    "sourceName": "CSES",
+    "externalId": "2420",
+    "title": "Palindrome Queries",
+    "url": "https://cses.fi/problemset/task/2420/",
+    "difficulty": "hard",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "segment-hash",
+      "pal-hash"
+    ],
+    "lessonIds": [
+      "pal-hash",
+      "segment-hash"
+    ],
+    "hint": "Yangilashda oldinga va teskari hash kerak.",
+    "analysis": "Segment daraxtida tartibli merge, ikki modul bilan tenglik; O(log n) amal.",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://cses.fi/problemset/task/2420/"
+    ],
+    "relatedPractice": [
+      "pal-hash"
+    ]
+  },
+  {
+    "id": "cses-2102",
+    "source": "cses",
+    "sourceName": "CSES",
+    "externalId": "2102",
+    "title": "Finding Patterns",
+    "url": "https://cses.fi/problemset/task/2102/",
+    "difficulty": "hard",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "aho-corasick",
+      "trie",
+      "suffix-array",
+      "suffix-tree",
+      "sam"
+    ],
+    "lessonIds": [
+      "sam",
+      "suffix-tree"
+    ],
+    "hint": "Barcha namunalarni bir avtomatga qo‘shing.",
+    "analysis": "Matnda o‘tilgan holatlarni belgilab failure bo‘yicha teskari BFS da yig‘ing; har terminalni tekshiring.",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://cses.fi/problemset/task/2102/"
+    ],
+    "relatedPractice": [
+      "sam",
+      "suffix-tree"
+    ]
+  },
+  {
+    "id": "cses-2103",
+    "source": "cses",
+    "sourceName": "CSES",
+    "externalId": "2103",
+    "title": "Counting Patterns",
+    "url": "https://cses.fi/problemset/task/2103/",
+    "difficulty": "hard",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "aho-corasick",
+      "sam",
+      "suffix-array",
+      "suffix-tree"
+    ],
+    "lessonIds": [
+      "sam",
+      "suffix-array",
+      "suffix-tree"
+    ],
+    "hint": "Har holatga necha marta kelganingizni sanang.",
+    "analysis": "AC failure daraxti bo‘ylab teskari BFS da sonlarni ota holatga qo‘shing.",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://cses.fi/problemset/task/2103/"
+    ],
+    "relatedPractice": [
+      "sam",
+      "suffix-array",
+      "suffix-tree"
+    ]
+  },
+  {
+    "id": "cses-2104",
+    "source": "cses",
+    "sourceName": "CSES",
+    "externalId": "2104",
+    "title": "Pattern Positions",
+    "url": "https://cses.fi/problemset/task/2104/",
+    "difficulty": "hard",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "aho-corasick",
+      "sam",
+      "suffix-tree",
+      "hash-lcp"
+    ],
+    "lessonIds": [
+      "sam",
+      "suffix-tree"
+    ],
+    "hint": "Har holat uchun minimal tugash indeksini saqlang.",
+    "analysis": "Failure bo‘yicha minimumlarni yig‘ing; terminaldan uzunlikni ayirib boshlanishni toping.",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://cses.fi/problemset/task/2104/"
+    ],
+    "relatedPractice": [
+      "sam",
+      "suffix-tree"
+    ]
+  },
+  {
+    "id": "cses-2105",
+    "source": "cses",
+    "sourceName": "CSES",
+    "externalId": "2105",
+    "title": "Distinct Substrings",
+    "url": "https://cses.fi/problemset/task/2105/",
+    "difficulty": "hard",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "suffix-array",
+      "kasai",
+      "suffix-app",
+      "sam",
+      "sam-app",
+      "suffix-tree"
+    ],
+    "lessonIds": [
+      "sam",
+      "sam-app",
+      "suffix-tree"
+    ],
+    "hint": "Takroriy prefikslar sonini ayirish kerak.",
+    "analysis": "n(n+1)/2-sum(LCP) yoki SAM len-link yig‘indisi.",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://cses.fi/problemset/task/2105/"
+    ],
+    "relatedPractice": [
+      "sam",
+      "sam-app",
+      "suffix-tree"
+    ]
+  },
+  {
+    "id": "cses-1149",
+    "source": "cses",
+    "sourceName": "CSES",
+    "externalId": "1149",
+    "title": "Distinct Subsequences",
+    "url": "https://cses.fi/problemset/task/1149/",
+    "difficulty": "medium",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "distinct-subseq",
+      "subseq-automaton"
+    ],
+    "lessonIds": [
+      "distinct-subseq",
+      "subseq-automaton"
+    ],
+    "hint": "Oxirgi uchrashdan takrorlangan hissani ayiring.",
+    "analysis": "D=2D-last[c]; last[c]=oldD; bo‘sh subsequence ni ayirib modulo oling.",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://cses.fi/problemset/task/1149/"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cses-2106",
+    "source": "cses",
+    "sourceName": "CSES",
+    "externalId": "2106",
+    "title": "Repeating Substring",
+    "url": "https://cses.fi/problemset/task/2106/",
+    "difficulty": "hard",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "suffix-array",
+      "kasai",
+      "suffix-app",
+      "sam-app",
+      "suffix-tree",
+      "hash-lcp"
+    ],
+    "lessonIds": [
+      "suffix-app",
+      "suffix-tree"
+    ],
+    "hint": "Eng uzun takroriy bo‘lak qo‘shni suffikslar orasida ham mavjud.",
+    "analysis": "SA+LCP maksimumidan intervalni tiklang; topilmasa -1.",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://cses.fi/problemset/task/2106/"
+    ],
+    "relatedPractice": [
+      "suffix-tree"
+    ]
+  },
+  {
+    "id": "cses-2107",
+    "source": "cses",
+    "sourceName": "CSES",
+    "externalId": "2107",
+    "title": "String Functions",
+    "url": "https://cses.fi/problemset/task/2107/",
+    "difficulty": "medium",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "prefix",
+      "zfunc",
+      "kmp"
+    ],
+    "lessonIds": [
+      "prefix",
+      "kmp",
+      "zfunc"
+    ],
+    "hint": "Pi va Z massivlari bir-biridan farq qiladi.",
+    "analysis": "Ikkalasini alohida chiziqli algoritmda hisoblang; birinchi katak uchun masala konvensiyasi 0.",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://cses.fi/problemset/task/2107/"
+    ],
+    "relatedPractice": [
+      "kmp",
+      "zfunc"
+    ]
+  },
+  {
+    "id": "cses-3225",
+    "source": "cses",
+    "sourceName": "CSES",
+    "externalId": "3225",
+    "title": "Inverse Suffix Array",
+    "url": "https://cses.fi/problemset/task/3225/",
+    "difficulty": "hard",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "suffix-array",
+      "kasai",
+      "lexsort"
+    ],
+    "lessonIds": [
+      "suffix-array",
+      "kasai"
+    ],
+    "hint": "Teskari rank massivi orqali teng bosh harf imkonini tekshiring.",
+    "analysis": "SA tartibida qo‘shni suffikslarning keyingi ranklari o‘smasa yangi harf boshlang; alifbo yetarliligini tekshiring.",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://cses.fi/problemset/task/3225/"
+    ],
+    "relatedPractice": [
+      "kasai"
+    ]
+  },
+  {
+    "id": "cses-1113",
+    "source": "cses",
+    "sourceName": "CSES",
+    "externalId": "1113",
+    "title": "String Transform",
+    "url": "https://cses.fi/problemset/task/1113/",
+    "difficulty": "hard",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "suffix-array",
+      "booth",
+      "duval"
+    ],
+    "lessonIds": [
+      "suffix-array",
+      "duval"
+    ],
+    "hint": "Burrows–Wheeler transformida bir xil belgilarning tartibi saqlanadi.",
+    "analysis": "L va saralangan F ustunlari o‘rtasida occurrence rank orqali LF xarita quring, # dan originalni tiklang.",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://cses.fi/problemset/task/1113/"
+    ],
+    "relatedPractice": [
+      "duval"
+    ]
+  },
+  {
+    "id": "cses-2108",
+    "source": "cses",
+    "sourceName": "CSES",
+    "externalId": "2108",
+    "title": "Substring Order I",
+    "url": "https://cses.fi/problemset/task/2108/",
+    "difficulty": "hard",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "suffix-app",
+      "sam-app",
+      "suffix-tree",
+      "kasai"
+    ],
+    "lessonIds": [
+      "sam-app",
+      "suffix-app",
+      "suffix-tree"
+    ],
+    "hint": "Har suffiks n-SA[r]-LCP yangi bo‘lak beradi.",
+    "analysis": "K dan to‘liq bloklarni ayiring; mos blokdagi prefiksni chiqaring.",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://cses.fi/problemset/task/2108/"
+    ],
+    "relatedPractice": [
+      "sam-app",
+      "suffix-tree"
+    ]
+  },
+  {
+    "id": "cses-2109",
+    "source": "cses",
+    "sourceName": "CSES",
+    "externalId": "2109",
+    "title": "Substring Order II",
+    "url": "https://cses.fi/problemset/task/2109/",
+    "difficulty": "hard",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "sam-app",
+      "suffix-tree",
+      "suffix-app",
+      "sam"
+    ],
+    "lessonIds": [
+      "sam",
+      "sam-app",
+      "suffix-app",
+      "suffix-tree"
+    ],
+    "hint": "Takroriy bo‘laklarni uchrash soni bilan og‘irlang.",
+    "analysis": "SAM da occ va DAG bo‘yicha vaznli yo‘l sanog‘i; lex bloklar orqali k ni kamaytiring.",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://cses.fi/problemset/task/2109/"
+    ],
+    "relatedPractice": [
+      "sam",
+      "suffix-tree"
+    ]
+  },
+  {
+    "id": "cses-2110",
+    "source": "cses",
+    "sourceName": "CSES",
+    "externalId": "2110",
+    "title": "Substring Distribution",
+    "url": "https://cses.fi/problemset/task/2110/",
+    "difficulty": "hard",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "suffix-app",
+      "kasai",
+      "sam",
+      "suffix-tree"
+    ],
+    "lessonIds": [
+      "sam",
+      "suffix-app",
+      "suffix-tree"
+    ],
+    "hint": "Har suffiks yangi uzunliklar intervalini beradi.",
+    "analysis": "[LCP+1,n-SA[r]] ga difference array orqali +1; prefiks yig‘indi chiqaring.",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://cses.fi/problemset/task/2110/"
+    ],
+    "relatedPractice": [
+      "sam",
+      "suffix-tree"
+    ]
+  },
+  {
+    "id": "cses-1069",
+    "source": "cses",
+    "sourceName": "CSES",
+    "externalId": "1069",
+    "title": "Repetitions",
+    "url": "https://cses.fi/problemset/task/1069/",
+    "difficulty": "easy",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "runs",
+      "window",
+      "encoding",
+      "strings"
+    ],
+    "lessonIds": [
+      "runs"
+    ],
+    "hint": "Bir xil belgi guruhining joriy uzunligini saqlang.",
+    "analysis": "Har farqda 1 ga qayting, maksimumni yangilang. O(n).",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://cses.fi/problemset/task/1069/"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cses-1755",
+    "source": "cses",
+    "sourceName": "CSES",
+    "externalId": "1755",
+    "title": "Palindrome Reorder",
+    "url": "https://cses.fi/problemset/task/1755/",
+    "difficulty": "easy",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "anagram",
+      "center"
+    ],
+    "lessonIds": [
+      "center"
+    ],
+    "hint": "Ko‘pi bilan bitta toq chastota mumkin.",
+    "analysis": "Juft yarimlarni akslantirib, toq belgini markazga qo‘ying.",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://cses.fi/problemset/task/1755/"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cses-1622",
+    "source": "cses",
+    "sourceName": "CSES",
+    "externalId": "1622",
+    "title": "Creating Strings",
+    "url": "https://cses.fi/problemset/task/1622/",
+    "difficulty": "easy",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "lexsort",
+      "anagram",
+      "strings"
+    ],
+    "lessonIds": [],
+    "hint": "Chastota orqali takrorsiz permutatsiya yarating.",
+    "analysis": "Har bosqichda mavjud harflarni alifbo tartibida tanlang; javoblar takrorlanmaydi.",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://cses.fi/problemset/task/1622/"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cses-1743",
+    "source": "cses",
+    "sourceName": "CSES",
+    "externalId": "1743",
+    "title": "String Reorder",
+    "url": "https://cses.fi/problemset/task/1743/",
+    "difficulty": "medium",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "lexsort",
+      "anagram"
+    ],
+    "lessonIds": [
+      "lexsort"
+    ],
+    "hint": "Har pozitsiyada eng kichik yaroqli belgini tanlang.",
+    "analysis": "Qolgan chastotalarning maksimal qiymati qolgan o‘rinlarda ajratib joylashishiga imkon berishini tekshiring.",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://cses.fi/problemset/task/1743/"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cses-1141",
+    "source": "cses",
+    "sourceName": "CSES",
+    "externalId": "1141",
+    "title": "Playlist",
+    "url": "https://cses.fi/problemset/task/1141/",
+    "difficulty": "medium",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "window",
+      "mo"
+    ],
+    "lessonIds": [
+      "mo"
+    ],
+    "hint": "Sonlar ham belgi kabi last xaritada saqlanadi.",
+    "analysis": "Takrorsiz eng uzun oyna, l=max(l,last[x]+1).",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://cses.fi/problemset/task/1141/"
+    ],
+    "relatedPractice": [
+      "mo"
+    ]
+  },
+  {
+    "id": "cses-3421",
+    "source": "cses",
+    "sourceName": "CSES",
+    "externalId": "3421",
+    "title": "Distinct Values Subsequences",
+    "url": "https://cses.fi/problemset/task/3421/",
+    "difficulty": "medium",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "distinct-subseq",
+      "anagram"
+    ],
+    "lessonIds": [
+      "distinct-subseq"
+    ],
+    "hint": "Har qiymatdan hech biri yoki bitta uchrash tanlanadi.",
+    "analysis": "Chastota f uchun f+1 tanlovni ko‘paytiring, bo‘sh tanlovni ayiring.",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://cses.fi/problemset/task/3421/"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cses-1639",
+    "source": "cses",
+    "sourceName": "CSES",
+    "externalId": "1639",
+    "title": "Edit Distance",
+    "url": "https://cses.fi/problemset/task/1639/",
+    "difficulty": "medium",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "edit-distance",
+      "lcs"
+    ],
+    "lessonIds": [
+      "lcs",
+      "edit-distance"
+    ],
+    "hint": "Insert, delete, replace orasidagi minimum.",
+    "analysis": "Ikki qatorli DP bilan O(nm) vaqt va O(min(n,m)) xotira.",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://cses.fi/problemset/task/1639/"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cses-3403",
+    "source": "cses",
+    "sourceName": "CSES",
+    "externalId": "3403",
+    "title": "Longest Common Subsequence",
+    "url": "https://cses.fi/problemset/task/3403/",
+    "difficulty": "medium",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "lcs",
+      "edit-distance"
+    ],
+    "lessonIds": [
+      "lcs",
+      "edit-distance"
+    ],
+    "hint": "Teng elementda diagonal+1, aks holda max.",
+    "analysis": "To‘liq DP dan orqaga yurib optimal ketma-ketlikni tiklang.",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://cses.fi/problemset/task/3403/"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cses-1647",
+    "source": "cses",
+    "sourceName": "CSES",
+    "externalId": "1647",
+    "title": "Static Range Minimum Queries",
+    "url": "https://cses.fi/problemset/task/1647/",
+    "difficulty": "medium",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "kasai",
+      "segment-hash"
+    ],
+    "lessonIds": [
+      "kasai",
+      "segment-hash"
+    ],
+    "hint": "RMQ LCP so‘rovining tayanch komponenti.",
+    "analysis": "Sparse table da ikkita ustma-ust 2^k blok minimumini oling; O(1) so‘rov.",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://cses.fi/problemset/task/1647/"
+    ],
+    "relatedPractice": [
+      "segment-hash"
+    ]
+  },
+  {
+    "id": "cses-1734",
+    "source": "cses",
+    "sourceName": "CSES",
+    "externalId": "1734",
+    "title": "Distinct Values Queries",
+    "url": "https://cses.fi/problemset/task/1734/",
+    "difficulty": "hard",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "mo",
+      "window",
+      "anagram"
+    ],
+    "lessonIds": [
+      "mo"
+    ],
+    "hint": "Offline so‘rovlar va chastotalarni oyna bilan yuriting.",
+    "analysis": "Mo ishlaydi; optimallash uchun o‘ng chegara bo‘yicha saralab oxirgi uchrashlarni Fenwick da saqlash ham mumkin.",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://cses.fi/problemset/task/1734/"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cses-2064",
+    "source": "cses",
+    "sourceName": "CSES",
+    "externalId": "2064",
+    "title": "Bracket Sequences I",
+    "url": "https://cses.fi/problemset/task/2064/",
+    "difficulty": "medium",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "brackets"
+    ],
+    "lessonIds": [
+      "brackets"
+    ],
+    "hint": "n toq bo‘lsa javob nol.",
+    "analysis": "n=2m da Catalan C(2m,m)/(m+1) ni modulo hisoblang.",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://cses.fi/problemset/task/2064/"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cses-2187",
+    "source": "cses",
+    "sourceName": "CSES",
+    "externalId": "2187",
+    "title": "Bracket Sequences II",
+    "url": "https://cses.fi/problemset/task/2187/",
+    "difficulty": "hard",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "brackets",
+      "pal-dp"
+    ],
+    "lessonIds": [
+      "pal-dp"
+    ],
+    "hint": "Berilgan prefiks balansi hech qachon manfiy bo‘lmasin.",
+    "analysis": "Qolgan ochuvchi/yopuvchilar uchun ballot/reflection formulasi bilan manfiy yo‘llarni ayiring.",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://cses.fi/problemset/task/2187/"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cses-2209",
+    "source": "cses",
+    "sourceName": "CSES",
+    "externalId": "2209",
+    "title": "Counting Necklaces",
+    "url": "https://cses.fi/problemset/task/2209/",
+    "difficulty": "hard",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "booth",
+      "duval",
+      "periods"
+    ],
+    "lessonIds": [
+      "booth",
+      "duval"
+    ],
+    "hint": "Siklik ekvivalentlik uchun Burnside lemmasi.",
+    "analysis": "Har rotatsiya k uchun m^gcd(n,k) ranglash o‘zgarmaydi; o‘rtachasini modulo oling.",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://cses.fi/problemset/task/2209/"
+    ],
+    "relatedPractice": [
+      "duval"
+    ]
+  },
+  {
+    "id": "cses-1730",
+    "source": "cses",
+    "sourceName": "CSES",
+    "externalId": "1730",
+    "title": "Nim Game I",
+    "url": "https://cses.fi/problemset/task/1730/",
+    "difficulty": "medium",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "trie-game"
+    ],
+    "lessonIds": [
+      "trie-game"
+    ],
+    "hint": "Mustaqil uyumlar Grundy soni hajmiga teng.",
+    "analysis": "XOR nol bo‘lmasa birinchi o‘yinchi yutadi.",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://cses.fi/problemset/task/1730/"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cses-2207",
+    "source": "cses",
+    "sourceName": "CSES",
+    "externalId": "2207",
+    "title": "Grundy's Game",
+    "url": "https://cses.fi/problemset/task/2207/",
+    "difficulty": "hard",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "trie-game"
+    ],
+    "lessonIds": [
+      "trie-game"
+    ],
+    "hint": "Uyumni ikki teng bo‘lmagan qismga ajrating.",
+    "analysis": "Kichik n uchun mex(g[a]^g[n-a]) jadvali; katta n bo‘yicha masala chegaralariga mos isbot/periodik xususiyatni alohida tekshiring.",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://cses.fi/problemset/task/2207/"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cses-2136",
+    "source": "cses",
+    "sourceName": "CSES",
+    "externalId": "2136",
+    "title": "Hamming Distance",
+    "url": "https://cses.fi/problemset/task/2136/",
+    "difficulty": "hard",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "shift-and",
+      "fft-wildcard",
+      "naive"
+    ],
+    "lessonIds": [
+      "shift-and",
+      "fft-wildcard"
+    ],
+    "hint": "Ikkilik satrni bit maskaga siqing.",
+    "analysis": "Har juftning XOR popcount minimumini toping.",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://cses.fi/problemset/task/2136/"
+    ],
+    "relatedPractice": [
+      "fft-wildcard"
+    ]
+  },
+  {
+    "id": "cses-2072",
+    "source": "cses",
+    "sourceName": "CSES",
+    "externalId": "2072",
+    "title": "Cut and Paste",
+    "url": "https://cses.fi/problemset/task/2072/",
+    "difficulty": "hard",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "segment-hash",
+      "strings"
+    ],
+    "lessonIds": [
+      "segment-hash"
+    ],
+    "hint": "Dinamik bo‘laklar uchun implicit treap.",
+    "analysis": "Ikki split bilan intervalni ajrating, qolgan qismlardan keyin merge qiling.",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://cses.fi/problemset/task/2072/"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cses-2073",
+    "source": "cses",
+    "sourceName": "CSES",
+    "externalId": "2073",
+    "title": "Substring Reversals",
+    "url": "https://cses.fi/problemset/task/2073/",
+    "difficulty": "hard",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "segment-hash",
+      "strings"
+    ],
+    "lessonIds": [
+      "segment-hash"
+    ],
+    "hint": "Implicit treap da lazy reverse flag.",
+    "analysis": "Split bilan intervalni ajratib reverse belgisini almashtiring, merge qiling.",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://cses.fi/problemset/task/2073/"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cses-2112",
+    "source": "cses",
+    "sourceName": "CSES",
+    "externalId": "2112",
+    "title": "One Bit Positions",
+    "url": "https://cses.fi/problemset/task/2112/",
+    "difficulty": "hard",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "fft-wildcard",
+      "shift-and"
+    ],
+    "lessonIds": [
+      "shift-and",
+      "fft-wildcard"
+    ],
+    "hint": "Ikkilik massivni teskari nusxasi bilan konvolyutsiya qiling.",
+    "analysis": "n-1+k koeffitsiyenti k masofadagi 1 juftlarni beradi.",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://cses.fi/problemset/task/2112/"
+    ],
+    "relatedPractice": [
+      "shift-and"
+    ]
+  },
+  {
+    "id": "cses-2113",
+    "source": "cses",
+    "sourceName": "CSES",
+    "externalId": "2113",
+    "title": "Signal Processing",
+    "url": "https://cses.fi/problemset/task/2113/",
+    "difficulty": "hard",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "fft-wildcard"
+    ],
+    "lessonIds": [
+      "fft-wildcard"
+    ],
+    "hint": "Bir signalni teskari qilib konvolyutsiya qiling.",
+    "analysis": "Siljishga mos koeffitsiyentlarni FFT yoki NTT orqali hisoblang.",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://cses.fi/problemset/task/2113/"
+    ],
+    "relatedPractice": []
+  },
+  {
+    "id": "cses-3222",
+    "source": "cses",
+    "sourceName": "CSES",
+    "externalId": "3222",
+    "title": "Sliding Window Distinct Values",
+    "url": "https://cses.fi/problemset/task/3222/",
+    "difficulty": "medium",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "window",
+      "mo"
+    ],
+    "lessonIds": [
+      "mo"
+    ],
+    "hint": "Oynada chastotasi noldan musbatga o‘tgan elementlarni sanang.",
+    "analysis": "Har siljishda chiqayotgan va kirayotgan element chastotasini yangilang.",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://cses.fi/problemset/task/3222/"
+    ],
+    "relatedPractice": [
+      "mo"
+    ]
+  },
+  {
+    "id": "cses-1080",
+    "source": "cses",
+    "sourceName": "CSES",
+    "externalId": "1080",
+    "title": "Empty String",
+    "url": "https://cses.fi/problemset/task/1080/",
+    "difficulty": "hard",
+    "rating": null,
+    "difficultyOrigin": "local",
+    "candidateLessons": [
+      "pal-dp",
+      "brackets"
+    ],
+    "lessonIds": [
+      "pal-dp"
+    ],
+    "hint": "Birinchi belgi qaysi teng belgi bilan o‘chirilishini tanlang.",
+    "analysis": "Interval DP; ichki va tashqi o‘chirish tartiblarini binomial koeffitsiyent bilan birlashtiring.",
+    "analysisType": "guide",
+    "verification": "official-task",
+    "sources": [
+      "https://cses.fi/problemset/task/1080/"
+    ],
+    "relatedPractice": []
+  }
+]

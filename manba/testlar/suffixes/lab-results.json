@@ -1,0 +1,12 @@
+{
+  "seed": 45026,
+  "random": {
+    "suffix-array": 100,
+    "kasai": 100,
+    "suffix-app": 100,
+    "suffix-tree": 100
+  },
+  "exhaustive": 1020,
+  "quiz": 40,
+  "invalid": 6
+}

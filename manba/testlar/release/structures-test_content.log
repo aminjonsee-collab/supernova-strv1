@@ -1,0 +1,10 @@
+PASS {
+  random: 300,
+  exhaustive: 254,
+  parser_special: 8,
+  invalid: 15,
+  quiz: 30,
+  lessons: 45,
+  all_quiz: 450,
+  labs: 45
+}

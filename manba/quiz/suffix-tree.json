@@ -1,0 +1,122 @@
+[
+  {
+    "id": "suffix-tree-1",
+    "question": "Qirra matnini qanday saqlaymiz?",
+    "options": [
+      "Faqat harf chastotasi",
+      "Hash qiymati bilan",
+      "Asl matndagi indekslar bilan",
+      "Har qirra uchun to‘liq nusxa"
+    ],
+    "correct": 2,
+    "explanation": "Interval ifodasi uzun yorliqlar uchun doimiy xotira beradi."
+  },
+  {
+    "id": "suffix-tree-2",
+    "question": "Sentinel nima uchun kerak?",
+    "options": [
+      "Hash kolliziyasini yaratish uchun",
+      "Har suffiks alohida bargda tugashi uchun",
+      "Rankni kamaytirish uchun",
+      "Barglarni o‘chirish uchun"
+    ],
+    "correct": 1,
+    "explanation": "Noyob oxir belgisi bir suffiks boshqasining prefiksi bo‘lishiga yo‘l qo‘ymaydi."
+  },
+  {
+    "id": "suffix-tree-3",
+    "question": "aba$ daraxtida qirralar soni?",
+    "options": [
+      "5",
+      "2",
+      "7",
+      "4"
+    ],
+    "correct": 0,
+    "explanation": "To‘rtta barg va ildizdan boshqa bitta ichki tugun mavjud."
+  },
+  {
+    "id": "suffix-tree-4",
+    "question": "Ochiq barg oxiri nima bilan o‘sadi?",
+    "options": [
+      "Suffix link bilan",
+      "Joriy pos bilan",
+      "Faqat sentinel fazasida",
+      "SA rank bilan"
+    ],
+    "correct": 1,
+    "explanation": "Umumiy oxir barcha barglarni bitta fazada avtomatik uzaytiradi."
+  },
+  {
+    "id": "suffix-tree-5",
+    "question": "Faol nuqta nimadan iborat?",
+    "options": [
+      "Faqat barg soni",
+      "Hash, modul, asos",
+      "Tugun, qirra, uzunlik",
+      "SA, LCP, rank"
+    ],
+    "correct": 2,
+    "explanation": "Qirra ichidagi implicit holatni shu uch qiymat ifodalaydi."
+  },
+  {
+    "id": "suffix-tree-6",
+    "question": "Ukkonen qoida 3 qachon ishlaydi?",
+    "options": [
+      "Sentinel har doim mos bo‘lsa",
+      "Barcha barglar o‘chirilsa",
+      "Navbatdagi belgi allaqachon mos bo‘lsa",
+      "Ildiz bo‘sh bo‘lsa"
+    ],
+    "correct": 2,
+    "explanation": "Mavjud yo‘l kengaytmani ifodalaydi; faza erta to‘xtaydi."
+  },
+  {
+    "id": "suffix-tree-7",
+    "question": "Split amalida eski qirra boshlanishi qanday o‘zgaradi?",
+    "options": [
+      "Faol uzunlikka suriladi",
+      "Har doim nolga tenglanadi",
+      "Birga kamayadi",
+      "O‘zgarmaydi"
+    ],
+    "correct": 0,
+    "explanation": "Yangi ichki qirra oldingi umumiy qismni, eski qirra qolgan qismini saqlaydi."
+  },
+  {
+    "id": "suffix-tree-8",
+    "question": "ax ichki tugunining suffiks havolasi qayerga?",
+    "options": [
+      "Har doim o‘ziga",
+      "x yorliqli tugunga",
+      "Eng uzun bargga",
+      "Daraxtdagi otaga"
+    ],
+    "correct": 1,
+    "explanation": "Birinchi belgi tashlanadi; suffix link ota qirrasi emas."
+  },
+  {
+    "id": "suffix-tree-9",
+    "question": "aaa$ uchun qirralar soni?",
+    "options": [
+      "4",
+      "6",
+      "9",
+      "3"
+    ],
+    "correct": 1,
+    "explanation": "To‘rtta barg, ikkita ildizdan tashqari ichki tugun."
+  },
+  {
+    "id": "suffix-tree-10",
+    "question": "Qat’iy alifboda Ukkonen umumiy vaqti?",
+    "options": [
+      "O(n²)",
+      "O(2^n)",
+      "O(n log² n)",
+      "O(n)"
+    ],
+    "correct": 3,
+    "explanation": "Ochiq barg, skip/count va suffix link bilan jami kengaytmalar chiziqli."
+  }
+]

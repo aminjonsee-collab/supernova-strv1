@@ -1,0 +1,50 @@
+[
+  {
+    "program": "mo-pairs",
+    "language": "Python",
+    "case": 0,
+    "expected": "4999950000"
+  },
+  {
+    "program": "mo-pairs",
+    "language": "Java",
+    "case": 0,
+    "expected": "4999950000"
+  },
+  {
+    "program": "parser-extended",
+    "language": "Python",
+    "case": 0,
+    "expected": "1"
+  },
+  {
+    "program": "parser-extended",
+    "language": "Java",
+    "case": 0,
+    "expected": "1"
+  },
+  {
+    "program": "parser-extended",
+    "language": "Python",
+    "case": 1,
+    "expected": "ERROR"
+  },
+  {
+    "program": "parser-extended",
+    "language": "Java",
+    "case": 1,
+    "expected": "ERROR"
+  },
+  {
+    "program": "parser-extended",
+    "language": "Python",
+    "case": 2,
+    "expected": "880571357"
+  },
+  {
+    "program": "parser-extended",
+    "language": "Java",
+    "case": 2,
+    "expected": "880571357"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "previous": 427,
+  "identical": 420,
+  "updated": [
+    "README.md",
+    "assets/js/content.js",
+    "index.html",
+    "manba/catalog-qoshimcha.json",
+    "manba/curriculum.json",
+    "manba/lugat.json",
+    "sw.js"
+  ],
+  "missing": []
+}

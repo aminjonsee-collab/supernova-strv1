@@ -1,0 +1,122 @@
+[
+  {
+    "id": "pal-hash-1",
+    "question": "s uzunligi 10, [2,6) ning teskari intervali?",
+    "options": [
+      "[4,8)",
+      "[8,4)",
+      "[2,6)",
+      "[3,7)"
+    ],
+    "correct": 0,
+    "explanation": "Formula [n−r,n−l) bo‘yicha 4 va 8."
+  },
+  {
+    "id": "pal-hash-2",
+    "question": "Normallashtirilgan interval hashi?",
+    "options": [
+      "H[r]·H[l]",
+      "H[r]−H[l]·P[r−l] (mod M)",
+      "H[r]−H[l]",
+      "H[l]+H[r]"
+    ],
+    "correct": 1,
+    "explanation": "Oldingi prefiks mos darajaga siljitilib ayiriladi."
+  },
+  {
+    "id": "pal-hash-3",
+    "question": "Hashlar farqli bo‘lsa nima aniq?",
+    "options": [
+      "Kolliziya mavjud",
+      "Modul tub emas",
+      "Satrlar farqli",
+      "Satrlar teng"
+    ],
+    "correct": 2,
+    "explanation": "Bir xil yozilishlar bir xil hashga ega bo‘lishi shart."
+  },
+  {
+    "id": "pal-hash-4",
+    "question": "Hashlar teng bo‘lsa?",
+    "options": [
+      "Satrlar albatta teng",
+      "Satrlar albatta farqli",
+      "Indekslar bir xil",
+      "Kolliziya ehtimoli qoladi"
+    ],
+    "correct": 3,
+    "explanation": "Cheklangan qoldiq turli yozilishlarga bir xil bo‘lishi mumkin."
+  },
+  {
+    "id": "pal-hash-5",
+    "question": "ab va ba, B=3 M=2, a=1 b=2: hashlar?",
+    "options": [
+      "1 va 1",
+      "0 va 1",
+      "1 va 0",
+      "0 va 0"
+    ],
+    "correct": 0,
+    "explanation": "5 va 7 ikkiga bo‘linganda qoldiq bir."
+  },
+  {
+    "id": "pal-hash-6",
+    "question": "Statik hash tayyorgarligidan keyingi so‘rov vaqti?",
+    "options": [
+      "O(n²)",
+      "O(1)",
+      "O(n)",
+      "O(log n)"
+    ],
+    "correct": 1,
+    "explanation": "Ikki prefiks ayirmasi va daraja olinadi."
+  },
+  {
+    "id": "pal-hash-7",
+    "question": "Haqiqiy radius predikati nega monoton?",
+    "options": [
+      "Satr saralangan",
+      "Har radius tub son",
+      "Katta palindrom ichidagi markaziy kichik bo‘lak ham palindrom",
+      "Hashlar doim ortadi"
+    ],
+    "correct": 2,
+    "explanation": "Nomos juft paydo bo‘lsa, kattaroq intervalda ham qoladi."
+  },
+  {
+    "id": "pal-hash-8",
+    "question": "Hash bilan barcha markazlarda binary search vaqti?",
+    "options": [
+      "O(n)",
+      "O(log n)",
+      "O(n³)",
+      "O(n log n)"
+    ],
+    "correct": 3,
+    "explanation": "Har markaz uchun logarifmik so‘rov bajariladi."
+  },
+  {
+    "id": "pal-hash-9",
+    "question": "A va B bo‘laklarini birlashtirganda oldinga hash?",
+    "options": [
+      "F_A·P[len_B]+F_B",
+      "F_B·P[len_A]+F_A",
+      "F_A+F_B",
+      "F_A−F_B"
+    ],
+    "correct": 0,
+    "explanation": "Chap bo‘lak o‘ng bo‘lak uzunligicha darajaga siljiydi."
+  },
+  {
+    "id": "pal-hash-10",
+    "question": "Statik satrda aniq O(1) palindrom so‘rovini nima beradi?",
+    "options": [
+      "Satrni har safar teskari qilish",
+      "Manacher radiuslari",
+      "Bitta qat’iy hash",
+      "Tasodifiy hash"
+    ],
+    "correct": 1,
+    "explanation": "Manacher deterministik radius orqali intervalni tekshiradi."
+  }
+]

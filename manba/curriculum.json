@@ -1,0 +1,638 @@
+{
+  "version": 1,
+  "modules": [
+    {
+      "id": "01-asoslar",
+      "title": "Satrlar asoslari",
+      "lessons": [
+        {
+          "id": "encoding",
+          "title": "Belgilar va kodlash",
+          "level": "Boshlang‘ich",
+          "markdown": "darslar/01-asoslar/encoding.md",
+          "quiz": "quiz/encoding.json",
+          "programs": [
+            "encoding",
+            "encoding-count"
+          ],
+          "visualizer": "naive",
+          "visualizerNote": "Belgilar va indekslar qanday taqqoslanishini ko‘ring."
+        },
+        {
+          "id": "strings",
+          "title": "String, StringBuilder, char[] va str",
+          "level": "Boshlang‘ich",
+          "markdown": "darslar/01-asoslar/strings.md",
+          "quiz": "quiz/strings.json",
+          "programs": [
+            "strings",
+            "strings-reverse-range"
+          ],
+          "visualizer": "center",
+          "visualizerNote": "Indekslar orqali belgilarni taqqoslashni kuzating."
+        },
+        {
+          "id": "fastio",
+          "title": "Tez kiritish va chiqarish",
+          "level": "Boshlang‘ich",
+          "markdown": "darslar/01-asoslar/fastio.md",
+          "quiz": "quiz/fastio.json",
+          "programs": [
+            "fastio",
+            "fastio-sum"
+          ],
+          "visualizer": null,
+          "visualizerNote": "Quyidagi laboratoriya qator va tokenlarni ajratib ko‘rsatadi. Bu tezlik benchmarki emas."
+        },
+        {
+          "id": "lexsort",
+          "title": "Leksikografik tartib",
+          "level": "Boshlang‘ich",
+          "markdown": "darslar/01-asoslar/lexsort.md",
+          "quiz": "quiz/lexsort.json",
+          "programs": [
+            "lexsort",
+            "lexsort-max-lcp"
+          ],
+          "visualizer": "suffix-array",
+          "visualizerNote": "Suffikslar tartibi va rank larni kuzating."
+        },
+        {
+          "id": "window",
+          "title": "Ikki ko‘rsatkich va siljuvchi oyna",
+          "level": "Boshlang‘ich",
+          "markdown": "darslar/01-asoslar/window.md",
+          "quiz": "quiz/window.json",
+          "programs": [
+            "window",
+            "window-at-most"
+          ],
+          "visualizer": "hash",
+          "visualizerNote": "O‘zgarmas uzunlikdagi oyna hash bilan qanday siljishini kuzating."
+        },
+        {
+          "id": "anagram",
+          "title": "Prefiks sanash va anagrammalar",
+          "level": "Boshlang‘ich",
+          "markdown": "darslar/01-asoslar/anagram.md",
+          "quiz": "quiz/anagram.json",
+          "programs": [
+            "anagram",
+            "anagram-prefix-count"
+          ],
+          "visualizer": "hash",
+          "visualizerNote": "Quyidagi laboratoriya anagramma oynalarini ko‘rsatadi; qo‘shimcha hash laboratoriyasi oyna siljishining boshqa qo‘llanishi."
+        },
+        {
+          "id": "brackets",
+          "title": "Qavslar ketma-ketligi",
+          "level": "O‘rta",
+          "markdown": "darslar/01-asoslar/brackets.md",
+          "quiz": "quiz/brackets.json",
+          "programs": [
+            "brackets",
+            "brackets-catalan"
+          ],
+          "visualizer": null,
+          "visualizerNote": "Quyidagi laboratoriyada stekning har bir qadami va yakuniy yaroqlilik ko‘rinadi. Catalan sanash uchun yuqoridagi jadvaldan foydalaning."
+        }
+      ]
+    },
+    {
+      "id": "02-moslashtirish",
+      "title": "Satrlarni moslashtirish",
+      "lessons": [
+        {
+          "id": "naive",
+          "title": "Sodda qidiruv",
+          "level": "Boshlang‘ich",
+          "markdown": "darslar/02-moslashtirish/naive.md",
+          "quiz": "quiz/naive.json",
+          "programs": [
+            "naive",
+            "naive-hamming"
+          ],
+          "visualizer": "naive",
+          "visualizerNote": "Quyidagi laboratoriyada o‘z kirishingizni kiriting va jadval orqali har qadamni tekshiring. Alohida vizualizatorda ijroni boshqaring."
+        },
+        {
+          "id": "prefix",
+          "title": "Prefiks funksiya",
+          "level": "O‘rta",
+          "markdown": "darslar/02-moslashtirish/prefix.md",
+          "quiz": "quiz/prefix.json",
+          "programs": [
+            "prefix",
+            "prefix-borders"
+          ],
+          "visualizer": "prefix",
+          "visualizerNote": "Quyidagi laboratoriyada o‘z kirishingizni kiriting va jadval orqali har qadamni tekshiring. Alohida vizualizatorda ijroni boshqaring."
+        },
+        {
+          "id": "kmp",
+          "title": "KMP",
+          "level": "O‘rta",
+          "markdown": "darslar/02-moslashtirish/kmp.md",
+          "quiz": "quiz/kmp.json",
+          "programs": [
+            "kmp",
+            "kmp-count"
+          ],
+          "visualizer": "kmp",
+          "visualizerNote": "Quyidagi laboratoriyada o‘z kirishingizni kiriting va jadval orqali har qadamni tekshiring. Alohida vizualizatorda ijroni boshqaring."
+        },
+        {
+          "id": "kmp-automaton",
+          "title": "KMP avtomati",
+          "level": "Olimpiada",
+          "markdown": "darslar/02-moslashtirish/kmp-automaton.md",
+          "quiz": "quiz/kmp-automaton.json",
+          "programs": [
+            "kmp-automaton",
+            "automaton-dp"
+          ],
+          "visualizer": "kmp-automaton",
+          "visualizerNote": "Quyidagi laboratoriyada o‘z kirishingizni kiriting va jadval orqali har qadamni tekshiring. Alohida vizualizatorda ijroni boshqaring."
+        },
+        {
+          "id": "zfunc",
+          "title": "Z-funksiya",
+          "level": "O‘rta",
+          "markdown": "darslar/02-moslashtirish/zfunc.md",
+          "quiz": "quiz/zfunc.json",
+          "programs": [
+            "zfunc",
+            "z-search"
+          ],
+          "visualizer": "zfunc",
+          "visualizerNote": "Quyidagi laboratoriyada o‘z kirishingizni kiriting va jadval orqali har qadamni tekshiring. Alohida vizualizatorda ijroni boshqaring."
+        },
+        {
+          "id": "periods",
+          "title": "Satr davri va Fine–Wilf",
+          "level": "Olimpiada",
+          "markdown": "darslar/02-moslashtirish/periods.md",
+          "quiz": "quiz/periods.json",
+          "programs": [
+            "periods",
+            "periods-root"
+          ],
+          "visualizer": "zfunc",
+          "visualizerNote": "Quyidagi laboratoriyada o‘z kirishingizni kiriting va jadval orqali har qadamni tekshiring. Alohida vizualizatorda ijroni boshqaring."
+        },
+        {
+          "id": "rabin-karp",
+          "title": "Rabin–Karp",
+          "level": "O‘rta",
+          "markdown": "darslar/02-moslashtirish/rabin-karp.md",
+          "quiz": "quiz/rabin-karp.json",
+          "programs": [
+            "rabin-karp",
+            "rk-rolling"
+          ],
+          "visualizer": "rabin-karp",
+          "visualizerNote": "Quyidagi laboratoriyada o‘z kirishingizni kiriting va jadval orqali har qadamni tekshiring. Alohida vizualizatorda ijroni boshqaring."
+        },
+        {
+          "id": "hash",
+          "title": "Polinomial hash",
+          "level": "Olimpiada",
+          "markdown": "darslar/02-moslashtirish/hash.md",
+          "quiz": "quiz/hash.json",
+          "programs": [
+            "hash",
+            "hash-mersenne"
+          ],
+          "visualizer": "hash",
+          "visualizerNote": "Quyidagi laboratoriyada o‘z kirishingizni kiriting va jadval orqali har qadamni tekshiring. Alohida vizualizatorda ijroni boshqaring."
+        },
+        {
+          "id": "hash-lcp",
+          "title": "Hash va binary search bilan LCP",
+          "level": "Olimpiada",
+          "markdown": "darslar/02-moslashtirish/hash-lcp.md",
+          "quiz": "quiz/hash-lcp.json",
+          "programs": [
+            "hash-lcp",
+            "hash-lexcompare"
+          ],
+          "visualizer": "hash",
+          "visualizerNote": "Quyidagi laboratoriyada o‘z kirishingizni kiriting va jadval orqali har qadamni tekshiring. Alohida vizualizatorda ijroni boshqaring."
+        },
+        {
+          "id": "hash-2d",
+          "title": "Ikki o‘lchamli hash",
+          "level": "Olimpiada",
+          "markdown": "darslar/02-moslashtirish/hash-2d.md",
+          "quiz": "quiz/hash-2d.json",
+          "programs": [
+            "hash-2d",
+            "hash2d-double"
+          ],
+          "visualizer": null,
+          "visualizerNote": "Quyidagi laboratoriyada o‘z kirishingizni kiriting va jadval orqali har qadamni tekshiring. Laboratoriya kichik kirishda formulani bevosita hisoblaydi; katta kirishlar uchun dasturlardan foydalaning."
+        },
+        {
+          "id": "shift-and",
+          "title": "Shift-And",
+          "level": "Olimpiada",
+          "markdown": "darslar/02-moslashtirish/shift-and.md",
+          "quiz": "quiz/shift-and.json",
+          "programs": [
+            "shift-and",
+            "shift-and-wide"
+          ],
+          "visualizer": "shift-and",
+          "visualizerNote": "Quyidagi laboratoriyada o‘z kirishingizni kiriting va jadval orqali har qadamni tekshiring. Alohida vizualizatorda ijroni boshqaring."
+        },
+        {
+          "id": "fft-wildcard",
+          "title": "FFT va NTT bilan joker moslashtirish",
+          "level": "Olimpiada",
+          "markdown": "darslar/02-moslashtirish/fft-wildcard.md",
+          "quiz": "quiz/fft-wildcard.json",
+          "programs": [
+            "ntt-wildcard",
+            "fft-wildcard"
+          ],
+          "visualizer": null,
+          "visualizerNote": "Quyidagi laboratoriyada o‘z kirishingizni kiriting va jadval orqali har qadamni tekshiring. Laboratoriya kichik kirishda formulani bevosita hisoblaydi; katta kirishlar uchun dasturlardan foydalaning."
+        }
+      ]
+    },
+    {
+      "id": "03-palindromlar",
+      "title": "Palindromlar",
+      "lessons": [
+        {
+          "id": "center",
+          "title": "Palindromlar va markazdan kengaytirish",
+          "level": "Boshlang‘ich",
+          "markdown": "darslar/03-palindromlar/center.md",
+          "quiz": "quiz/center.json",
+          "programs": [
+            "center",
+            "center-longest"
+          ],
+          "visualizer": "center",
+          "visualizerNote": "Quyidagi jadval laboratoriyasida o‘z satringizni kiriting. Har qadamning sababi va natijasi ko‘rsatiladi. Alohida qadam boshqaruvchisi ham mavjud."
+        },
+        {
+          "id": "manacher",
+          "title": "Manacher algoritmi",
+          "level": "Olimpiada",
+          "markdown": "darslar/03-palindromlar/manacher.md",
+          "quiz": "quiz/manacher.json",
+          "programs": [
+            "manacher",
+            "manacher-queries"
+          ],
+          "visualizer": "manacher",
+          "visualizerNote": "Quyidagi jadval laboratoriyasida o‘z satringizni kiriting. Har qadamning sababi va natijasi ko‘rsatiladi. Alohida qadam boshqaruvchisi ham mavjud."
+        },
+        {
+          "id": "eertree",
+          "title": "Palindromik daraxt (Eertree)",
+          "level": "Olimpiada",
+          "markdown": "darslar/03-palindromlar/eertree.md",
+          "quiz": "quiz/eertree.json",
+          "programs": [
+            "eertree",
+            "eertree-frequency"
+          ],
+          "visualizer": "eertree",
+          "visualizerNote": "Quyidagi jadval laboratoriyasida o‘z satringizni kiriting. Har qadamning sababi va natijasi ko‘rsatiladi. Alohida qadam boshqaruvchisi ham mavjud."
+        },
+        {
+          "id": "pal-dp",
+          "title": "Palindromlar ustida dinamik dasturlash",
+          "level": "O‘rta",
+          "markdown": "darslar/03-palindromlar/pal-dp.md",
+          "quiz": "quiz/pal-dp.json",
+          "programs": [
+            "pal-dp",
+            "pal-dp-partition"
+          ],
+          "visualizer": null,
+          "visualizerNote": "Quyidagi jadval laboratoriyasida o‘z satringizni kiriting. Har qadamning sababi va natijasi ko‘rsatiladi."
+        },
+        {
+          "id": "pal-hash",
+          "title": "Hash bilan palindrom so‘rovlari",
+          "level": "Olimpiada",
+          "markdown": "darslar/03-palindromlar/pal-hash.md",
+          "quiz": "quiz/pal-hash.json",
+          "programs": [
+            "pal-hash",
+            "pal-hash-longest"
+          ],
+          "visualizer": null,
+          "visualizerNote": "Quyidagi jadval laboratoriyasida o‘z satringizni kiriting. Har qadamning sababi va natijasi ko‘rsatiladi."
+        }
+      ]
+    },
+    {
+      "id": "04-avtomatlar",
+      "title": "Daraxtlar va avtomatlar",
+      "lessons": [
+        {
+          "id": "trie",
+          "title": "Trie — prefiks daraxti",
+          "level": "O‘rta",
+          "markdown": "darslar/04-avtomatlar/trie.md",
+          "quiz": "quiz/trie.json",
+          "programs": [
+            "trie",
+            "trie-exact"
+          ],
+          "visualizer": "trie",
+          "visualizerNote": "Quyidagi interaktiv laboratoriyada kirish qiymatlarini o‘zgartiring va jadvalni hisoblang. Alohida Step Player vizualizatori ham mavjud (asosiy tuzilma uchun)."
+        },
+        {
+          "id": "trie-game",
+          "title": "Trie ustida DP va o‘yinlar",
+          "level": "Olimpiada",
+          "markdown": "darslar/04-avtomatlar/trie-game.md",
+          "quiz": "quiz/trie-game.json",
+          "programs": [
+            "trie-game",
+            "trie-grundy"
+          ],
+          "visualizer": "trie",
+          "visualizerNote": "Quyidagi interaktiv laboratoriyada kirish qiymatlarini o‘zgartiring va jadvalni hisoblang. Alohida Step Player vizualizatori ham mavjud (asosiy tuzilma uchun)."
+        },
+        {
+          "id": "aho-corasick",
+          "title": "Aho–Corasick algoritmi",
+          "level": "Olimpiada",
+          "markdown": "darslar/04-avtomatlar/aho-corasick.md",
+          "quiz": "quiz/aho-corasick.json",
+          "programs": [
+            "aho-corasick",
+            "aho-first"
+          ],
+          "visualizer": "aho-corasick",
+          "visualizerNote": "Quyidagi interaktiv laboratoriyada kirish qiymatlarini o‘zgartiring va jadvalni hisoblang. Alohida Step Player vizualizatori ham mavjud (asosiy tuzilma uchun)."
+        },
+        {
+          "id": "aho-dp",
+          "title": "Aho–Corasick avtomati ustida DP",
+          "level": "Olimpiada",
+          "markdown": "darslar/04-avtomatlar/aho-dp.md",
+          "quiz": "quiz/aho-dp.json",
+          "programs": [
+            "aho-dp",
+            "aho-matrix"
+          ],
+          "visualizer": "aho-corasick",
+          "visualizerNote": "Quyidagi interaktiv laboratoriyada kirish qiymatlarini o‘zgartiring va jadvalni hisoblang. Alohida Step Player vizualizatori ham mavjud (asosiy tuzilma uchun)."
+        },
+        {
+          "id": "sam",
+          "title": "Suffiks avtomat — qurish",
+          "level": "Olimpiada",
+          "markdown": "darslar/04-avtomatlar/sam.md",
+          "quiz": "quiz/sam.json",
+          "programs": [
+            "sam",
+            "sam-occ"
+          ],
+          "visualizer": "sam",
+          "visualizerNote": "Quyidagi interaktiv laboratoriyada kirish qiymatlarini o‘zgartiring va jadvalni hisoblang. Alohida Step Player vizualizatori ham mavjud (asosiy tuzilma uchun)."
+        },
+        {
+          "id": "sam-app",
+          "title": "Suffiks avtomat — qo‘llanishlar",
+          "level": "Olimpiada",
+          "markdown": "darslar/04-avtomatlar/sam-app.md",
+          "quiz": "quiz/sam-app.json",
+          "programs": [
+            "sam-lcs",
+            "sam-kth"
+          ],
+          "visualizer": "sam",
+          "visualizerNote": "Quyidagi interaktiv laboratoriyada kirish qiymatlarini o‘zgartiring va jadvalni hisoblang. Alohida Step Player vizualizatori ham mavjud (asosiy tuzilma uchun)."
+        }
+      ]
+    },
+    {
+      "id": "05-suffiks",
+      "title": "Suffiks tuzilmalari",
+      "lessons": [
+        {
+          "id": "suffix-array",
+          "title": "Suffiks massiv — ikkilantirish va radix",
+          "level": "Olimpiada",
+          "markdown": "darslar/05-suffiks/suffix-array.md",
+          "quiz": "quiz/suffix-array.json",
+          "programs": [
+            "suffix-array",
+            "suffix-radix"
+          ],
+          "visualizer": "suffix-array",
+          "visualizerNote": "Jadval laboratoriyasida kirishni o‘zgartiring va algoritmning qadamlarini kuzating."
+        },
+        {
+          "id": "kasai",
+          "title": "Kasai, LCP va Sparse Table",
+          "level": "Olimpiada",
+          "markdown": "darslar/05-suffiks/kasai.md",
+          "quiz": "quiz/kasai.json",
+          "programs": [
+            "kasai-array",
+            "kasai"
+          ],
+          "visualizer": "kasai",
+          "visualizerNote": "Jadval laboratoriyasida kirishni o‘zgartiring va algoritmning qadamlarini kuzating."
+        },
+        {
+          "id": "suffix-app",
+          "title": "Suffiks massiv — amaliy qo‘llanishlar",
+          "level": "Olimpiada",
+          "markdown": "darslar/05-suffiks/suffix-app.md",
+          "quiz": "quiz/suffix-app.json",
+          "programs": [
+            "suffix-app",
+            "suffix-kth"
+          ],
+          "visualizer": "suffix-array",
+          "visualizerNote": "Jadval laboratoriyasida kirishni o‘zgartiring va algoritmning qadamlarini kuzating."
+        },
+        {
+          "id": "suffix-tree",
+          "title": "Suffiks daraxti va Ukkonen",
+          "level": "Olimpiada",
+          "markdown": "darslar/05-suffiks/suffix-tree.md",
+          "quiz": "quiz/suffix-tree.json",
+          "programs": [
+            "suffix-tree",
+            "ukkonen"
+          ],
+          "visualizer": null,
+          "visualizerNote": "Jadval laboratoriyasida kirishni o‘zgartiring va algoritmning qadamlarini kuzating."
+        }
+      ]
+    },
+    {
+      "id": "06-kombinatorika",
+      "title": "Satr tuzilishi va kombinatorika",
+      "lessons": [
+        {
+          "id": "booth",
+          "title": "Klassik Booth — minimal siklik siljish",
+          "level": "Olimpiada",
+          "markdown": "darslar/06-kombinatorika/booth.md",
+          "quiz": "quiz/booth.json",
+          "programs": [
+            "booth",
+            "booth-classic"
+          ],
+          "visualizer": "booth",
+          "visualizerNote": "Kirishni o‘zgartiring va jadval orqali algoritm holatlarini kuzating."
+        },
+        {
+          "id": "duval",
+          "title": "Lyndon so‘zlari va Duval algoritmi",
+          "level": "Olimpiada",
+          "markdown": "darslar/06-kombinatorika/duval.md",
+          "quiz": "quiz/duval.json",
+          "programs": [
+            "duval",
+            "duval-rotation"
+          ],
+          "visualizer": "duval",
+          "visualizerNote": "Kirishni o‘zgartiring va jadval orqali algoritm holatlarini kuzating."
+        },
+        {
+          "id": "runs",
+          "title": "Runs, davrlar va Main–Lorentz",
+          "level": "Olimpiada",
+          "markdown": "darslar/06-kombinatorika/runs.md",
+          "quiz": "quiz/runs.json",
+          "programs": [
+            "runs-basic",
+            "main-lorentz"
+          ],
+          "visualizer": null,
+          "visualizerNote": "Kirishni o‘zgartiring va jadval orqali algoritm holatlarini kuzating."
+        }
+      ]
+    },
+    {
+      "id": "07-dp",
+      "title": "Satrlarda dinamik dasturlash",
+      "lessons": [
+        {
+          "id": "lcs",
+          "title": "LCS — eng uzun umumiy qism ketma-ketlik",
+          "level": "O‘rta",
+          "markdown": "darslar/07-dp/lcs.md",
+          "quiz": "quiz/lcs.json",
+          "programs": [
+            "lcs",
+            "lcs-linear"
+          ],
+          "visualizer": "lcs",
+          "visualizerNote": "Kirishni o‘zgartiring va jadval orqali holatlar hamda natijani kuzating."
+        },
+        {
+          "id": "edit-distance",
+          "title": "Edit Distance va Hirschberg",
+          "level": "Olimpiada",
+          "markdown": "darslar/07-dp/edit-distance.md",
+          "quiz": "quiz/edit-distance.json",
+          "programs": [
+            "edit-distance",
+            "hirschberg-edit"
+          ],
+          "visualizer": "edit-distance",
+          "visualizerNote": "Kirishni o‘zgartiring va jadval orqali holatlar hamda natijani kuzating."
+        },
+        {
+          "id": "distinct-subseq",
+          "title": "Turli qism ketma-ketliklar soni",
+          "level": "O‘rta",
+          "markdown": "darslar/07-dp/distinct-subseq.md",
+          "quiz": "quiz/distinct-subseq.json",
+          "programs": [
+            "distinct-subseq",
+            "subseq-target-count"
+          ],
+          "visualizer": null,
+          "visualizerNote": "Kirishni o‘zgartiring va jadval orqali holatlar hamda natijani kuzating."
+        },
+        {
+          "id": "wildcard-regex",
+          "title": "Wildcard va Regex moslashtirish DP",
+          "level": "Olimpiada",
+          "markdown": "darslar/07-dp/wildcard-regex.md",
+          "quiz": "quiz/wildcard-regex.json",
+          "programs": [
+            "wildcard",
+            "regex-dp"
+          ],
+          "visualizer": null,
+          "visualizerNote": "Kirishni o‘zgartiring va jadval orqali holatlar hamda natijani kuzating."
+        },
+        {
+          "id": "subseq-automaton",
+          "title": "Qism ketma-ketlik avtomati",
+          "level": "Olimpiada",
+          "markdown": "darslar/07-dp/subseq-automaton.md",
+          "quiz": "quiz/subseq-automaton.json",
+          "programs": [
+            "subseq-automaton",
+            "subseq-sparse"
+          ],
+          "visualizer": null,
+          "visualizerNote": "Kirishni o‘zgartiring va jadval orqali holatlar hamda natijani kuzating."
+        }
+      ]
+    },
+    {
+      "id": "08-tuzilmalar",
+      "title": "Satrlar va ma’lumotlar tuzilmalari",
+      "lessons": [
+        {
+          "id": "segment-hash",
+          "title": "Segment daraxtida ikki modulli hash",
+          "level": "Olimpiada",
+          "markdown": "darslar/08-tuzilmalar/segment-hash.md",
+          "quiz": "quiz/segment-hash.json",
+          "programs": [
+            "segment-hash",
+            "segment-double-hash"
+          ],
+          "visualizer": null,
+          "visualizerNote": "Laboratoriyada amallar va invariantlarni kuzating."
+        },
+        {
+          "id": "mo",
+          "title": "Satrlarda Mo algoritmi",
+          "level": "Olimpiada",
+          "markdown": "darslar/08-tuzilmalar/mo.md",
+          "quiz": "quiz/mo.json",
+          "programs": [
+            "mo",
+            "mo-pairs"
+          ],
+          "visualizer": null,
+          "visualizerNote": "Laboratoriyada amallar va invariantlarni kuzating."
+        },
+        {
+          "id": "parsing",
+          "title": "Rekursiv tushish bilan parsing",
+          "level": "Olimpiada",
+          "markdown": "darslar/08-tuzilmalar/parsing.md",
+          "quiz": "quiz/parsing.json",
+          "programs": [
+            "parsing",
+            "parser-extended"
+          ],
+          "visualizer": null,
+          "visualizerNote": "Laboratoriyada amallar va invariantlarni kuzating."
+        }
+      ]
+    }
+  ]
+}

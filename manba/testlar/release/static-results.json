@@ -1,0 +1,182 @@
+{
+  "deterministic_build": true,
+  "hashes": {
+    "assets/js/content.js": "a4208fc27fbc0643a1ddf12822b3b549945df0794dd5467f03371b9306ab4f5c",
+    "assets/css/highlight.css": "a76aa9fed5a8167ae2d8e4f0d677b281f11b3c06677dbb8a8371c66be138d0e1",
+    "sw.js": "187214a49a49f9f86d6feff138a7a58bbaf9bd51a70907d0965013f8cc2e1017"
+  },
+  "cached_paths": 27,
+  "http_files": [
+    {
+      "path": "./",
+      "status": 200,
+      "bytes": 4315,
+      "content_type": "text/html"
+    },
+    {
+      "path": "./index.html",
+      "status": 200,
+      "bytes": 4315,
+      "content_type": "text/html"
+    },
+    {
+      "path": "./manifest.webmanifest",
+      "status": 200,
+      "bytes": 820,
+      "content_type": "application/manifest+json"
+    },
+    {
+      "path": "./assets/css/bank.css",
+      "status": 200,
+      "bytes": 3343,
+      "content_type": "text/css"
+    },
+    {
+      "path": "./assets/css/fonts.css",
+      "status": 200,
+      "bytes": 335,
+      "content_type": "text/css"
+    },
+    {
+      "path": "./assets/css/highlight.css",
+      "status": 200,
+      "bytes": 13685,
+      "content_type": "text/css"
+    },
+    {
+      "path": "./assets/css/lessons.css",
+      "status": 200,
+      "bytes": 5155,
+      "content_type": "text/css"
+    },
+    {
+      "path": "./assets/css/visualizers.css",
+      "status": 200,
+      "bytes": 6547,
+      "content_type": "text/css"
+    },
+    {
+      "path": "./assets/css/workspace.css",
+      "status": 200,
+      "bytes": 17756,
+      "content_type": "text/css"
+    },
+    {
+      "path": "./assets/icons/icon-192.png",
+      "status": 200,
+      "bytes": 4289,
+      "content_type": "image/png"
+    },
+    {
+      "path": "./assets/icons/icon-512.png",
+      "status": 200,
+      "bytes": 9658,
+      "content_type": "image/png"
+    },
+    {
+      "path": "./assets/icons/icon.svg",
+      "status": 200,
+      "bytes": 604,
+      "content_type": "image/svg+xml"
+    },
+    {
+      "path": "./assets/js/algorithms.js",
+      "status": 200,
+      "bytes": 21934,
+      "content_type": "text/javascript"
+    },
+    {
+      "path": "./assets/js/app.js",
+      "status": 200,
+      "bytes": 17054,
+      "content_type": "text/javascript"
+    },
+    {
+      "path": "./assets/js/automata-lab.js",
+      "status": 200,
+      "bytes": 7776,
+      "content_type": "text/javascript"
+    },
+    {
+      "path": "./assets/js/bank.js",
+      "status": 200,
+      "bytes": 18610,
+      "content_type": "text/javascript"
+    },
+    {
+      "path": "./assets/js/combinatorics-lab.js",
+      "status": 200,
+      "bytes": 3251,
+      "content_type": "text/javascript"
+    },
+    {
+      "path": "./assets/js/content.js",
+      "status": 200,
+      "bytes": 4020025,
+      "content_type": "text/javascript"
+    },
+    {
+      "path": "./assets/js/dp-lab.js",
+      "status": 200,
+      "bytes": 6315,
+      "content_type": "text/javascript"
+    },
+    {
+      "path": "./assets/js/foundation-lab.js",
+      "status": 200,
+      "bytes": 6318,
+      "content_type": "text/javascript"
+    },
+    {
+      "path": "./assets/js/lessons.js",
+      "status": 200,
+      "bytes": 13692,
+      "content_type": "text/javascript"
+    },
+    {
+      "path": "./assets/js/matching-lab.js",
+      "status": 200,
+      "bytes": 12625,
+      "content_type": "text/javascript"
+    },
+    {
+      "path": "./assets/js/palindrome-lab.js",
+      "status": 200,
+      "bytes": 5141,
+      "content_type": "text/javascript"
+    },
+    {
+      "path": "./assets/js/player.js",
+      "status": 200,
+      "bytes": 1817,
+      "content_type": "text/javascript"
+    },
+    {
+      "path": "./assets/js/structures-lab.js",
+      "status": 200,
+      "bytes": 5247,
+      "content_type": "text/javascript"
+    },
+    {
+      "path": "./assets/js/suffix-lab.js",
+      "status": 200,
+      "bytes": 5102,
+      "content_type": "text/javascript"
+    },
+    {
+      "path": "./assets/js/workspace.js",
+      "status": 200,
+      "bytes": 29213,
+      "content_type": "text/javascript"
+    },
+    {
+      "path": "./sw.js",
+      "status": 200,
+      "bytes": 1952,
+      "content_type": "text/javascript"
+    }
+  ],
+  "http_error": null,
+  "node_syntax": "PASS",
+  "manifest": "PASS"
+}

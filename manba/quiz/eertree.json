@@ -1,0 +1,122 @@
+[
+  {
+    "id": "eertree-1",
+    "question": "Haqiqiy tugun nimani bildiradi?",
+    "options": [
+      "Bitta indeks",
+      "Bitta uchrash",
+      "Bitta oddiy suffiks",
+      "Bitta turli palindrom"
+    ],
+    "correct": 3,
+    "explanation": "Bir xil yozilgan palindromlar bir tugunni ishlatadi."
+  },
+  {
+    "id": "eertree-2",
+    "question": "Ikki ildiz uzunligi?",
+    "options": [
+      "−1 va 0",
+      "0 va 1",
+      "1 va 2",
+      "−2 va −1"
+    ],
+    "correct": 0,
+    "explanation": "Manfiy ildiz toq, bo‘sh ildiz juft palindromlarni boshlaydi."
+  },
+  {
+    "id": "eertree-3",
+    "question": "link[v] nimani ko‘rsatadi?",
+    "options": [
+      "Har doim ildiz",
+      "Eng uzun xos palindromik suffiks",
+      "Eng uzun prefiks bo‘lmagan satr",
+      "Ota indeksidan bir kichik tugun"
+    ],
+    "correct": 1,
+    "explanation": "Havola uzunlikni kamaytiradi va palindromik suffiksga o‘tadi."
+  },
+  {
+    "id": "eertree-4",
+    "question": "go[v][c] uzunlikni qanchaga o‘zgartiradi?",
+    "options": [
+      "2 ga kamaytiradi",
+      "O‘zgartirmaydi",
+      "2 ga oshiradi",
+      "1 ga oshiradi"
+    ],
+    "correct": 2,
+    "explanation": "Ikki chekkaga bir xil belgi qo‘shiladi."
+  },
+  {
+    "id": "eertree-5",
+    "question": "Yangi belgi ko‘pi bilan nechta yangi palindrom yaratadi?",
+    "options": [
+      "2",
+      "n",
+      "n²",
+      "1"
+    ],
+    "correct": 3,
+    "explanation": "Eng uzun suffiksning xos palindromik suffikslari oldin prefiks sifatida uchragan."
+  },
+  {
+    "id": "eertree-6",
+    "question": "n belgida maksimal tugun soni ildizlar bilan?",
+    "options": [
+      "n+2",
+      "2n",
+      "n²",
+      "n−1"
+    ],
+    "correct": 0,
+    "explanation": "Har belgi ko‘pi bilan bitta haqiqiy tugun qo‘shadi."
+  },
+  {
+    "id": "eertree-7",
+    "question": "Yangi palindrom uchun chap tekshiruv indeksi?",
+    "options": [
+      "len[v]−i",
+      "i−1−len[v]",
+      "i+len[v]",
+      "i−len[v]"
+    ],
+    "correct": 1,
+    "explanation": "Ichki suffiks yangi belgidan oldin tugagan."
+  },
+  {
+    "id": "eertree-8",
+    "question": "Uchrashlar sonini qaysi tartibda uzatamiz?",
+    "options": [
+      "Tasodifiy",
+      "Alifbo bo‘yicha",
+      "Tugun yaratish tartibining teskarisida",
+      "Faqat ildizlardan boshlab"
+    ],
+    "correct": 2,
+    "explanation": "Havola oldin yaratilgan tugunga boradi; farzand hissasi avval yig‘ilishi kerak."
+  },
+  {
+    "id": "eertree-9",
+    "question": "aaaa da aa necha marta uchraydi?",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "3"
+    ],
+    "correct": 3,
+    "explanation": "Boshlanish indekslari 0, 1 va 2."
+  },
+  {
+    "id": "eertree-10",
+    "question": "aaaa uchun max(len×occ) nechaga teng?",
+    "options": [
+      "6",
+      "4",
+      "10",
+      "16"
+    ],
+    "correct": 0,
+    "explanation": "aa uch marta, aaa ikki marta uchraydi; ikkalasi ham olti beradi."
+  }
+]

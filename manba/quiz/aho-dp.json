@@ -1,0 +1,122 @@
+[
+  {
+    "id": "aho-dp-1",
+    "question": "bad[v] qachon true?",
+    "options": [
+      "Faqat barg",
+      "Faqat ildiz",
+      "len juft bo‘lsa",
+      "Terminal yoki failure zanjiri terminal"
+    ],
+    "correct": 3,
+    "explanation": "Istalgan taqiqlangan suffiks tugashi satrni yaroqsiz qiladi."
+  },
+  {
+    "id": "aho-dp-2",
+    "question": "Boshlang‘ich dp[0][root]?",
+    "options": [
+      "2",
+      "V",
+      "1",
+      "0"
+    ],
+    "correct": 2,
+    "explanation": "Bo‘sh satr yagona, bo‘sh namuna yo‘q deb olinadi."
+  },
+  {
+    "id": "aho-dp-3",
+    "question": "aa taqiqlanganda n=3 uchun javob?",
+    "options": [
+      "3",
+      "5",
+      "8",
+      "4"
+    ],
+    "correct": 1,
+    "explanation": "bbb, abb, bab, bba, aba yaroqli."
+  },
+  {
+    "id": "aho-dp-4",
+    "question": "ab va ba taqiqlanganda n=5 uchun?",
+    "options": [
+      "2",
+      "0",
+      "32",
+      "5"
+    ],
+    "correct": 0,
+    "explanation": "Faqat aaaaa va bbbbb qoladi."
+  },
+  {
+    "id": "aho-dp-5",
+    "question": "Nega ikki DP qatlami?",
+    "options": [
+      "Matritsa doim diagonal",
+      "Holatlar soni ikki",
+      "Modul nol",
+      "Har qadam aynan bitta belgi qo‘shadi"
+    ],
+    "correct": 3,
+    "explanation": "Joyida yangilash bir qadamda bir necha harf qo‘shishi mumkin."
+  },
+  {
+    "id": "aho-dp-6",
+    "question": "T[v][u] qiymati nimani anglatadi?",
+    "options": [
+      "u terminal ekanligi",
+      "Failure chuqurligi",
+      "Ruxsat etilgan o‘tish harflari soni",
+      "v ning uzunligi"
+    ],
+    "correct": 2,
+    "explanation": "Turli harflar bir xil holatga olib kelishi mumkin."
+  },
+  {
+    "id": "aho-dp-7",
+    "question": "Matritsa usulida vaqt?",
+    "options": [
+      "O(V) har doim",
+      "O(V³ log(n+1))",
+      "O(n²V)",
+      "O(2^n)"
+    ],
+    "correct": 1,
+    "explanation": "Ikkilik darajalash zich matritsalarni kvadratlaydi."
+  },
+  {
+    "id": "aho-dp-8",
+    "question": "Hech bir namuna taqiqlanmasa n=4?",
+    "options": [
+      "16",
+      "4",
+      "8",
+      "0"
+    ],
+    "correct": 0,
+    "explanation": "Ikkita harf har pozitsiyada mustaqil tanlanadi."
+  },
+  {
+    "id": "aho-dp-9",
+    "question": "Kamida bitta taqiq uchragan satrlar soni?",
+    "options": [
+      "Xavfsizlar × n",
+      "V − n",
+      "Xavfsizlar + 1",
+      "2^n − xavfsizlar"
+    ],
+    "correct": 3,
+    "explanation": "Barcha satrlar xavfsiz va xavfsiz bo‘lmaganlarga ajraladi."
+  },
+  {
+    "id": "aho-dp-10",
+    "question": "Matritsa qachon foydali?",
+    "options": [
+      "Har doim",
+      "Faqat n=0",
+      "n juda katta, V kichik",
+      "V juda katta, n kichik"
+    ],
+    "correct": 2,
+    "explanation": "Kub murakkablik holatlar soni kichik bo‘lishini talab qiladi."
+  }
+]

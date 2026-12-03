@@ -1,0 +1,15 @@
+{
+  "oldFiles": 672,
+  "unchanged": 664,
+  "changed": [
+    "README.md",
+    "assets/js/app.js",
+    "assets/js/content.js",
+    "assets/js/lessons.js",
+    "index.html",
+    "manba/build.py",
+    "manba/masalalar/README.md",
+    "sw.js"
+  ],
+  "missing": []
+}

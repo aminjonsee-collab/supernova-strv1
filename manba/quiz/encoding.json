@@ -1,0 +1,122 @@
+[
+  {
+    "id": "encoding-1",
+    "question": "ASCII da nechta kod mavjud?",
+    "options": [
+      "128",
+      "256",
+      "26",
+      "65536"
+    ],
+    "correct": 0,
+    "explanation": "ASCII 0..127 oralig‘idagi 128 qiymatni belgilaydi. UTF-8 dagi ko‘p baytli qiymatlar ASCII emas."
+  },
+  {
+    "id": "encoding-2",
+    "question": "ord('7') nimani qaytaradi?",
+    "options": [
+      "55",
+      "7",
+      "48",
+      "97"
+    ],
+    "correct": 0,
+    "explanation": "Raqamning kod nuqtasi 48+7=55; son qiymatini olish uchun '0' kodini ayirish kerak."
+  },
+  {
+    "id": "encoding-3",
+    "question": "'a'..'z' uchun zich indeks formulasi qaysi?",
+    "options": [
+      "ord(c)-ord('a')",
+      "ord(c)-ord('0')",
+      "ord(c)+26",
+      "ord(c)%2"
+    ],
+    "correct": 0,
+    "explanation": "Harflarning ASCII kodlari 97 dan 122 gacha uzluksiz. Ayirma 0..25 ga tushadi."
+  },
+  {
+    "id": "encoding-4",
+    "question": "Aé😀 ning Python len qiymati nechta?",
+    "options": [
+      "3",
+      "4",
+      "7",
+      "6"
+    ],
+    "correct": 0,
+    "explanation": "Python str uzunligi kod nuqtalarida. Emoji bitta kod nuqtasi, UTF-16 da esa ikkita birlik."
+  },
+  {
+    "id": "encoding-5",
+    "question": "Aé😀 ning Java String.length() qiymati nechta?",
+    "options": [
+      "4",
+      "3",
+      "7",
+      "8"
+    ],
+    "correct": 0,
+    "explanation": "A va é bittadan, emoji ikkita UTF-16 birligidan iborat."
+  },
+  {
+    "id": "encoding-6",
+    "question": "Aé😀 UTF-8 da nechta bayt?",
+    "options": [
+      "7",
+      "3",
+      "4",
+      "5"
+    ],
+    "correct": 0,
+    "explanation": "ASCII A bir, é ikki, emoji to‘rt bayt oladi; jami yetti."
+  },
+  {
+    "id": "encoding-7",
+    "question": "Qaysi holatda 26 katakli massiv xavfsiz?",
+    "options": [
+      "Alifbo a–z ekani kafolatlangan",
+      "Har qanday Unicode matn",
+      "Faqat satr uzunligi 26",
+      "Har qanday raqam"
+    ],
+    "correct": 0,
+    "explanation": "Indeks formulasi faqat kichik lotin harflarini kerakli oraliqqa akslantiradi."
+  },
+  {
+    "id": "encoding-8",
+    "question": "Chastota invariantini tanlang.",
+    "options": [
+      "cnt qayta ishlangan prefiks sonlarini saqlaydi",
+      "cnt barcha suffikslarni saqlaydi",
+      "cnt har qadamda nol",
+      "cnt satrni saralaydi"
+    ],
+    "correct": 0,
+    "explanation": "Har qo‘shishda bitta tegishli katak oshadi, shuning uchun prefiks sanog‘i to‘g‘ri qoladi."
+  },
+  {
+    "id": "encoding-9",
+    "question": "Alifbo juda katta, faqat 10 turli belgi uchrasa nima ma’qul?",
+    "options": [
+      "Lug‘at",
+      "Har bir mumkin kodga massiv",
+      "n×n matritsa",
+      "Faqat bitta son"
+    ],
+    "correct": 0,
+    "explanation": "Lug‘at faqat mavjud qiymatlarni saqlaydi, xotira turli belgilar soniga bog‘liq."
+  },
+  {
+    "id": "encoding-10",
+    "question": "Ko‘rinishdan teng ikki Unicode satr doim tengmi?",
+    "options": [
+      "Yo‘q, kod nuqtalari turlicha bo‘lishi mumkin",
+      "Ha, doim",
+      "Faqat Java da ha",
+      "Faqat UTF-8 da ha"
+    ],
+    "correct": 0,
+    "explanation": "Birlashtirilgan va ajratilgan diakritik belgilar turli ketma-ketlik bo‘lishi mumkin. Normalizatsiya faqat talabga mos qo‘llanadi."
+  }
+]

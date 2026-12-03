@@ -1,0 +1,3369 @@
+[
+  {
+    "id": "cf-126B",
+    "title": "Password",
+    "url": "https://codeforces.com/problemset/problem/126/B",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-432D",
+    "title": "Prefixes and Suffixes",
+    "url": "https://codeforces.com/problemset/problem/432/D",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-471D",
+    "title": "MUH and Cube Walls",
+    "url": "https://codeforces.com/problemset/problem/471/D",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-631D",
+    "title": "Messenger",
+    "url": "https://codeforces.com/problemset/problem/631/D",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-535D",
+    "title": "Tavas and Malekas",
+    "url": "https://codeforces.com/problemset/problem/535/D",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-514C",
+    "title": "Watto and Mechanism",
+    "url": "https://codeforces.com/problemset/problem/514/C",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1200E",
+    "title": "Compress Words",
+    "url": "https://codeforces.com/problemset/problem/1200/E",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1326D1",
+    "title": "Prefix-Suffix Palindrome (Easy version)",
+    "url": "https://codeforces.com/problemset/problem/1326/D1",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1326D2",
+    "title": "Prefix-Suffix Palindrome (Hard version)",
+    "url": "https://codeforces.com/problemset/problem/1326/D2",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1537E1",
+    "title": "Erase and Extend (Easy Version)",
+    "url": "https://codeforces.com/problemset/problem/1537/E1",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1537E2",
+    "title": "Erase and Extend (Hard Version)",
+    "url": "https://codeforces.com/problemset/problem/1537/E2",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1968G1",
+    "title": "Division + LCP (easy version)",
+    "url": "https://codeforces.com/problemset/problem/1968/G1",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1968G2",
+    "title": "Division + LCP (hard version)",
+    "url": "https://codeforces.com/problemset/problem/1968/G2",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-2010C2",
+    "title": "Message Transmission Error (hard version)",
+    "url": "https://codeforces.com/problemset/problem/2010/C2",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-963D",
+    "title": "Frequency of String",
+    "url": "https://codeforces.com/problemset/problem/963/D",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-710F",
+    "title": "String Set Queries",
+    "url": "https://codeforces.com/problemset/problem/710/F",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1437G",
+    "title": "Death DBMS",
+    "url": "https://codeforces.com/problemset/problem/1437/G",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1327G",
+    "title": "Letters and Question Marks",
+    "url": "https://codeforces.com/problemset/problem/1327/G",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1202E",
+    "title": "You Are Given Some Strings...",
+    "url": "https://codeforces.com/problemset/problem/1202/E",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-914F",
+    "title": "Substrings in a String",
+    "url": "https://codeforces.com/problemset/problem/914/F",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-86C",
+    "title": "Genetic engineering",
+    "url": "https://codeforces.com/problemset/problem/86/C",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-455B",
+    "title": "A Lot of Games",
+    "url": "https://codeforces.com/problemset/problem/455/B",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-528D",
+    "title": "Fuzzy Search",
+    "url": "https://codeforces.com/problemset/problem/528/D",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-827E",
+    "title": "Rusty String",
+    "url": "https://codeforces.com/problemset/problem/827/E",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-954I",
+    "title": "Yet Another String Matching Problem",
+    "url": "https://codeforces.com/problemset/problem/954/I",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-472G",
+    "title": "Design Tutorial: Increase the Constraints",
+    "url": "https://codeforces.com/problemset/problem/472/G",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-754E",
+    "title": "Dasha and cyclic table",
+    "url": "https://codeforces.com/problemset/problem/754/E",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-744E",
+    "title": "Hongcow Masters the Cyclic Shift",
+    "url": "https://codeforces.com/problemset/problem/744/E",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-580E",
+    "title": "Kefa and Watch",
+    "url": "https://codeforces.com/problemset/problem/580/E",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-128B",
+    "title": "String",
+    "url": "https://codeforces.com/problemset/problem/128/B",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-123D",
+    "title": "String",
+    "url": "https://codeforces.com/problemset/problem/123/D",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-316G3",
+    "title": "Good Substrings",
+    "url": "https://codeforces.com/problemset/problem/316/G3",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-316G2",
+    "title": "Good Substrings",
+    "url": "https://codeforces.com/problemset/problem/316/G2",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-235C",
+    "title": "Cyclical Quest",
+    "url": "https://codeforces.com/problemset/problem/235/C",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-932G",
+    "title": "Palindrome Partition",
+    "url": "https://codeforces.com/problemset/problem/932/G",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-825F",
+    "title": "String Compression",
+    "url": "https://codeforces.com/problemset/problem/825/F",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-526D",
+    "title": "Om Nom and Necklace",
+    "url": "https://codeforces.com/problemset/problem/526/D",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-427D",
+    "title": "Match & Catch",
+    "url": "https://codeforces.com/problemset/problem/427/D",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-452E",
+    "title": "Three strings",
+    "url": "https://codeforces.com/problemset/problem/452/E",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-873F",
+    "title": "Forbidden Indices",
+    "url": "https://codeforces.com/problemset/problem/873/F",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-633C",
+    "title": "Spy Syndrome 2",
+    "url": "https://codeforces.com/problemset/problem/633/C",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-727E",
+    "title": "Games on a CD",
+    "url": "https://codeforces.com/problemset/problem/727/E",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1984D",
+    "title": "\"a\" String Problem",
+    "url": "https://codeforces.com/problemset/problem/1984/D",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1721E",
+    "title": "Prefix Function Queries",
+    "url": "https://codeforces.com/problemset/problem/1721/E",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-2050E",
+    "title": "Three Strings",
+    "url": "https://codeforces.com/problemset/problem/2050/E",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1999D",
+    "title": "Slavic's Exam",
+    "url": "https://codeforces.com/problemset/problem/1999/D",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1709C",
+    "title": "Recover an RBS",
+    "url": "https://codeforces.com/problemset/problem/1709/C",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1886C",
+    "title": "Decreasing String",
+    "url": "https://codeforces.com/problemset/problem/1886/C",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1660F1",
+    "title": "Promising String (easy version)",
+    "url": "https://codeforces.com/problemset/problem/1660/F1",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1660F2",
+    "title": "Promising String (hard version)",
+    "url": "https://codeforces.com/problemset/problem/1660/F2",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-2008E",
+    "title": "Alternating String",
+    "url": "https://codeforces.com/problemset/problem/2008/E",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-2005C",
+    "title": "Lazy Narek",
+    "url": "https://codeforces.com/problemset/problem/2005/C",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1624E",
+    "title": "Masha-forgetful",
+    "url": "https://codeforces.com/problemset/problem/1624/E",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1781C",
+    "title": "Equal Frequencies",
+    "url": "https://codeforces.com/problemset/problem/1781/C",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1748B",
+    "title": "Diverse Substrings",
+    "url": "https://codeforces.com/problemset/problem/1748/B",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1789B",
+    "title": "Serval and Inversion Magic",
+    "url": "https://codeforces.com/problemset/problem/1789/B",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1676C",
+    "title": "Most Similar Words",
+    "url": "https://codeforces.com/problemset/problem/1676/C",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1674C",
+    "title": "Infinite Replacement",
+    "url": "https://codeforces.com/problemset/problem/1674/C",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1796B",
+    "title": "Asterisk-Minor Template",
+    "url": "https://codeforces.com/problemset/problem/1796/B",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1697C",
+    "title": "awoo's Favorite Problem",
+    "url": "https://codeforces.com/problemset/problem/1697/C",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1609B",
+    "title": "William the Vigilant",
+    "url": "https://codeforces.com/problemset/problem/1609/B",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1619A",
+    "title": "Square String?",
+    "url": "https://codeforces.com/problemset/problem/1619/A",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-71A",
+    "title": "Way Too Long Words",
+    "url": "https://codeforces.com/problemset/problem/71/A",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-112A",
+    "title": "Petya and Strings",
+    "url": "https://codeforces.com/problemset/problem/112/A",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-236A",
+    "title": "Boy or Girl",
+    "url": "https://codeforces.com/problemset/problem/236/A",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-339A",
+    "title": "Helpful Maths",
+    "url": "https://codeforces.com/problemset/problem/339/A",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-281A",
+    "title": "Word Capitalization",
+    "url": "https://codeforces.com/problemset/problem/281/A",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-59A",
+    "title": "Word",
+    "url": "https://codeforces.com/problemset/problem/59/A",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-118A",
+    "title": "String Task",
+    "url": "https://codeforces.com/problemset/problem/118/A",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-734A",
+    "title": "Anton and Danik",
+    "url": "https://codeforces.com/problemset/problem/734/A",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-96A",
+    "title": "Football",
+    "url": "https://codeforces.com/problemset/problem/96/A",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-41A",
+    "title": "Translation",
+    "url": "https://codeforces.com/problemset/problem/41/A",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-58A",
+    "title": "Chat room",
+    "url": "https://codeforces.com/problemset/problem/58/A",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-520A",
+    "title": "Pangram",
+    "url": "https://codeforces.com/problemset/problem/520/A",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-141A",
+    "title": "Amusing Joke",
+    "url": "https://codeforces.com/problemset/problem/141/A",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-2132A",
+    "title": "Homework",
+    "url": "https://codeforces.com/problemset/problem/2132/A",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-2125A",
+    "title": "Difficult Contest",
+    "url": "https://codeforces.com/problemset/problem/2125/A",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-2044B",
+    "title": "Normal Problem",
+    "url": "https://codeforces.com/problemset/problem/2044/B",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-2039B",
+    "title": "Shohag Loves Strings",
+    "url": "https://codeforces.com/problemset/problem/2039/B",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-2000A",
+    "title": "Primary Task",
+    "url": "https://codeforces.com/problemset/problem/2000/A",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1997A",
+    "title": "Strong Password",
+    "url": "https://codeforces.com/problemset/problem/1997/A",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1985A",
+    "title": "Creating Words",
+    "url": "https://codeforces.com/problemset/problem/1985/A",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1922A",
+    "title": "Tricky Template",
+    "url": "https://codeforces.com/problemset/problem/1922/A",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1915D",
+    "title": "Unnatural Language Processing",
+    "url": "https://codeforces.com/problemset/problem/1915/D",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1914A",
+    "title": "Problemsolving Log",
+    "url": "https://codeforces.com/problemset/problem/1914/A",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1907B",
+    "title": "YetnotherrokenKeoard",
+    "url": "https://codeforces.com/problemset/problem/1907/B",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1898A",
+    "title": "Milica and String",
+    "url": "https://codeforces.com/problemset/problem/1898/A",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1862A",
+    "title": "Gift Carpet",
+    "url": "https://codeforces.com/problemset/problem/1862/A",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1850C",
+    "title": "Word on the Paper",
+    "url": "https://codeforces.com/problemset/problem/1850/C",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1846B",
+    "title": "Rudolph and Tic-Tac-Toe",
+    "url": "https://codeforces.com/problemset/problem/1846/B",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1840A",
+    "title": "Cipher Shifer",
+    "url": "https://codeforces.com/problemset/problem/1840/A",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1833A",
+    "title": "Musical Puzzle",
+    "url": "https://codeforces.com/problemset/problem/1833/A",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1829A",
+    "title": "Love Story",
+    "url": "https://codeforces.com/problemset/problem/1829/A",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1821C",
+    "title": "Tear It Apart",
+    "url": "https://codeforces.com/problemset/problem/1821/C",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1820A",
+    "title": "Yura's New Name",
+    "url": "https://codeforces.com/problemset/problem/1820/A",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1807C",
+    "title": "Find and Replace",
+    "url": "https://codeforces.com/problemset/problem/1807/C",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1800A",
+    "title": "Is It a Cat?",
+    "url": "https://codeforces.com/problemset/problem/1800/A",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1796A",
+    "title": "Typical Interview Problem",
+    "url": "https://codeforces.com/problemset/problem/1796/A",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1795A",
+    "title": "Two Towers",
+    "url": "https://codeforces.com/problemset/problem/1795/A",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1791A",
+    "title": "Codeforces Checking",
+    "url": "https://codeforces.com/problemset/problem/1791/A",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1790A",
+    "title": "Polycarp and the Day of Pi",
+    "url": "https://codeforces.com/problemset/problem/1790/A",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1760B",
+    "title": "Atilla's Favorite Problem",
+    "url": "https://codeforces.com/problemset/problem/1760/B",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1759A",
+    "title": "Yes-Yes?",
+    "url": "https://codeforces.com/problemset/problem/1759/A",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1741A",
+    "title": "Compare T-Shirt Sizes",
+    "url": "https://codeforces.com/problemset/problem/1741/A",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1737A",
+    "title": "Ela Sorting Books",
+    "url": "https://codeforces.com/problemset/problem/1737/A",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1703C",
+    "title": "Cypher",
+    "url": "https://codeforces.com/problemset/problem/1703/C",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1703A",
+    "title": "YES or YES?",
+    "url": "https://codeforces.com/problemset/problem/1703/A",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1650A",
+    "title": "Deletions of Two Adjacent Letters",
+    "url": "https://codeforces.com/problemset/problem/1650/A",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-1607A",
+    "title": "Linear Keyboard",
+    "url": "https://codeforces.com/problemset/problem/1607/A",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-220B",
+    "title": "Little Elephant and Array",
+    "url": "https://codeforces.com/problemset/problem/220/B",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-86D",
+    "title": "Powerful array",
+    "url": "https://codeforces.com/problemset/problem/86/D",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-617E",
+    "title": "XOR and Favorite Number",
+    "url": "https://codeforces.com/problemset/problem/617/E",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cf-375D",
+    "title": "Tree and Queries",
+    "url": "https://codeforces.com/problemset/problem/375/D",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc230_a",
+    "title": "AtCoder Quiz 3",
+    "url": "https://atcoder.jp/contests/abc230/tasks/abc230_a",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc222_a",
+    "title": "Four Digits",
+    "url": "https://atcoder.jp/contests/abc222/tasks/abc222_a",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc224_a",
+    "title": "Tires",
+    "url": "https://atcoder.jp/contests/abc224/tasks/abc224_a",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc279_a",
+    "title": "wwwvvvvvv",
+    "url": "https://atcoder.jp/contests/abc279/tasks/abc279_a",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc236_a",
+    "title": "chukodai",
+    "url": "https://atcoder.jp/contests/abc236/tasks/abc236_a",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc388_a",
+    "title": "?UPC",
+    "url": "https://atcoder.jp/contests/abc388/tasks/abc388_a",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc335_a",
+    "title": "202<s>3</s>",
+    "url": "https://atcoder.jp/contests/abc335/tasks/abc335_a",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc235_a",
+    "title": "Rotate",
+    "url": "https://atcoder.jp/contests/abc235/tasks/abc235_a",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc379_a",
+    "title": "Cyclic",
+    "url": "https://atcoder.jp/contests/abc379/tasks/abc379_a",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc377_a",
+    "title": "Rearranging ABC",
+    "url": "https://atcoder.jp/contests/abc377/tasks/abc377_a",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc315_a",
+    "title": "tcdr",
+    "url": "https://atcoder.jp/contests/abc315/tasks/abc315_a",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc160_a",
+    "title": "Coffee",
+    "url": "https://atcoder.jp/contests/abc160/tasks/abc160_a",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc151_a",
+    "title": "Next Alphabet",
+    "url": "https://atcoder.jp/contests/abc151/tasks/abc151_a",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc226_a",
+    "title": "Round decimals",
+    "url": "https://atcoder.jp/contests/abc226/tasks/abc226_a",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc154_b",
+    "title": "I miss you...",
+    "url": "https://atcoder.jp/contests/abc154/tasks/abc154_b",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc380_a",
+    "title": "123233",
+    "url": "https://atcoder.jp/contests/abc380/tasks/abc380_a",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc168_b",
+    "title": "... (Triple Dots)",
+    "url": "https://atcoder.jp/contests/abc168/tasks/abc168_b",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc167_a",
+    "title": "Registration",
+    "url": "https://atcoder.jp/contests/abc167/tasks/abc167_a",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc257_a",
+    "title": "A to Z String 2",
+    "url": "https://atcoder.jp/contests/abc257/tasks/abc257_a",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc192_b",
+    "title": "uNrEaDaBlE sTrInG",
+    "url": "https://atcoder.jp/contests/abc192/tasks/abc192_b",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc233_b",
+    "title": "A Reverse",
+    "url": "https://atcoder.jp/contests/abc233/tasks/abc233_b",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc268_b",
+    "title": "Prefix?",
+    "url": "https://atcoder.jp/contests/abc268/tasks/abc268_b",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc357_b",
+    "title": "Uppercase and Lowercase",
+    "url": "https://atcoder.jp/contests/abc357/tasks/abc357_b",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc380_b",
+    "title": "Hurdle Parsing",
+    "url": "https://atcoder.jp/contests/abc380/tasks/abc380_b",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc148_b",
+    "title": "Strings with the Same Length",
+    "url": "https://atcoder.jp/contests/abc148/tasks/abc148_b",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc230_b",
+    "title": "Triple Metre",
+    "url": "https://atcoder.jp/contests/abc230/tasks/abc230_b",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc279_b",
+    "title": "LOOKUP",
+    "url": "https://atcoder.jp/contests/abc279/tasks/abc279_b",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc147_b",
+    "title": "Palindrome-philia",
+    "url": "https://atcoder.jp/contests/abc147/tasks/abc147_b",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc145_b",
+    "title": "Echo",
+    "url": "https://atcoder.jp/contests/abc145/tasks/abc145_b",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc322_b",
+    "title": "Prefix and Suffix",
+    "url": "https://atcoder.jp/contests/abc322/tasks/abc322_b",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc221_b",
+    "title": "typo",
+    "url": "https://atcoder.jp/contests/abc221/tasks/abc221_b",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc280_c",
+    "title": "Extra Character",
+    "url": "https://atcoder.jp/contests/abc280/tasks/abc280_c",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc143_c",
+    "title": "Slimes",
+    "url": "https://atcoder.jp/contests/abc143/tasks/abc143_c",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc069_b",
+    "title": "i18n",
+    "url": "https://atcoder.jp/contests/abc069/tasks/abc069_b",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc072_b",
+    "title": "OddString",
+    "url": "https://atcoder.jp/contests/abc072/tasks/abc072_b",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc146_b",
+    "title": "ROT N",
+    "url": "https://atcoder.jp/contests/abc146/tasks/abc146_b",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc320_b",
+    "title": "Longest Palindrome",
+    "url": "https://atcoder.jp/contests/abc320/tasks/abc320_b",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc223_b",
+    "title": "String Shifting",
+    "url": "https://atcoder.jp/contests/abc223/tasks/abc223_b",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc159_b",
+    "title": "String Palindrome",
+    "url": "https://atcoder.jp/contests/abc159/tasks/abc159_b",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc063_b",
+    "title": "Varied",
+    "url": "https://atcoder.jp/contests/abc063/tasks/abc063_b",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc122_b",
+    "title": "ATCoder",
+    "url": "https://atcoder.jp/contests/abc122/tasks/abc122_b",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc299_c",
+    "title": "Dango",
+    "url": "https://atcoder.jp/contests/abc299/tasks/abc299_c",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc103_b",
+    "title": "String Rotation",
+    "url": "https://atcoder.jp/contests/abc103/tasks/abc103_b",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc071_b",
+    "title": "Not Found",
+    "url": "https://atcoder.jp/contests/abc071/tasks/abc071_b",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc187_c",
+    "title": "1-SAT",
+    "url": "https://atcoder.jp/contests/abc187/tasks/abc187_c",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc058_b",
+    "title": "∵∴∵",
+    "url": "https://atcoder.jp/contests/abc058/tasks/abc058_b",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc059_b",
+    "title": "Comparison",
+    "url": "https://atcoder.jp/contests/abc059/tasks/abc059_b",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc237_c",
+    "title": "kasaka",
+    "url": "https://atcoder.jp/contests/abc237/tasks/abc237_c",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc044_b",
+    "title": "Beautiful Strings",
+    "url": "https://atcoder.jp/contests/abc044/tasks/abc044_b",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc091_b",
+    "title": "Two Colors Card Game",
+    "url": "https://atcoder.jp/contests/abc091/tasks/abc091_b",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc300_b",
+    "title": "Same Map in the RPG World",
+    "url": "https://atcoder.jp/contests/abc300/tasks/abc300_b",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc098_b",
+    "title": "Cut and Count",
+    "url": "https://atcoder.jp/contests/abc098/tasks/abc098_b",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc066_b",
+    "title": "ss",
+    "url": "https://atcoder.jp/contests/abc066/tasks/abc066_b",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc199_c",
+    "title": "IPFL",
+    "url": "https://atcoder.jp/contests/abc199/tasks/abc199_c",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc018_2",
+    "title": "文字列の反転",
+    "url": "https://atcoder.jp/contests/abc018/tasks/abc018_2",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc043_b",
+    "title": "Unhappy Hacking (ABC Edit)",
+    "url": "https://atcoder.jp/contests/abc043/tasks/abc043_b",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-agc006_a",
+    "title": "Prefix and Suffix",
+    "url": "https://atcoder.jp/contests/agc006/tasks/agc006_a",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc300_c",
+    "title": "Cross",
+    "url": "https://atcoder.jp/contests/abc300/tasks/abc300_c",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc019_2",
+    "title": "高橋くんと文字列圧縮",
+    "url": "https://atcoder.jp/contests/abc019/tasks/abc019_2",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc017_2",
+    "title": "choku語",
+    "url": "https://atcoder.jp/contests/abc017/tasks/abc017_2",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc137_c",
+    "title": "Green Bin",
+    "url": "https://atcoder.jp/contests/abc137/tasks/abc137_c",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc042_b",
+    "title": "Iroha Loves Strings (ABC Edition)",
+    "url": "https://atcoder.jp/contests/abc042/tasks/abc042_b",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc045_b",
+    "title": "Card Game for Three (ABC Edit)",
+    "url": "https://atcoder.jp/contests/abc045/tasks/abc045_b",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-arc071_a",
+    "title": "Dubious Document",
+    "url": "https://atcoder.jp/contests/arc071/tasks/arc071_a",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-zone2021_d",
+    "title": "Message from Aliens",
+    "url": "https://atcoder.jp/contests/zone2021/tasks/zone2021_d",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-arc141_a",
+    "title": "Periodic Number",
+    "url": "https://atcoder.jp/contests/arc141/tasks/arc141_a",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-agc022_a",
+    "title": "Diverse Word",
+    "url": "https://atcoder.jp/contests/agc022/tasks/agc022_a",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc033_c",
+    "title": "数式の書き換え",
+    "url": "https://atcoder.jp/contests/abc033/tasks/abc033_c",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-digitalarts_1",
+    "title": "C-Filter",
+    "url": "https://atcoder.jp/contests/digitalarts/tasks/digitalarts_1",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-diverta2019_c",
+    "title": "AB Substrings",
+    "url": "https://atcoder.jp/contests/diverta2019/tasks/diverta2019_c",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-arc065_a",
+    "title": "Daydream",
+    "url": "https://atcoder.jp/contests/arc065/tasks/arc065_a",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc110_c",
+    "title": "String Transformation",
+    "url": "https://atcoder.jp/contests/abc110/tasks/abc110_c",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-code_festival_2017_qualc_c",
+    "title": "Inserting 'x'",
+    "url": "https://atcoder.jp/contests/code_festival_2017_qualc/tasks/code_festival_2017_qualc_c",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-agc005_a",
+    "title": "STring",
+    "url": "https://atcoder.jp/contests/agc005/tasks/agc005_a",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-arc097_a",
+    "title": "K-th Substring",
+    "url": "https://atcoder.jp/contests/arc097/tasks/arc097_a",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-agc048_a",
+    "title": "atcoder < S",
+    "url": "https://atcoder.jp/contests/agc048/tasks/agc048_a",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc353_e",
+    "title": "Yet Another Sigma Problem",
+    "url": "https://atcoder.jp/contests/abc353/tasks/abc353_e",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc242_e",
+    "title": "(∀x∀)",
+    "url": "https://atcoder.jp/contests/abc242/tasks/abc242_e",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-arc059_b",
+    "title": "Unbalanced",
+    "url": "https://atcoder.jp/contests/arc059/tasks/arc059_b",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc403_e",
+    "title": "Forbidden Prefix",
+    "url": "https://atcoder.jp/contests/abc403/tasks/abc403_e",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc141_e",
+    "title": "Who Says a Pun?",
+    "url": "https://atcoder.jp/contests/abc141/tasks/abc141_e",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc284_f",
+    "title": "ABCBAC",
+    "url": "https://atcoder.jp/contests/abc284/tasks/abc284_f",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc362_g",
+    "title": "Count Substring Query",
+    "url": "https://atcoder.jp/contests/abc362/tasks/abc362_g",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc331_f",
+    "title": "Palindrome Query",
+    "url": "https://atcoder.jp/contests/abc331/tasks/abc331_f",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc377_g",
+    "title": "Edit to Match",
+    "url": "https://atcoder.jp/contests/abc377/tasks/abc377_g",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-agc047_b",
+    "title": "First Second",
+    "url": "https://atcoder.jp/contests/agc047/tasks/agc047_b",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc343_g",
+    "title": "Compress Strings",
+    "url": "https://atcoder.jp/contests/abc343/tasks/abc343_g",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc213_f",
+    "title": "Common Prefixes",
+    "url": "https://atcoder.jp/contests/abc213/tasks/abc213_f",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc272_f",
+    "title": "Two Strings",
+    "url": "https://atcoder.jp/contests/abc272/tasks/abc272_f",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc150_f",
+    "title": "Xor Shift",
+    "url": "https://atcoder.jp/contests/abc150/tasks/abc150_f",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-panasonic2020_e",
+    "title": "Three Substrings",
+    "url": "https://atcoder.jp/contests/panasonic2020/tasks/panasonic2020_e",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc268_g",
+    "title": "Random Student ID",
+    "url": "https://atcoder.jp/contests/abc268/tasks/abc268_g",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc135_f",
+    "title": "Strings of Eternity",
+    "url": "https://atcoder.jp/contests/abc135/tasks/abc135_f",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-arc055_c",
+    "title": "ABCAC",
+    "url": "https://atcoder.jp/contests/arc055/tasks/arc055_c",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-arc050_d",
+    "title": "Suffix Concat",
+    "url": "https://atcoder.jp/contests/arc050/tasks/arc050_d",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc268_h",
+    "title": "Taboo",
+    "url": "https://atcoder.jp/contests/abc268/tasks/abc268_h",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-arc060_d",
+    "title": "Best Representation",
+    "url": "https://atcoder.jp/contests/arc060/tasks/arc060_d",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc150_b",
+    "title": "Count ABC",
+    "url": "https://atcoder.jp/contests/abc150/tasks/abc150_b",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc306_a",
+    "title": "Echo",
+    "url": "https://atcoder.jp/contests/abc306/tasks/abc306_a",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc304_a",
+    "title": "First Player",
+    "url": "https://atcoder.jp/contests/abc304/tasks/abc304_a",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-practice2_i",
+    "title": "Number of Substrings",
+    "url": "https://atcoder.jp/contests/practice2/tasks/practice2_i",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "ac-abc054_b",
+    "title": "Template Matching",
+    "url": "https://atcoder.jp/contests/abc054/tasks/abc054_b",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cses-1731",
+    "title": "Word Combinations",
+    "url": "https://cses.fi/problemset/task/1731/",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cses-1753",
+    "title": "String Matching",
+    "url": "https://cses.fi/problemset/task/1753/",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cses-1732",
+    "title": "Finding Borders",
+    "url": "https://cses.fi/problemset/task/1732/",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cses-1733",
+    "title": "Finding Periods",
+    "url": "https://cses.fi/problemset/task/1733/",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cses-1110",
+    "title": "Minimal Rotation",
+    "url": "https://cses.fi/problemset/task/1110/",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cses-1111",
+    "title": "Longest Palindrome",
+    "url": "https://cses.fi/problemset/task/1111/",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cses-3138",
+    "title": "All Palindromes",
+    "url": "https://cses.fi/problemset/task/3138/",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cses-1112",
+    "title": "Required Substring",
+    "url": "https://cses.fi/problemset/task/1112/",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cses-2420",
+    "title": "Palindrome Queries",
+    "url": "https://cses.fi/problemset/task/2420/",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cses-2102",
+    "title": "Finding Patterns",
+    "url": "https://cses.fi/problemset/task/2102/",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cses-2103",
+    "title": "Counting Patterns",
+    "url": "https://cses.fi/problemset/task/2103/",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cses-2104",
+    "title": "Pattern Positions",
+    "url": "https://cses.fi/problemset/task/2104/",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cses-2105",
+    "title": "Distinct Substrings",
+    "url": "https://cses.fi/problemset/task/2105/",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cses-1149",
+    "title": "Distinct Subsequences",
+    "url": "https://cses.fi/problemset/task/1149/",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cses-2106",
+    "title": "Repeating Substring",
+    "url": "https://cses.fi/problemset/task/2106/",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cses-2107",
+    "title": "String Functions",
+    "url": "https://cses.fi/problemset/task/2107/",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cses-3225",
+    "title": "Inverse Suffix Array",
+    "url": "https://cses.fi/problemset/task/3225/",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cses-1113",
+    "title": "String Transform",
+    "url": "https://cses.fi/problemset/task/1113/",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cses-2108",
+    "title": "Substring Order I",
+    "url": "https://cses.fi/problemset/task/2108/",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cses-2109",
+    "title": "Substring Order II",
+    "url": "https://cses.fi/problemset/task/2109/",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cses-2110",
+    "title": "Substring Distribution",
+    "url": "https://cses.fi/problemset/task/2110/",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cses-1069",
+    "title": "Repetitions",
+    "url": "https://cses.fi/problemset/task/1069/",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cses-1755",
+    "title": "Palindrome Reorder",
+    "url": "https://cses.fi/problemset/task/1755/",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cses-1622",
+    "title": "Creating Strings",
+    "url": "https://cses.fi/problemset/task/1622/",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cses-1743",
+    "title": "String Reorder",
+    "url": "https://cses.fi/problemset/task/1743/",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cses-1141",
+    "title": "Playlist",
+    "url": "https://cses.fi/problemset/task/1141/",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cses-3421",
+    "title": "Distinct Values Subsequences",
+    "url": "https://cses.fi/problemset/task/3421/",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cses-1639",
+    "title": "Edit Distance",
+    "url": "https://cses.fi/problemset/task/1639/",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cses-3403",
+    "title": "Longest Common Subsequence",
+    "url": "https://cses.fi/problemset/task/3403/",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cses-1647",
+    "title": "Static Range Minimum Queries",
+    "url": "https://cses.fi/problemset/task/1647/",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cses-1734",
+    "title": "Distinct Values Queries",
+    "url": "https://cses.fi/problemset/task/1734/",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cses-2064",
+    "title": "Bracket Sequences I",
+    "url": "https://cses.fi/problemset/task/2064/",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cses-2187",
+    "title": "Bracket Sequences II",
+    "url": "https://cses.fi/problemset/task/2187/",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cses-2209",
+    "title": "Counting Necklaces",
+    "url": "https://cses.fi/problemset/task/2209/",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cses-1730",
+    "title": "Nim Game I",
+    "url": "https://cses.fi/problemset/task/1730/",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cses-2207",
+    "title": "Grundy's Game",
+    "url": "https://cses.fi/problemset/task/2207/",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cses-2136",
+    "title": "Hamming Distance",
+    "url": "https://cses.fi/problemset/task/2136/",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cses-2072",
+    "title": "Cut and Paste",
+    "url": "https://cses.fi/problemset/task/2072/",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cses-2073",
+    "title": "Substring Reversals",
+    "url": "https://cses.fi/problemset/task/2073/",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cses-2112",
+    "title": "One Bit Positions",
+    "url": "https://cses.fi/problemset/task/2112/",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cses-2113",
+    "title": "Signal Processing",
+    "url": "https://cses.fi/problemset/task/2113/",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cses-3222",
+    "title": "Sliding Window Distinct Values",
+    "url": "https://cses.fi/problemset/task/3222/",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "cses-1080",
+    "title": "Empty String",
+    "url": "https://cses.fi/problemset/task/1080/",
+    "review": "official-page-title-matched",
+    "premium": "not-applicable"
+  },
+  {
+    "id": "lc-13",
+    "title": "Roman to Integer",
+    "url": "https://leetcode.com/problems/roman-to-integer/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-14",
+    "title": "Longest Common Prefix",
+    "url": "https://leetcode.com/problems/longest-common-prefix/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-20",
+    "title": "Valid Parentheses",
+    "url": "https://leetcode.com/problems/valid-parentheses/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-28",
+    "title": "Find the Index of the First Occurrence in a String",
+    "url": "https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-58",
+    "title": "Length of Last Word",
+    "url": "https://leetcode.com/problems/length-of-last-word/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-67",
+    "title": "Add Binary",
+    "url": "https://leetcode.com/problems/add-binary/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-125",
+    "title": "Valid Palindrome",
+    "url": "https://leetcode.com/problems/valid-palindrome/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-168",
+    "title": "Excel Sheet Column Title",
+    "url": "https://leetcode.com/problems/excel-sheet-column-title/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-171",
+    "title": "Excel Sheet Column Number",
+    "url": "https://leetcode.com/problems/excel-sheet-column-number/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-205",
+    "title": "Isomorphic Strings",
+    "url": "https://leetcode.com/problems/isomorphic-strings/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-242",
+    "title": "Valid Anagram",
+    "url": "https://leetcode.com/problems/valid-anagram/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-290",
+    "title": "Word Pattern",
+    "url": "https://leetcode.com/problems/word-pattern/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-344",
+    "title": "Reverse String",
+    "url": "https://leetcode.com/problems/reverse-string/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-345",
+    "title": "Reverse Vowels of a String",
+    "url": "https://leetcode.com/problems/reverse-vowels-of-a-string/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-383",
+    "title": "Ransom Note",
+    "url": "https://leetcode.com/problems/ransom-note/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-387",
+    "title": "First Unique Character in a String",
+    "url": "https://leetcode.com/problems/first-unique-character-in-a-string/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-389",
+    "title": "Find the Difference",
+    "url": "https://leetcode.com/problems/find-the-difference/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-392",
+    "title": "Is Subsequence",
+    "url": "https://leetcode.com/problems/is-subsequence/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-405",
+    "title": "Convert a Number to Hexadecimal",
+    "url": "https://leetcode.com/problems/convert-a-number-to-hexadecimal/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-409",
+    "title": "Longest Palindrome",
+    "url": "https://leetcode.com/problems/longest-palindrome/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-412",
+    "title": "Fizz Buzz",
+    "url": "https://leetcode.com/problems/fizz-buzz/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-415",
+    "title": "Add Strings",
+    "url": "https://leetcode.com/problems/add-strings/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-434",
+    "title": "Number of Segments in a String",
+    "url": "https://leetcode.com/problems/number-of-segments-in-a-string/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-459",
+    "title": "Repeated Substring Pattern",
+    "url": "https://leetcode.com/problems/repeated-substring-pattern/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-482",
+    "title": "License Key Formatting",
+    "url": "https://leetcode.com/problems/license-key-formatting/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-500",
+    "title": "Keyboard Row",
+    "url": "https://leetcode.com/problems/keyboard-row/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-504",
+    "title": "Base 7",
+    "url": "https://leetcode.com/problems/base-7/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-520",
+    "title": "Detect Capital",
+    "url": "https://leetcode.com/problems/detect-capital/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-521",
+    "title": "Longest Uncommon Subsequence I",
+    "url": "https://leetcode.com/problems/longest-uncommon-subsequence-i/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-541",
+    "title": "Reverse String II",
+    "url": "https://leetcode.com/problems/reverse-string-ii/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-551",
+    "title": "Student Attendance Record I",
+    "url": "https://leetcode.com/problems/student-attendance-record-i/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-557",
+    "title": "Reverse Words in a String III",
+    "url": "https://leetcode.com/problems/reverse-words-in-a-string-iii/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-599",
+    "title": "Minimum Index Sum of Two Lists",
+    "url": "https://leetcode.com/problems/minimum-index-sum-of-two-lists/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-657",
+    "title": "Robot Return to Origin",
+    "url": "https://leetcode.com/problems/robot-return-to-origin/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-680",
+    "title": "Valid Palindrome II",
+    "url": "https://leetcode.com/problems/valid-palindrome-ii/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-696",
+    "title": "Count Binary Substrings",
+    "url": "https://leetcode.com/problems/count-binary-substrings/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-709",
+    "title": "To Lower Case",
+    "url": "https://leetcode.com/problems/to-lower-case/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-748",
+    "title": "Shortest Completing Word",
+    "url": "https://leetcode.com/problems/shortest-completing-word/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-771",
+    "title": "Jewels and Stones",
+    "url": "https://leetcode.com/problems/jewels-and-stones/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-796",
+    "title": "Rotate String",
+    "url": "https://leetcode.com/problems/rotate-string/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-804",
+    "title": "Unique Morse Code Words",
+    "url": "https://leetcode.com/problems/unique-morse-code-words/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-806",
+    "title": "Number of Lines To Write String",
+    "url": "https://leetcode.com/problems/number-of-lines-to-write-string/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-819",
+    "title": "Most Common Word",
+    "url": "https://leetcode.com/problems/most-common-word/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-821",
+    "title": "Shortest Distance to a Character",
+    "url": "https://leetcode.com/problems/shortest-distance-to-a-character/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-824",
+    "title": "Goat Latin",
+    "url": "https://leetcode.com/problems/goat-latin/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-830",
+    "title": "Positions of Large Groups",
+    "url": "https://leetcode.com/problems/positions-of-large-groups/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-844",
+    "title": "Backspace String Compare",
+    "url": "https://leetcode.com/problems/backspace-string-compare/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-859",
+    "title": "Buddy Strings",
+    "url": "https://leetcode.com/problems/buddy-strings/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-884",
+    "title": "Uncommon Words from Two Sentences",
+    "url": "https://leetcode.com/problems/uncommon-words-from-two-sentences/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-917",
+    "title": "Reverse Only Letters",
+    "url": "https://leetcode.com/problems/reverse-only-letters/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-925",
+    "title": "Long Pressed Name",
+    "url": "https://leetcode.com/problems/long-pressed-name/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-929",
+    "title": "Unique Email Addresses",
+    "url": "https://leetcode.com/problems/unique-email-addresses/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-942",
+    "title": "DI String Match",
+    "url": "https://leetcode.com/problems/di-string-match/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-944",
+    "title": "Delete Columns to Make Sorted",
+    "url": "https://leetcode.com/problems/delete-columns-to-make-sorted/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-3",
+    "title": "Longest Substring Without Repeating Characters",
+    "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-5",
+    "title": "Longest Palindromic Substring",
+    "url": "https://leetcode.com/problems/longest-palindromic-substring/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-6",
+    "title": "Zigzag Conversion",
+    "url": "https://leetcode.com/problems/zigzag-conversion/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-8",
+    "title": "String to Integer (atoi)",
+    "url": "https://leetcode.com/problems/string-to-integer-atoi/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-12",
+    "title": "Integer to Roman",
+    "url": "https://leetcode.com/problems/integer-to-roman/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-17",
+    "title": "Letter Combinations of a Phone Number",
+    "url": "https://leetcode.com/problems/letter-combinations-of-a-phone-number/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-22",
+    "title": "Generate Parentheses",
+    "url": "https://leetcode.com/problems/generate-parentheses/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-38",
+    "title": "Count and Say",
+    "url": "https://leetcode.com/problems/count-and-say/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-43",
+    "title": "Multiply Strings",
+    "url": "https://leetcode.com/problems/multiply-strings/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-49",
+    "title": "Group Anagrams",
+    "url": "https://leetcode.com/problems/group-anagrams/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-71",
+    "title": "Simplify Path",
+    "url": "https://leetcode.com/problems/simplify-path/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-72",
+    "title": "Edit Distance",
+    "url": "https://leetcode.com/problems/edit-distance/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-79",
+    "title": "Word Search",
+    "url": "https://leetcode.com/problems/word-search/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-91",
+    "title": "Decode Ways",
+    "url": "https://leetcode.com/problems/decode-ways/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-93",
+    "title": "Restore IP Addresses",
+    "url": "https://leetcode.com/problems/restore-ip-addresses/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-97",
+    "title": "Interleaving String",
+    "url": "https://leetcode.com/problems/interleaving-string/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-131",
+    "title": "Palindrome Partitioning",
+    "url": "https://leetcode.com/problems/palindrome-partitioning/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-139",
+    "title": "Word Break",
+    "url": "https://leetcode.com/problems/word-break/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-151",
+    "title": "Reverse Words in a String",
+    "url": "https://leetcode.com/problems/reverse-words-in-a-string/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-165",
+    "title": "Compare Version Numbers",
+    "url": "https://leetcode.com/problems/compare-version-numbers/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-166",
+    "title": "Fraction to Recurring Decimal",
+    "url": "https://leetcode.com/problems/fraction-to-recurring-decimal/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-179",
+    "title": "Largest Number",
+    "url": "https://leetcode.com/problems/largest-number/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-187",
+    "title": "Repeated DNA Sequences",
+    "url": "https://leetcode.com/problems/repeated-dna-sequences/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-208",
+    "title": "Implement Trie (Prefix Tree)",
+    "url": "https://leetcode.com/problems/implement-trie-prefix-tree/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-211",
+    "title": "Design Add and Search Words Data Structure",
+    "url": "https://leetcode.com/problems/design-add-and-search-words-data-structure/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-227",
+    "title": "Basic Calculator II",
+    "url": "https://leetcode.com/problems/basic-calculator-ii/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-241",
+    "title": "Different Ways to Add Parentheses",
+    "url": "https://leetcode.com/problems/different-ways-to-add-parentheses/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-299",
+    "title": "Bulls and Cows",
+    "url": "https://leetcode.com/problems/bulls-and-cows/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-306",
+    "title": "Additive Number",
+    "url": "https://leetcode.com/problems/additive-number/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-316",
+    "title": "Remove Duplicate Letters",
+    "url": "https://leetcode.com/problems/remove-duplicate-letters/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-318",
+    "title": "Maximum Product of Word Lengths",
+    "url": "https://leetcode.com/problems/maximum-product-of-word-lengths/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-331",
+    "title": "Verify Preorder Serialization of a Binary Tree",
+    "url": "https://leetcode.com/problems/verify-preorder-serialization-of-a-binary-tree/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-385",
+    "title": "Mini Parser",
+    "url": "https://leetcode.com/problems/mini-parser/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-388",
+    "title": "Longest Absolute File Path",
+    "url": "https://leetcode.com/problems/longest-absolute-file-path/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-394",
+    "title": "Decode String",
+    "url": "https://leetcode.com/problems/decode-string/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-395",
+    "title": "Longest Substring with At Least K Repeating Characters",
+    "url": "https://leetcode.com/problems/longest-substring-with-at-least-k-repeating-characters/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-402",
+    "title": "Remove K Digits",
+    "url": "https://leetcode.com/problems/remove-k-digits/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-423",
+    "title": "Reconstruct Original Digits from English",
+    "url": "https://leetcode.com/problems/reconstruct-original-digits-from-english/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-424",
+    "title": "Longest Repeating Character Replacement",
+    "url": "https://leetcode.com/problems/longest-repeating-character-replacement/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-438",
+    "title": "Find All Anagrams in a String",
+    "url": "https://leetcode.com/problems/find-all-anagrams-in-a-string/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-443",
+    "title": "String Compression",
+    "url": "https://leetcode.com/problems/string-compression/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-451",
+    "title": "Sort Characters By Frequency",
+    "url": "https://leetcode.com/problems/sort-characters-by-frequency/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-467",
+    "title": "Unique Substrings in Wraparound String",
+    "url": "https://leetcode.com/problems/unique-substrings-in-wraparound-string/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-468",
+    "title": "Validate IP Address",
+    "url": "https://leetcode.com/problems/validate-ip-address/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-474",
+    "title": "Ones and Zeroes",
+    "url": "https://leetcode.com/problems/ones-and-zeroes/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-481",
+    "title": "Magical String",
+    "url": "https://leetcode.com/problems/magical-string/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-516",
+    "title": "Longest Palindromic Subsequence",
+    "url": "https://leetcode.com/problems/longest-palindromic-subsequence/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-522",
+    "title": "Longest Uncommon Subsequence II",
+    "url": "https://leetcode.com/problems/longest-uncommon-subsequence-ii/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-524",
+    "title": "Longest Word in Dictionary through Deleting",
+    "url": "https://leetcode.com/problems/longest-word-in-dictionary-through-deleting/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-537",
+    "title": "Complex Number Multiplication",
+    "url": "https://leetcode.com/problems/complex-number-multiplication/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-539",
+    "title": "Minimum Time Difference",
+    "url": "https://leetcode.com/problems/minimum-time-difference/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-556",
+    "title": "Next Greater Element III",
+    "url": "https://leetcode.com/problems/next-greater-element-iii/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-567",
+    "title": "Permutation in String",
+    "url": "https://leetcode.com/problems/permutation-in-string/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-583",
+    "title": "Delete Operation for Two Strings",
+    "url": "https://leetcode.com/problems/delete-operation-for-two-strings/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-592",
+    "title": "Fraction Addition and Subtraction",
+    "url": "https://leetcode.com/problems/fraction-addition-and-subtraction/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-606",
+    "title": "Construct String from Binary Tree",
+    "url": "https://leetcode.com/problems/construct-string-from-binary-tree/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-609",
+    "title": "Find Duplicate File in System",
+    "url": "https://leetcode.com/problems/find-duplicate-file-in-system/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-640",
+    "title": "Solve the Equation",
+    "url": "https://leetcode.com/problems/solve-the-equation/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-647",
+    "title": "Palindromic Substrings",
+    "url": "https://leetcode.com/problems/palindromic-substrings/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-648",
+    "title": "Replace Words",
+    "url": "https://leetcode.com/problems/replace-words/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-649",
+    "title": "Dota2 Senate",
+    "url": "https://leetcode.com/problems/dota2-senate/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-676",
+    "title": "Implement Magic Dictionary",
+    "url": "https://leetcode.com/problems/implement-magic-dictionary/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-677",
+    "title": "Map Sum Pairs",
+    "url": "https://leetcode.com/problems/map-sum-pairs/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-678",
+    "title": "Valid Parenthesis String",
+    "url": "https://leetcode.com/problems/valid-parenthesis-string/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-686",
+    "title": "Repeated String Match",
+    "url": "https://leetcode.com/problems/repeated-string-match/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-692",
+    "title": "Top K Frequent Words",
+    "url": "https://leetcode.com/problems/top-k-frequent-words/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-712",
+    "title": "Minimum ASCII Delete Sum for Two Strings",
+    "url": "https://leetcode.com/problems/minimum-ascii-delete-sum-for-two-strings/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-720",
+    "title": "Longest Word in Dictionary",
+    "url": "https://leetcode.com/problems/longest-word-in-dictionary/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-722",
+    "title": "Remove Comments",
+    "url": "https://leetcode.com/problems/remove-comments/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-763",
+    "title": "Partition Labels",
+    "url": "https://leetcode.com/problems/partition-labels/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-767",
+    "title": "Reorganize String",
+    "url": "https://leetcode.com/problems/reorganize-string/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-777",
+    "title": "Swap Adjacent in LR String",
+    "url": "https://leetcode.com/problems/swap-adjacent-in-lr-string/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-784",
+    "title": "Letter Case Permutation",
+    "url": "https://leetcode.com/problems/letter-case-permutation/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-791",
+    "title": "Custom Sort String",
+    "url": "https://leetcode.com/problems/custom-sort-string/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-792",
+    "title": "Number of Matching Subsequences",
+    "url": "https://leetcode.com/problems/number-of-matching-subsequences/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-809",
+    "title": "Expressive Words",
+    "url": "https://leetcode.com/problems/expressive-words/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-811",
+    "title": "Subdomain Visit Count",
+    "url": "https://leetcode.com/problems/subdomain-visit-count/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-816",
+    "title": "Ambiguous Coordinates",
+    "url": "https://leetcode.com/problems/ambiguous-coordinates/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-820",
+    "title": "Short Encoding of Words",
+    "url": "https://leetcode.com/problems/short-encoding-of-words/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-831",
+    "title": "Masking Personal Information",
+    "url": "https://leetcode.com/problems/masking-personal-information/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-833",
+    "title": "Find And Replace in String",
+    "url": "https://leetcode.com/problems/find-and-replace-in-string/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-838",
+    "title": "Push Dominoes",
+    "url": "https://leetcode.com/problems/push-dominoes/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-842",
+    "title": "Split Array into Fibonacci Sequence",
+    "url": "https://leetcode.com/problems/split-array-into-fibonacci-sequence/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-848",
+    "title": "Shifting Letters",
+    "url": "https://leetcode.com/problems/shifting-letters/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-856",
+    "title": "Score of Parentheses",
+    "url": "https://leetcode.com/problems/score-of-parentheses/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-880",
+    "title": "Decoded String at Index",
+    "url": "https://leetcode.com/problems/decoded-string-at-index/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-890",
+    "title": "Find and Replace Pattern",
+    "url": "https://leetcode.com/problems/find-and-replace-pattern/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-893",
+    "title": "Groups of Special-Equivalent Strings",
+    "url": "https://leetcode.com/problems/groups-of-special-equivalent-strings/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-916",
+    "title": "Word Subsets",
+    "url": "https://leetcode.com/problems/word-subsets/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-921",
+    "title": "Minimum Add to Make Parentheses Valid",
+    "url": "https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-926",
+    "title": "Flip String to Monotone Increasing",
+    "url": "https://leetcode.com/problems/flip-string-to-monotone-increasing/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-937",
+    "title": "Reorder Data in Log Files",
+    "url": "https://leetcode.com/problems/reorder-data-in-log-files/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-949",
+    "title": "Largest Time for Given Digits",
+    "url": "https://leetcode.com/problems/largest-time-for-given-digits/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-10",
+    "title": "Regular Expression Matching",
+    "url": "https://leetcode.com/problems/regular-expression-matching/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-30",
+    "title": "Substring with Concatenation of All Words",
+    "url": "https://leetcode.com/problems/substring-with-concatenation-of-all-words/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-32",
+    "title": "Longest Valid Parentheses",
+    "url": "https://leetcode.com/problems/longest-valid-parentheses/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-44",
+    "title": "Wildcard Matching",
+    "url": "https://leetcode.com/problems/wildcard-matching/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-65",
+    "title": "Valid Number",
+    "url": "https://leetcode.com/problems/valid-number/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-68",
+    "title": "Text Justification",
+    "url": "https://leetcode.com/problems/text-justification/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-76",
+    "title": "Minimum Window Substring",
+    "url": "https://leetcode.com/problems/minimum-window-substring/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-87",
+    "title": "Scramble String",
+    "url": "https://leetcode.com/problems/scramble-string/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-115",
+    "title": "Distinct Subsequences",
+    "url": "https://leetcode.com/problems/distinct-subsequences/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-126",
+    "title": "Word Ladder II",
+    "url": "https://leetcode.com/problems/word-ladder-ii/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-127",
+    "title": "Word Ladder",
+    "url": "https://leetcode.com/problems/word-ladder/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-132",
+    "title": "Palindrome Partitioning II",
+    "url": "https://leetcode.com/problems/palindrome-partitioning-ii/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-140",
+    "title": "Word Break II",
+    "url": "https://leetcode.com/problems/word-break-ii/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-212",
+    "title": "Word Search II",
+    "url": "https://leetcode.com/problems/word-search-ii/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-214",
+    "title": "Shortest Palindrome",
+    "url": "https://leetcode.com/problems/shortest-palindrome/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-224",
+    "title": "Basic Calculator",
+    "url": "https://leetcode.com/problems/basic-calculator/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-273",
+    "title": "Integer to English Words",
+    "url": "https://leetcode.com/problems/integer-to-english-words/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-282",
+    "title": "Expression Add Operators",
+    "url": "https://leetcode.com/problems/expression-add-operators/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-301",
+    "title": "Remove Invalid Parentheses",
+    "url": "https://leetcode.com/problems/remove-invalid-parentheses/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-336",
+    "title": "Palindrome Pairs",
+    "url": "https://leetcode.com/problems/palindrome-pairs/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-420",
+    "title": "Strong Password Checker",
+    "url": "https://leetcode.com/problems/strong-password-checker/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-466",
+    "title": "Count The Repetitions",
+    "url": "https://leetcode.com/problems/count-the-repetitions/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-472",
+    "title": "Concatenated Words",
+    "url": "https://leetcode.com/problems/concatenated-words/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-514",
+    "title": "Freedom Trail",
+    "url": "https://leetcode.com/problems/freedom-trail/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-564",
+    "title": "Find the Closest Palindrome",
+    "url": "https://leetcode.com/problems/find-the-closest-palindrome/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-591",
+    "title": "Tag Validator",
+    "url": "https://leetcode.com/problems/tag-validator/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-639",
+    "title": "Decode Ways II",
+    "url": "https://leetcode.com/problems/decode-ways-ii/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-664",
+    "title": "Strange Printer",
+    "url": "https://leetcode.com/problems/strange-printer/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-691",
+    "title": "Stickers to Spell Word",
+    "url": "https://leetcode.com/problems/stickers-to-spell-word/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-730",
+    "title": "Count Different Palindromic Subsequences",
+    "url": "https://leetcode.com/problems/count-different-palindromic-subsequences/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-736",
+    "title": "Parse Lisp Expression",
+    "url": "https://leetcode.com/problems/parse-lisp-expression/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-745",
+    "title": "Prefix and Suffix Search",
+    "url": "https://leetcode.com/problems/prefix-and-suffix-search/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-761",
+    "title": "Special Binary String",
+    "url": "https://leetcode.com/problems/special-binary-string/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-828",
+    "title": "Count Unique Characters of All Substrings of a Given String",
+    "url": "https://leetcode.com/problems/count-unique-characters-of-all-substrings-of-a-given-string/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-839",
+    "title": "Similar String Groups",
+    "url": "https://leetcode.com/problems/similar-string-groups/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-854",
+    "title": "K-Similar Strings",
+    "url": "https://leetcode.com/problems/k-similar-strings/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-899",
+    "title": "Orderly Queue",
+    "url": "https://leetcode.com/problems/orderly-queue/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-906",
+    "title": "Super Palindromes",
+    "url": "https://leetcode.com/problems/super-palindromes/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-936",
+    "title": "Stamping The Sequence",
+    "url": "https://leetcode.com/problems/stamping-the-sequence/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-940",
+    "title": "Distinct Subsequences II",
+    "url": "https://leetcode.com/problems/distinct-subsequences-ii/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-943",
+    "title": "Find the Shortest Superstring",
+    "url": "https://leetcode.com/problems/find-the-shortest-superstring/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-1408",
+    "title": "String Matching in an Array",
+    "url": "https://leetcode.com/problems/string-matching-in-an-array/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-1455",
+    "title": "Check If a Word Occurs As a Prefix of Any Word in a Sentence",
+    "url": "https://leetcode.com/problems/check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-1668",
+    "title": "Maximum Repeating Substring",
+    "url": "https://leetcode.com/problems/maximum-repeating-substring/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-2185",
+    "title": "Counting Words With a Given Prefix",
+    "url": "https://leetcode.com/problems/counting-words-with-a-given-prefix/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-1023",
+    "title": "Camelcase Matching",
+    "url": "https://leetcode.com/problems/camelcase-matching/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-1764",
+    "title": "Form Array by Concatenating Subarrays of Another Array",
+    "url": "https://leetcode.com/problems/form-array-by-concatenating-subarrays-of-another-array/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-1392",
+    "title": "Longest Happy Prefix",
+    "url": "https://leetcode.com/problems/longest-happy-prefix/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-2301",
+    "title": "Match Substring After Replacement",
+    "url": "https://leetcode.com/problems/match-substring-after-replacement/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-2430",
+    "title": "Maximum Deletions on a String",
+    "url": "https://leetcode.com/problems/maximum-deletions-on-a-string/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-2851",
+    "title": "String Transformation",
+    "url": "https://leetcode.com/problems/string-transformation/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-1397",
+    "title": "Find All Good Strings",
+    "url": "https://leetcode.com/problems/find-all-good-strings/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-2223",
+    "title": "Sum of Scores of Built Strings",
+    "url": "https://leetcode.com/problems/sum-of-scores-of-built-strings/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-1032",
+    "title": "Stream of Characters",
+    "url": "https://leetcode.com/problems/stream-of-characters/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-1268",
+    "title": "Search Suggestions System",
+    "url": "https://leetcode.com/problems/search-suggestions-system/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-2261",
+    "title": "K Divisible Elements Subarrays",
+    "url": "https://leetcode.com/problems/k-divisible-elements-subarrays/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-2452",
+    "title": "Words Within Two Edits of Dictionary",
+    "url": "https://leetcode.com/problems/words-within-two-edits-of-dictionary/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-2707",
+    "title": "Extra Characters in a String",
+    "url": "https://leetcode.com/problems/extra-characters-in-a-string/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-1316",
+    "title": "Distinct Echo Substrings",
+    "url": "https://leetcode.com/problems/distinct-echo-substrings/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-2416",
+    "title": "Sum of Prefix Scores of Strings",
+    "url": "https://leetcode.com/problems/sum-of-prefix-scores-of-strings/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-2977",
+    "title": "Minimum Cost to Convert String II",
+    "url": "https://leetcode.com/problems/minimum-cost-to-convert-string-ii/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-718",
+    "title": "Maximum Length of Repeated Subarray",
+    "url": "https://leetcode.com/problems/maximum-length-of-repeated-subarray/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-1461",
+    "title": "Check If a String Contains All Binary Codes of Size K",
+    "url": "https://leetcode.com/problems/check-if-a-string-contains-all-binary-codes-of-size-k/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-1044",
+    "title": "Longest Duplicate Substring",
+    "url": "https://leetcode.com/problems/longest-duplicate-substring/",
+    "review": "official-page-title-matched",
+    "premium": "statement-publicly-visible"
+  },
+  {
+    "id": "lc-1147",
+    "title": "Longest Chunked Palindrome Decomposition",
+    "url": "https://leetcode.com/problems/longest-chunked-palindrome-decomposition/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-1923",
+    "title": "Longest Common Subpath",
+    "url": "https://leetcode.com/problems/longest-common-subpath/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-1960",
+    "title": "Maximum Product of the Length of Two Palindromic Substrings",
+    "url": "https://leetcode.com/problems/maximum-product-of-the-length-of-two-palindromic-substrings/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-2156",
+    "title": "Find Substring With Given Hash Value",
+    "url": "https://leetcode.com/problems/find-substring-with-given-hash-value/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-292",
+    "title": "Nim Game",
+    "url": "https://leetcode.com/problems/nim-game/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-464",
+    "title": "Can I Win",
+    "url": "https://leetcode.com/problems/can-i-win/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-877",
+    "title": "Stone Game",
+    "url": "https://leetcode.com/problems/stone-game/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-1025",
+    "title": "Divisor Game",
+    "url": "https://leetcode.com/problems/divisor-game/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-1406",
+    "title": "Stone Game III",
+    "url": "https://leetcode.com/problems/stone-game-iii/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-304",
+    "title": "Range Sum Query 2D - Immutable",
+    "url": "https://leetcode.com/problems/range-sum-query-2d-immutable/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-1074",
+    "title": "Number of Submatrices That Sum to Target",
+    "url": "https://leetcode.com/problems/number-of-submatrices-that-sum-to-target/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  },
+  {
+    "id": "lc-1292",
+    "title": "Maximum Side Length of a Square with Sum Less than or Equal to Threshold",
+    "url": "https://leetcode.com/problems/maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold/",
+    "review": "previous-catalog-evidence; individual-recheck-pending",
+    "premium": "not-individually-checked"
+  }
+]

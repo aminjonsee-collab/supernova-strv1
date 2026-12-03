@@ -1,0 +1,15 @@
+{
+  "old_files": 526,
+  "unchanged": 518,
+  "changed": [
+    "README.md",
+    "assets/js/content.js",
+    "index.html",
+    "manba/catalog-qoshimcha.json",
+    "manba/curriculum.json",
+    "manba/lugat.json",
+    "manba/testlar/automata/test_content.js",
+    "sw.js"
+  ],
+  "missing": []
+}

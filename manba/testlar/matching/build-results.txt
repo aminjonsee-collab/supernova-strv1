@@ -1,0 +1,20 @@
+encoding        nazariya=1589, test bilan=1826, 10 test, 4 dastur
+strings         nazariya=1542, test bilan=1770, 10 test, 4 dastur
+fastio          nazariya=1557, test bilan=1809, 10 test, 4 dastur
+lexsort         nazariya=1535, test bilan=1760, 10 test, 4 dastur
+window          nazariya=1511, test bilan=1741, 10 test, 4 dastur
+anagram         nazariya=1523, test bilan=1772, 10 test, 4 dastur
+brackets        nazariya=1589, test bilan=1784, 10 test, 4 dastur
+naive           nazariya=1834, test bilan=2021, 10 test, 4 dastur
+prefix          nazariya=1845, test bilan=1995, 10 test, 4 dastur
+kmp             nazariya=1807, test bilan=1983, 10 test, 4 dastur
+kmp-automaton   nazariya=1668, test bilan=1842, 10 test, 4 dastur
+zfunc           nazariya=1897, test bilan=2087, 10 test, 4 dastur
+periods         nazariya=1720, test bilan=1903, 10 test, 4 dastur
+rabin-karp      nazariya=1630, test bilan=1825, 10 test, 4 dastur
+hash            nazariya=1557, test bilan=1740, 10 test, 4 dastur
+hash-lcp        nazariya=1574, test bilan=1757, 10 test, 4 dastur
+hash-2d         nazariya=1652, test bilan=1853, 10 test, 4 dastur
+shift-and       nazariya=1543, test bilan=1732, 10 test, 4 dastur
+fft-wildcard    nazariya=1508, test bilan=1689, 10 test, 4 dastur
+Build: 19 dars, 66 atama, 0 masala, 16 kesh yo‘li; satrlab-165a21eaa05706d7

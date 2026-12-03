@@ -1,0 +1,122 @@
+[
+  {
+    "id": "edit-distance-1",
+    "question": "kitten → sitting Levenshtein masofasi?",
+    "options": [
+      "7",
+      "3",
+      "2",
+      "4"
+    ],
+    "correct": 1,
+    "explanation": "Ikki almashtirish va bitta kiritish yetarli; DP minimumi uch."
+  },
+  {
+    "id": "edit-distance-2",
+    "question": "D[i][0] qiymati?",
+    "options": [
+      "i",
+      "0",
+      "1",
+      "j"
+    ],
+    "correct": 0,
+    "explanation": "Bo‘sh satrga aylantirish uchun barcha i belgini o‘chirish zarur."
+  },
+  {
+    "id": "edit-distance-3",
+    "question": "Diagonaldagi teng belgilar narxi?",
+    "options": [
+      "1",
+      "2",
+      "−1",
+      "0"
+    ],
+    "correct": 3,
+    "explanation": "Mos belgilar almashtirilmaydi."
+  },
+  {
+    "id": "edit-distance-4",
+    "question": "Hirschberg da kesim qaysi ifodani minimallashtiradi?",
+    "options": [
+      "F[j]",
+      "F[j]−R[j]",
+      "F[j]+R[m−j]",
+      "F[j]+R[j]"
+    ],
+    "correct": 2,
+    "explanation": "T ning o‘ng suffiksi uzunligi m−j, teskari qator shu indeksda."
+  },
+  {
+    "id": "edit-distance-5",
+    "question": "S=abc, T=ac uchun optimal tekislash?",
+    "options": [
+      "abc / acc",
+      "abc / a-c",
+      "abc / -ac",
+      "abc / ac-"
+    ],
+    "correct": 1,
+    "explanation": "b o‘chirilsa a va c o‘z joyida mos bo‘ladi."
+  },
+  {
+    "id": "edit-distance-6",
+    "question": "Rekursiyadan oldin DP qatorlarini bo‘shatish sababi?",
+    "options": [
+      "Chiziqli ishchi xotirani saqlash",
+      "Masofani nolga tushirish",
+      "Regex uchun",
+      "Tartibni saralash"
+    ],
+    "correct": 0,
+    "explanation": "Ota massivlari farzandlarda kerak emas, saqlansa ortiqcha xotira yig‘iladi."
+  },
+  {
+    "id": "edit-distance-7",
+    "question": "Birlik narxli almashtirish ham ruxsat bo‘lsa n+m−2LCS har doim masofami?",
+    "options": [
+      "Ha",
+      "Faqat n=m bo‘lsa ha",
+      "Faqat n=1 bo‘lsa ha",
+      "Yo‘q"
+    ],
+    "correct": 3,
+    "explanation": "a va b uchun Levenshtein bir, formula esa ikki."
+  },
+  {
+    "id": "edit-distance-8",
+    "question": "Tahrir tekislashida ikki defisli ustun yaroqlimi?",
+    "options": [
+      "Faqat boshida",
+      "Faqat oxirida",
+      "Yo‘q",
+      "Ha"
+    ],
+    "correct": 2,
+    "explanation": "Ikkala satr ham belgi iste’mol qilmaydi; bunday ustun tekislashga kirmaydi."
+  },
+  {
+    "id": "edit-distance-9",
+    "question": "Hirschberg vaqt murakkabligi?",
+    "options": [
+      "O(n²m²)",
+      "O(nm+n+m)",
+      "O(n+m)",
+      "O(log n)"
+    ],
+    "correct": 1,
+    "explanation": "Kesimlar maydonlari geometrik kamayadi, chiqish uchun chiziqli ish ham bor."
+  },
+  {
+    "id": "edit-distance-10",
+    "question": "Masofa ≤k tekshiruvida qaysi band yetarli?",
+    "options": [
+      "|i−j|≤k",
+      "i+j≤k",
+      "i=j har doim",
+      "j=0"
+    ],
+    "correct": 0,
+    "explanation": "Har kiritish/o‘chirish indekslar farqini bir birlikka o‘zgartiradi."
+  }
+]

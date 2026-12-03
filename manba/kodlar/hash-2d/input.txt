@@ -1,0 +1,14 @@
+5 2
+bc
+ac
+ac
+bc
+cb
+7 7
+aaccaca
+accbcaa
+caacbcc
+baacbac
+cabcacb
+cabaaca
+acacbbb

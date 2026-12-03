@@ -1,0 +1,122 @@
+[
+  {
+    "id": "sam-1",
+    "question": "endpos(x) nimani saqlaydi?",
+    "options": [
+      "Boshlanish harflari",
+      "Hash qiymatlari",
+      "Barcha prefikslar",
+      "Uchrashlarning oxirgi indekslari"
+    ],
+    "correct": 3,
+    "explanation": "Bir xil oxirgi indekslar to‘plami bitta ekvivalentlik sinfi."
+  },
+  {
+    "id": "sam-2",
+    "question": "ababa da endpos(ba)?",
+    "options": [
+      "{0,2,4}",
+      "{4}",
+      "{2,4}",
+      "{1,3}"
+    ],
+    "correct": 2,
+    "explanation": "ba ikki marta, ikki va to‘rtda tugaydi."
+  },
+  {
+    "id": "sam-3",
+    "question": "len[v] nimani bildiradi?",
+    "options": [
+      "Endpos hajmi",
+      "Sinfdagi maksimal uzunlik",
+      "Eng qisqa uzunlik",
+      "Qirralar soni"
+    ],
+    "correct": 1,
+    "explanation": "Holat bir nechta uzunlikdagi suffikslarni ifodalashi mumkin."
+  },
+  {
+    "id": "sam-4",
+    "question": "Root link qiymati?",
+    "options": [
+      "−1",
+      "1",
+      "0",
+      "n"
+    ],
+    "correct": 0,
+    "explanation": "Minus bir zanjir yakunini bildiradi."
+  },
+  {
+    "id": "sam-5",
+    "question": "Clone len qanday olinadi?",
+    "options": [
+      "len[q]",
+      "len[cur]+1",
+      "0",
+      "len[p]+1"
+    ],
+    "correct": 3,
+    "explanation": "Q sinfining qisqa qismi yangi chegara bilan ajraladi."
+  },
+  {
+    "id": "sam-6",
+    "question": "Clone nima nusxalaydi?",
+    "options": [
+      "Butun satr",
+      "Root hisoblagichi",
+      "q o‘tishlari va eski link",
+      "Faqat len[cur]"
+    ],
+    "correct": 2,
+    "explanation": "Oldingi davom imkoniyatlari saqlanishi kerak."
+  },
+  {
+    "id": "sam-7",
+    "question": "last qaysi holatga tenglanadi?",
+    "options": [
+      "root",
+      "cur",
+      "clone",
+      "q"
+    ],
+    "correct": 1,
+    "explanation": "Cur yangi to‘liq prefiks holati."
+  },
+  {
+    "id": "sam-8",
+    "question": "abb da nechta turli bo‘lak?",
+    "options": [
+      "5",
+      "6",
+      "4",
+      "3"
+    ],
+    "correct": 0,
+    "explanation": "a, b, ab, bb, abb."
+  },
+  {
+    "id": "sam-9",
+    "question": "Holat hissasi formulasi?",
+    "options": [
+      "len[v]+len[link[v]]",
+      "occ[v]",
+      "1 har doim",
+      "len[v]−len[link[v]]"
+    ],
+    "correct": 3,
+    "explanation": "Sinfdagi uzluksiz uzunliklar intervali hisoblanadi."
+  },
+  {
+    "id": "sam-10",
+    "question": "n≥2 da holatlar yuqori chegarasi?",
+    "options": [
+      "n−1",
+      "2^n",
+      "2n−1",
+      "n²"
+    ],
+    "correct": 2,
+    "explanation": "Har belgi cur va ko‘pi bilan bitta clone, ilk ikki belgida clone yo‘q."
+  }
+]

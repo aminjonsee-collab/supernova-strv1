@@ -1,0 +1,125 @@
+{
+  "pair": [
+    "jxfmjyqoymzh",
+    "vtkukniieysz"
+  ],
+  "pair_hash": 756470310,
+  "pair_trials": 30530,
+  "nonpalindrome": "botghvyemeffiypjxjeicrjz",
+  "pal_hash": 289731446,
+  "pal_trials": 21706,
+  "checks": [
+    {
+      "id": "hash-2d",
+      "lang": "python",
+      "actual": "1",
+      "exact": "0",
+      "classification": "expected-single-mod-collision"
+    },
+    {
+      "id": "hash-2d",
+      "lang": "java",
+      "actual": "1",
+      "exact": "0",
+      "classification": "expected-single-mod-collision"
+    },
+    {
+      "id": "hash2d-double",
+      "lang": "python",
+      "actual": "0",
+      "exact": "0",
+      "classification": "matches-exact"
+    },
+    {
+      "id": "hash2d-double",
+      "lang": "java",
+      "actual": "0",
+      "exact": "0",
+      "classification": "matches-exact"
+    },
+    {
+      "id": "segment-hash",
+      "lang": "python",
+      "actual": "YES",
+      "exact": "NO",
+      "classification": "expected-single-mod-collision"
+    },
+    {
+      "id": "segment-hash",
+      "lang": "java",
+      "actual": "YES",
+      "exact": "NO",
+      "classification": "expected-single-mod-collision"
+    },
+    {
+      "id": "segment-double-hash",
+      "lang": "python",
+      "actual": "NO",
+      "exact": "NO",
+      "classification": "matches-exact"
+    },
+    {
+      "id": "segment-double-hash",
+      "lang": "java",
+      "actual": "NO",
+      "exact": "NO",
+      "classification": "matches-exact"
+    },
+    {
+      "id": "rk-rolling",
+      "lang": "python",
+      "actual": "",
+      "exact": "",
+      "classification": "matches-exact"
+    },
+    {
+      "id": "rk-rolling",
+      "lang": "java",
+      "actual": "",
+      "exact": "",
+      "classification": "matches-exact"
+    },
+    {
+      "id": "rabin-karp",
+      "lang": "python",
+      "actual": "",
+      "exact": "",
+      "classification": "matches-exact"
+    },
+    {
+      "id": "rabin-karp",
+      "lang": "java",
+      "actual": "",
+      "exact": "",
+      "classification": "matches-exact"
+    },
+    {
+      "id": "hash",
+      "lang": "python",
+      "actual": "NO",
+      "exact": "NO",
+      "classification": "matches-exact"
+    },
+    {
+      "id": "hash",
+      "lang": "java",
+      "actual": "NO",
+      "exact": "NO",
+      "classification": "matches-exact"
+    },
+    {
+      "id": "hash-mersenne",
+      "lang": "python",
+      "actual": "NO",
+      "exact": "NO",
+      "classification": "matches-exact"
+    },
+    {
+      "id": "hash-mersenne",
+      "lang": "java",
+      "actual": "NO",
+      "exact": "NO",
+      "classification": "matches-exact"
+    }
+  ]
+}

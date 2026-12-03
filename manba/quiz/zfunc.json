@@ -1,0 +1,122 @@
+[
+  {
+    "id": "zfunc-1",
+    "question": "Z[i] nimani bildiradi?",
+    "options": [
+      "i dan boshlangan bo‘lakning bosh prefiksga mos maksimal uzunligi",
+      "i da tugaydigan xos chegara",
+      "Harf kodi",
+      "Davrlar soni"
+    ],
+    "correct": 0,
+    "explanation": "Z moslikning boshlanishini ifodalaydi."
+  },
+  {
+    "id": "zfunc-2",
+    "question": "Darsda Z[0] konvensiyasi?",
+    "options": [
+      "0",
+      "n",
+      "1",
+      "−1"
+    ],
+    "correct": 0,
+    "explanation": "Kod shu konvensiyadan foydalanadi."
+  },
+  {
+    "id": "zfunc-3",
+    "question": "`aaaaa` uchun Z?",
+    "options": [
+      "0 4 3 2 1",
+      "0 1 2 3 4",
+      "5 0 0 0 0",
+      "0 0 0 0 0"
+    ],
+    "correct": 0,
+    "explanation": "Har suffiks oxirigacha boshga mos."
+  },
+  {
+    "id": "zfunc-4",
+    "question": "Oyna [l,r) ichida boshlang‘ich qiymat?",
+    "options": [
+      "min(r−i,Z[i−l])",
+      "max(r−i,Z[i−l])",
+      "Z[i]",
+      "r−i+1"
+    ],
+    "correct": 0,
+    "explanation": "Faqat oyna ichida isbotlangan tenglik olinadi."
+  },
+  {
+    "id": "zfunc-5",
+    "question": "O‘ng chegara qachon yangilanadi?",
+    "options": [
+      "i+Z[i]>r",
+      "i<r",
+      "Z[i]=0",
+      "i=l"
+    ],
+    "correct": 0,
+    "explanation": "Yangi oyna oldingidan uzoqroqqa yetishi kerak."
+  },
+  {
+    "id": "zfunc-6",
+    "question": "Z-funksiya vaqti?",
+    "options": [
+      "O(n)",
+      "O(n²)",
+      "O(n log n)",
+      "O(1)"
+    ],
+    "correct": 0,
+    "explanation": "Muvaffaqiyatli yangi kengayishlar o‘ng chegarani oshiradi."
+  },
+  {
+    "id": "zfunc-7",
+    "question": "Ajratgichli satr qaysi?",
+    "options": [
+      "p+# +s",
+      "s+s",
+      "p+p",
+      "s+p hech qanday ajratgichsiz"
+    ],
+    "correct": 0,
+    "explanation": "Ajratgich namuna va matn chegarasini saqlaydi."
+  },
+  {
+    "id": "zfunc-8",
+    "question": "Birlashtirilgan satrda t indeks mos bo‘lsa matndagi indeks?",
+    "options": [
+      "t−m−1",
+      "t−m",
+      "t+1",
+      "m−t"
+    ],
+    "correct": 0,
+    "explanation": "Namuna va ajratgich uzunligi ayiriladi."
+  },
+  {
+    "id": "zfunc-9",
+    "question": "p<n davr sharti?",
+    "options": [
+      "Z[p]=n−p",
+      "Z[p]=p",
+      "Z[p]=0",
+      "Z[p]=n"
+    ],
+    "correct": 0,
+    "explanation": "Suffiks prefiksga butun uzunlikda teng."
+  },
+  {
+    "id": "zfunc-10",
+    "question": "Z va π bir xil massivmi?",
+    "options": [
+      "Yo‘q",
+      "Ha",
+      "Faqat bo‘sh satrda farq",
+      "Faqat Java da farq"
+    ],
+    "correct": 0,
+    "explanation": "Biri boshlanishdagi, biri tugashdagi moslikni saqlaydi."
+  }
+]

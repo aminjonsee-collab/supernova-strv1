@@ -1,0 +1,21 @@
+naive 106 PASS
+prefix 106 PASS
+kmp 106 PASS
+kmp-automaton 106 PASS
+zfunc 106 PASS
+hash 106 PASS
+rabin-karp 106 PASS
+shift-and 106 PASS
+trie 106 PASS
+aho-corasick 106 PASS
+center 106 PASS
+manacher 106 PASS
+eertree 106 PASS
+suffix-array 106 PASS
+kasai 106 PASS
+sam 106 PASS
+booth 106 PASS
+duval 106 PASS
+edit-distance 106 PASS
+lcs 106 PASS
+Player PASS; total 2120

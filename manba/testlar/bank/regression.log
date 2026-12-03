@@ -1,0 +1,81 @@
+=== manba/testlar/visualizers/test.js
+naive 106 PASS
+prefix 106 PASS
+kmp 106 PASS
+kmp-automaton 106 PASS
+zfunc 106 PASS
+hash 106 PASS
+rabin-karp 106 PASS
+shift-and 106 PASS
+trie 106 PASS
+aho-corasick 106 PASS
+center 106 PASS
+manacher 106 PASS
+eertree 106 PASS
+suffix-array 106 PASS
+kasai 106 PASS
+sam 106 PASS
+booth 106 PASS
+duval 106 PASS
+edit-distance 106 PASS
+lcs 106 PASS
+Player PASS; total 2120
+=== manba/testlar/lessons/test_content.js
+PASS: 744 kontent, quiz va laboratoriya tekshiruvi (700 tasodifiy lab sinovi)
+=== manba/testlar/matching/test_content.js
+naive 100 PASS
+prefix 100 PASS
+kmp 100 PASS
+kmp-automaton 100 PASS
+zfunc 100 PASS
+periods 100 PASS
+rabin-karp 100 PASS
+hash 100 PASS
+hash-lcp 100 PASS
+hash-2d 100 PASS
+shift-and 100 PASS
+fft-wildcard 100 PASS
+PASS 12 dars; 1200 random; 3 maxsus; 12 noto‘g‘ri kirish
+=== manba/testlar/palindromes/test_content.js
+center 100 PASS
+manacher 100 PASS
+eertree 100 PASS
+pal-dp 100 PASS
+pal-hash 100 PASS
+PASS {"seed":43026,"random":{"center":100,"manacher":100,"eertree":100,"pal-dp":100,"pal-hash":100},"exhaustive":1275,"content":5,"quiz":50,"collision":1,"invalid":6}
+=== manba/testlar/automata/test_content.js
+trie 100 PASS
+trie-game 100 PASS
+aho-corasick 100 PASS
+aho-dp 100 PASS
+sam 100 PASS
+sam-app 100 PASS
+PASS {"seed":44026,"random":{"trie":100,"trie-game":100,"aho-corasick":100,"aho-dp":100,"sam":100,"sam-app":100},"exhaustive":510,"content":6,"quiz":60,"invalid":7}
+=== manba/testlar/suffixes/test_content.js
+suffix-array 100 PASS
+kasai 100 PASS
+suffix-app 100 PASS
+suffix-tree 100 PASS
+PASS {"seed":45026,"random":{"suffix-array":100,"kasai":100,"suffix-app":100,"suffix-tree":100},"exhaustive":1020,"quiz":40,"invalid":6}
+=== manba/testlar/combinatorics/test_content.js
+PASS {
+  random_per_lab: 100,
+  exhaustive_per_lab: 511,
+  special_per_lab: 6,
+  invalid: 3,
+  quiz: 30,
+  checks: 'Booth minimum; Duval rekonstruksiya, Lyndon va tartib; Main–Lorentz barcha (start,p) juftliklari, runs mustaqil kengaytirish oracle; jadval shakli'
+}
+=== manba/testlar/dp/test_content.js
+PASS {"random":600,"exhaustiveHirschberg":961,"quiz":50,"invalid":10,"lessons":5}
+=== manba/testlar/structures/test_content.js
+PASS {
+  random: 300,
+  exhaustive: 254,
+  parser_special: 8,
+  invalid: 15,
+  quiz: 30,
+  lessons: 45,
+  all_quiz: 450,
+  labs: 45
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "kmp-automaton-1",
+    "question": "Holat q nimani bildiradi?",
+    "options": [
+      "Eng uzun mos prefiks uzunligi",
+      "Matn indeksi",
+      "Qator soni",
+      "Hash moduli"
+    ],
+    "correct": 0,
+    "explanation": "O‘qilgan satr suffiksi namuna prefiksiga teng."
+  },
+  {
+    "id": "kmp-automaton-2",
+    "question": "Qabul holati?",
+    "options": [
+      "m",
+      "m−1",
+      "0",
+      "n"
+    ],
+    "correct": 0,
+    "explanation": "To‘liq m uzunlikdagi moslik tugagan."
+  },
+  {
+    "id": "kmp-automaton-3",
+    "question": "Jadval qatorlari qidiruvda nechta?",
+    "options": [
+      "m+1",
+      "m",
+      "n+m",
+      "26"
+    ],
+    "correct": 0,
+    "explanation": "0 dan m gacha holatlar bor."
+  },
+  {
+    "id": "kmp-automaton-4",
+    "question": "Moslik buzilganda o‘tish?",
+    "options": [
+      "go[π[q−1]][c]",
+      "π[q]",
+      "q−1",
+      "go[q+1][c]"
+    ],
+    "correct": 0,
+    "explanation": "c hali ishlanishi kerak, kichik holatning o‘tishi olinadi."
+  },
+  {
+    "id": "kmp-automaton-5",
+    "question": "Jadval qurish vaqti?",
+    "options": [
+      "O(mσ)",
+      "O(nm)",
+      "O(log m)",
+      "O(σ²)"
+    ],
+    "correct": 0,
+    "explanation": "Har holat uchun har alifbo belgisi hisoblanadi."
+  },
+  {
+    "id": "kmp-automaton-6",
+    "question": "`aa` taqiqlangan, uzunligi 2 bo‘lgan ikkilik satrlar soni?",
+    "options": [
+      "3",
+      "4",
+      "2",
+      "1"
+    ],
+    "correct": 0,
+    "explanation": "ab, ba, bb yaroqli."
+  },
+  {
+    "id": "kmp-automaton-7",
+    "question": "DP da m ga tushgan yo‘l?",
+    "options": [
+      "Tashlanadi",
+      "Nol holatga qaytarib sanaladi",
+      "Ikki marta sanaladi",
+      "Qabul qilinadi"
+    ],
+    "correct": 0,
+    "explanation": "Taqiqlangan namuna tarixda allaqachon paydo bo‘lgan."
+  },
+  {
+    "id": "kmp-automaton-8",
+    "question": "DP boshlang‘ich dp[0] qiymati?",
+    "options": [
+      "1",
+      "0",
+      "m",
+      "σ"
+    ],
+    "correct": 0,
+    "explanation": "Bitta bo‘sh satr bor."
+  },
+  {
+    "id": "kmp-automaton-9",
+    "question": "N juda katta, m kichik bo‘lsa?",
+    "options": [
+      "Matritsa darajalash",
+      "Naive substring",
+      "Barcha satrni generatsiya",
+      "Saralash"
+    ],
+    "correct": 0,
+    "explanation": "O‘tishlar matritsasi yo‘llar sonini darajalashga imkon beradi."
+  },
+  {
+    "id": "kmp-automaton-10",
+    "question": "Qabul holati o‘tishi nima uchun kerak?",
+    "options": [
+      "Ustma-ust mosliklar uchun",
+      "Hash tuzatish uchun",
+      "Satrni saralash uchun",
+      "Xotirani nol qilish uchun"
+    ],
+    "correct": 0,
+    "explanation": "To‘liq moslikdan keyingi suffiks ham ma’lumot saqlaydi."
+  }
+]

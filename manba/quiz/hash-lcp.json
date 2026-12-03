@@ -1,0 +1,122 @@
+[
+  {
+    "id": "hash-lcp-1",
+    "question": "LCP nima?",
+    "options": [
+      "Eng uzun umumiy prefiks uzunligi",
+      "Eng uzun umumiy qism ketma-ketlik",
+      "Eng kichik davr",
+      "Hash moduli"
+    ],
+    "correct": 0,
+    "explanation": "Boshdan uzluksiz teng belgilar soni."
+  },
+  {
+    "id": "hash-lcp-2",
+    "question": "Suffiks i,j uchun limit?",
+    "options": [
+      "n−max(i,j)",
+      "n−min(i,j)",
+      "i+j",
+      "n+1"
+    ],
+    "correct": 0,
+    "explanation": "Qisqa suffiks uzunligi chegara."
+  },
+  {
+    "id": "hash-lcp-3",
+    "question": "Boshlang‘ich lo,hi?",
+    "options": [
+      "0,limit+1",
+      "1,limit",
+      "0,0",
+      "limit,0"
+    ],
+    "correct": 0,
+    "explanation": "Nol rost, yuqori nuqta sun’iy yaroqsiz."
+  },
+  {
+    "id": "hash-lcp-4",
+    "question": "mid teng bo‘lsa?",
+    "options": [
+      "lo=mid",
+      "hi=mid",
+      "lo=mid+1 har doim",
+      "Tugash"
+    ],
+    "correct": 0,
+    "explanation": "Javob kamida mid, uni nomzod sifatida saqlaymiz."
+  },
+  {
+    "id": "hash-lcp-5",
+    "question": "mid farqli bo‘lsa?",
+    "options": [
+      "hi=mid",
+      "lo=mid",
+      "hi=limit",
+      "lo=0 har doim"
+    ],
+    "correct": 0,
+    "explanation": "Kattaroq uzunliklar ham mos emas."
+  },
+  {
+    "id": "hash-lcp-6",
+    "question": "`banana` da suffiks 1 va 3 LCP?",
+    "options": [
+      "3",
+      "2",
+      "1",
+      "5"
+    ],
+    "correct": 0,
+    "explanation": "anana va ana boshidagi ana teng."
+  },
+  {
+    "id": "hash-lcp-7",
+    "question": "LCP qisqa satrga teng bo‘lsa?",
+    "options": [
+      "Uzunliklarni taqqoslash",
+      "Keyingi belgini majburan o‘qish",
+      "Hashni nol qilish",
+      "Saralash kerak"
+    ],
+    "correct": 0,
+    "explanation": "Qisqa satr ikkinchisining prefiksi."
+  },
+  {
+    "id": "hash-lcp-8",
+    "question": "LCP hash so‘rovi vaqti?",
+    "options": [
+      "O(log n)",
+      "O(n²)",
+      "O(nm)",
+      "O(1) har doim"
+    ],
+    "correct": 0,
+    "explanation": "Har mid hash O(1), logarifmik qadamlar."
+  },
+  {
+    "id": "hash-lcp-9",
+    "question": "Kolliziya qanday ta’sir qiladi?",
+    "options": [
+      "Predikatni buzib xato LCP berishi mumkin",
+      "Hech qanday ta’sir",
+      "Faqat xotira",
+      "Faqat Java"
+    ],
+    "correct": 0,
+    "explanation": "Hash tengligi aniq tenglik emas."
+  },
+  {
+    "id": "hash-lcp-10",
+    "question": "Deterministik muqobil?",
+    "options": [
+      "Suffix Array + LCP + RMQ",
+      "Ikki modul mutlaq aniq",
+      "Kichik modul",
+      "Bitmask"
+    ],
+    "correct": 0,
+    "explanation": "Suffikslar oralig‘idagi LCP minimumi aniq natija beradi."
+  }
+]

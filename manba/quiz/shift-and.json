@@ -1,0 +1,122 @@
+[
+  {
+    "id": "shift-and-1",
+    "question": "D ning j biti nimani anglatadi?",
+    "options": [
+      "j+1 uzunlikdagi mos prefiks",
+      "j uzunlikdagi suffiks indeksi",
+      "Harf kodi",
+      "Matn uzunligi"
+    ],
+    "correct": 0,
+    "explanation": "Musbat uzunliklar nol bitdan boshlanadi."
+  },
+  {
+    "id": "shift-and-2",
+    "question": "Yangilash formulasi?",
+    "options": [
+      "((D<<1) OR 1) AND mask[c]",
+      "D>>1",
+      "D+1",
+      "D XOR mask[c]"
+    ],
+    "correct": 0,
+    "explanation": "Uzaytirish, yangi boshlash, filtrlash."
+  },
+  {
+    "id": "shift-and-3",
+    "question": "OR 1 nima qiladi?",
+    "options": [
+      "Yangi boshlanish yaratadi",
+      "Barcha bitni o‘chiradi",
+      "Hashni oshiradi",
+      "Matnni tugatadi"
+    ],
+    "correct": 0,
+    "explanation": "Bir belgilik nomzod har qadamda paydo bo‘ladi."
+  },
+  {
+    "id": "shift-and-4",
+    "question": "To‘liq moslik biti?",
+    "options": [
+      "m−1",
+      "m",
+      "0 har doim",
+      "n"
+    ],
+    "correct": 0,
+    "explanation": "Bit j uzunlik j+1 ni bildiradi."
+  },
+  {
+    "id": "shift-and-5",
+    "question": "`aba` da a niqobi ikkilik ko‘rinishda?",
+    "options": [
+      "101",
+      "010",
+      "111",
+      "001"
+    ],
+    "correct": 0,
+    "explanation": "a pozitsiyalari 0 va 2."
+  },
+  {
+    "id": "shift-and-6",
+    "question": "Joker biti qaysi masklarda bo‘ladi?",
+    "options": [
+      "Barcha harf masklarida",
+      "Faqat a da",
+      "Hech birida",
+      "Faqat oxirida"
+    ],
+    "correct": 0,
+    "explanation": "Savol belgisi har qanday bitta harfga mos."
+  },
+  {
+    "id": "shift-and-7",
+    "question": "Java long 64 ga siljitilganda?",
+    "options": [
+      "Siljish masofasi maskalanadi",
+      "Doim nol",
+      "128 bit chiqadi",
+      "Istisno"
+    ],
+    "correct": 0,
+    "explanation": "64 ga siljitish 0 ga siljitish bilan bir xil."
+  },
+  {
+    "id": "shift-and-8",
+    "question": "Ko‘p so‘zli carry qayerdan olinadi?",
+    "options": [
+      "Eski so‘zning yuqori bitidan",
+      "Yangi niqoblangan qiymatdan",
+      "Maskning past bitidan",
+      "Natija indeksidan"
+    ],
+    "correct": 0,
+    "explanation": "Siljish eski holatni bir vaqtda uzaytiradi."
+  },
+  {
+    "id": "shift-and-9",
+    "question": "Python int uzun m da O(1) bit amali kafolatlanadimi?",
+    "options": [
+      "Yo‘q",
+      "Ha",
+      "Faqat Unicode da",
+      "Faqat m juft bo‘lsa"
+    ],
+    "correct": 0,
+    "explanation": "Bit amallari butun son razryadlari soniga bog‘liq."
+  },
+  {
+    "id": "shift-and-10",
+    "question": "Uzun joker namuna uchun muqobil?",
+    "options": [
+      "FFT/NTT",
+      "Catalan",
+      "LCS faqat",
+      "Trie faqat"
+    ],
+    "correct": 0,
+    "explanation": "Konvolyutsiya barcha siljishlar xatosini hisoblaydi."
+  }
+]

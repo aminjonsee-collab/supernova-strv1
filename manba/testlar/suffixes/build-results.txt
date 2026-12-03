@@ -1,0 +1,36 @@
+encoding        nazariya=1589, test bilan=1826, 10 test, 4 dastur
+strings         nazariya=1542, test bilan=1770, 10 test, 4 dastur
+fastio          nazariya=1557, test bilan=1809, 10 test, 4 dastur
+lexsort         nazariya=1535, test bilan=1760, 10 test, 4 dastur
+window          nazariya=1511, test bilan=1741, 10 test, 4 dastur
+anagram         nazariya=1523, test bilan=1772, 10 test, 4 dastur
+brackets        nazariya=1589, test bilan=1784, 10 test, 4 dastur
+naive           nazariya=1834, test bilan=2021, 10 test, 4 dastur
+prefix          nazariya=1845, test bilan=1995, 10 test, 4 dastur
+kmp             nazariya=1807, test bilan=1983, 10 test, 4 dastur
+kmp-automaton   nazariya=1668, test bilan=1842, 10 test, 4 dastur
+zfunc           nazariya=1897, test bilan=2087, 10 test, 4 dastur
+periods         nazariya=1720, test bilan=1903, 10 test, 4 dastur
+rabin-karp      nazariya=1630, test bilan=1825, 10 test, 4 dastur
+hash            nazariya=1557, test bilan=1740, 10 test, 4 dastur
+hash-lcp        nazariya=1574, test bilan=1757, 10 test, 4 dastur
+hash-2d         nazariya=1652, test bilan=1853, 10 test, 4 dastur
+shift-and       nazariya=1543, test bilan=1732, 10 test, 4 dastur
+fft-wildcard    nazariya=1508, test bilan=1689, 10 test, 4 dastur
+center          nazariya=1790, test bilan=1958, 10 test, 4 dastur
+manacher        nazariya=1766, test bilan=1955, 10 test, 4 dastur
+eertree         nazariya=1714, test bilan=1913, 10 test, 4 dastur
+pal-dp          nazariya=1641, test bilan=1817, 10 test, 4 dastur
+pal-hash        nazariya=1571, test bilan=1812, 10 test, 4 dastur
+trie            nazariya=1516, test bilan=1715, 10 test, 4 dastur
+trie-game       nazariya=1550, test bilan=1740, 10 test, 4 dastur
+aho-corasick    nazariya=1505, test bilan=1708, 10 test, 4 dastur
+aho-dp          nazariya=1508, test bilan=1695, 10 test, 4 dastur
+sam             nazariya=1552, test bilan=1719, 10 test, 4 dastur
+sam-app         nazariya=1531, test bilan=1715, 10 test, 4 dastur
+suffix-array    nazariya=1519, test bilan=1745, 10 test, 4 dastur
+kasai           nazariya=1568, test bilan=1773, 10 test, 4 dastur
+suffix-app      nazariya=1517, test bilan=1720, 10 test, 4 dastur
+suffix-tree     nazariya=1681, test bilan=1918, 10 test, 4 dastur
+Build: 34 dars, 114 atama, 0 masala, 19 kesh yo‘li; satrlab-0aa7eea8cda57a3f
+PASS: takroriy build fayllari baytma-bayt teng

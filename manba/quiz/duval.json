@@ -1,0 +1,122 @@
+[
+  {
+    "id": "duval-1",
+    "question": "Qaysi so‘z Lyndon?",
+    "options": [
+      "aa",
+      "ba",
+      "abab",
+      "aab"
+    ],
+    "correct": 3,
+    "explanation": "aab o‘zining ab va b suffikslaridan qat’iy kichik."
+  },
+  {
+    "id": "duval-2",
+    "question": "ababab faktorizatsiyasi?",
+    "options": [
+      "ababab",
+      "a b a b a b",
+      "ab ab ab",
+      "aba bab"
+    ],
+    "correct": 2,
+    "explanation": "ab Lyndon; uch nusxa o‘smaydigan ketma-ketlik."
+  },
+  {
+    "id": "duval-3",
+    "question": "Duval da s[k]=s[j] bo‘lsa nima qilinadi?",
+    "options": [
+      "k oshadi",
+      "k nolga tushadi",
+      "i kamayadi",
+      "j kamayadi"
+    ],
+    "correct": 0,
+    "explanation": "Teng belgi davriy asosni davom ettiradi."
+  },
+  {
+    "id": "duval-4",
+    "question": "s[k]<s[j] bo‘lsa k qayerga qaytadi?",
+    "options": [
+      "0 har doim",
+      "i",
+      "j",
+      "n"
+    ],
+    "correct": 1,
+    "explanation": "Joriy asos yangilanadi, k tashqi blok boshiga qaytadi."
+  },
+  {
+    "id": "duval-5",
+    "question": "Faktor uzunligi qanday olinadi?",
+    "options": [
+      "j+i",
+      "j−i",
+      "k−i",
+      "j−k"
+    ],
+    "correct": 3,
+    "explanation": "j−k joriy Lyndon asosining uzunligi."
+  },
+  {
+    "id": "duval-6",
+    "question": "Lyndon faktorlari tartibi?",
+    "options": [
+      "Qat’iy o‘suvchi",
+      "Tasodifiy",
+      "O‘smaydigan",
+      "Faqat teng"
+    ],
+    "correct": 2,
+    "explanation": "Ketma-ket faktorlar kamayishi yoki teng bo‘lishi mumkin."
+  },
+  {
+    "id": "duval-7",
+    "question": "Bo‘sh satrning faktorizatsiyasi?",
+    "options": [
+      "Bitta bo‘sh Lyndon",
+      "Bo‘sh ro‘yxat",
+      "Xato",
+      "Ikki faktor"
+    ],
+    "correct": 1,
+    "explanation": "Bo‘sh so‘z Lyndon emas; hech qanday faktor kerak emas."
+  },
+  {
+    "id": "duval-8",
+    "question": "Agar u va v Lyndon va u<v bo‘lsa?",
+    "options": [
+      "uv ham Lyndon",
+      "vu har doim Lyndon",
+      "uv hech qachon Lyndon emas",
+      "Faqat |u|=|v| bo‘lsa"
+    ],
+    "correct": 0,
+    "explanation": "Birlashtirish lemmasi xos suffikslar tartibidan kelib chiqadi."
+  },
+  {
+    "id": "duval-9",
+    "question": "Duval vaqt murakkabligi?",
+    "options": [
+      "O(n²)",
+      "O(n log n)",
+      "O(n)",
+      "O(2^n)"
+    ],
+    "correct": 2,
+    "explanation": "Har bosqich tekshirgan uzunlik chiqarilgan uzunlikdan ikki martadan kam."
+  },
+  {
+    "id": "duval-10",
+    "question": "Minimal rotatsiya uchun qaysi satrda Duval ishlatiladi?",
+    "options": [
+      "sort(s)",
+      "s+s",
+      "reverse(s)",
+      "s ning birinchi yarmi"
+    ],
+    "correct": 1,
+    "explanation": "Ikki nusxa barcha n uzunlikdagi siklik bo‘laklarni qamrab oladi."
+  }
+]

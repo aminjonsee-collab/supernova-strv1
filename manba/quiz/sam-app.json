@@ -1,0 +1,122 @@
+[
+  {
+    "id": "sam-app-1",
+    "question": "dp[v] nimani sanaydi?",
+    "options": [
+      "Endpos hajmi",
+      "Faqat farzandlar",
+      "Suffiks havolalari",
+      "Bo‘sh bo‘lmagan davom yo‘llari"
+    ],
+    "correct": 3,
+    "explanation": "Har yo‘l alohida davom satrini anglatadi."
+  },
+  {
+    "id": "sam-app-2",
+    "question": "Barg holatida dp?",
+    "options": [
+      "−1",
+      "len[v]",
+      "0",
+      "1"
+    ],
+    "correct": 2,
+    "explanation": "Hech qanday bo‘sh bo‘lmagan davom yo‘q."
+  },
+  {
+    "id": "sam-app-3",
+    "question": "Qirra blokining hajmi?",
+    "options": [
+      "occ[u]−1",
+      "1+dp[u]",
+      "dp[u]",
+      "len[u]"
+    ],
+    "correct": 1,
+    "explanation": "Bir harfning o‘zi va barcha uzaytirilgan davomlar."
+  },
+  {
+    "id": "sam-app-4",
+    "question": "aba ning leksikografik to‘rtinchi bo‘lagi?",
+    "options": [
+      "b",
+      "aba",
+      "ba",
+      "ab"
+    ],
+    "correct": 0,
+    "explanation": "Tartib a, ab, aba, b, ba."
+  },
+  {
+    "id": "sam-app-5",
+    "question": "k blok hajmiga teng bo‘lsa?",
+    "options": [
+      "Blokni tashlaymiz",
+      "Javob NONE",
+      "k ni nol qilib chiqamiz",
+      "Blokni tanlaymiz"
+    ],
+    "correct": 3,
+    "explanation": "Tenglik shu blokning oxirgi elementini anglatadi."
+  },
+  {
+    "id": "sam-app-6",
+    "question": "Chastota qaysi tartibda yig‘iladi?",
+    "options": [
+      "Len o‘sish tartibi",
+      "Tasodifiy",
+      "Len kamayish tartibi",
+      "Yaratilish tartibi"
+    ],
+    "correct": 2,
+    "explanation": "Clone indeksi katta bo‘lsa ham len kichik bo‘lishi mumkin."
+  },
+  {
+    "id": "sam-app-7",
+    "question": "ababa da aba chastotasi?",
+    "options": [
+      "5",
+      "2",
+      "1",
+      "3"
+    ],
+    "correct": 1,
+    "explanation": "Nol va ikki indeksdan boshlanadi."
+  },
+  {
+    "id": "sam-app-8",
+    "question": "LCS substring uchun l doim len[v] ga tengmi?",
+    "options": [
+      "Yo‘q",
+      "Ha",
+      "Faqat ildizda emas",
+      "Faqat toq uzunlikda"
+    ],
+    "correct": 0,
+    "explanation": "Holat uzunlik intervalini ifodalaydi, l aniq mos uzunlik."
+  },
+  {
+    "id": "sam-app-9",
+    "question": "ababa va cbabac umumiy eng uzun bo‘lak uzunligi?",
+    "options": [
+      "5",
+      "3",
+      "2",
+      "4"
+    ],
+    "correct": 3,
+    "explanation": "baba ikkala satrda uzluksiz uchraydi."
+  },
+  {
+    "id": "sam-app-10",
+    "question": "Nega k uchun modulo yaramaydi?",
+    "options": [
+      "Xotira ortadi",
+      "Alifbo o‘zgaradi",
+      "Blokning aniq hajmi yo‘qoladi",
+      "Modul faqat Java da ishlaydi"
+    ],
+    "correct": 2,
+    "explanation": "Tartib raqamini blok bilan taqqoslash uchun haqiqiy yoki to‘yintirilgan son kerak."
+  }
+]

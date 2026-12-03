@@ -1,0 +1,120 @@
+{
+  "python": "3.13.5",
+  "java": "openjdk version \"21.0.12.1\" 2026-08-18",
+  "random_per_language": 100,
+  "method": "100 ta mustaqil oracle sinovi, CLI namuna. Yangi dasturlar uchun solve() vaqti: I/O va JVM start kirmaydi; katta testlarda tillararo javoblar solishtirildi.",
+  "results": [
+    {
+      "id": "encoding",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2
+    },
+    {
+      "id": "encoding-count",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "benchmark": "n=200000",
+      "python_ms": 11.976,
+      "java_ms": 5.521,
+      "benchmark_equal": true
+    },
+    {
+      "id": "strings",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2
+    },
+    {
+      "id": "strings-reverse-range",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "benchmark": "n=200000, to‘liq interval",
+      "python_ms": 10.676,
+      "java_ms": 3.865,
+      "benchmark_equal": true
+    },
+    {
+      "id": "fastio",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2
+    },
+    {
+      "id": "fastio-sum",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "benchmark": "n=200000",
+      "python_ms": 46.113,
+      "java_ms": 40.31,
+      "benchmark_equal": true
+    },
+    {
+      "id": "lexsort",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2
+    },
+    {
+      "id": "lexsort-max-lcp",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "benchmark": "q=50000, L=20",
+      "python_ms": 32.875,
+      "java_ms": 51.549,
+      "benchmark_equal": true
+    },
+    {
+      "id": "window",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2
+    },
+    {
+      "id": "window-at-most",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "benchmark": "n=200000 (long chegarasi)",
+      "python_ms": 42.214,
+      "java_ms": 7.303,
+      "benchmark_equal": true
+    },
+    {
+      "id": "anagram",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2
+    },
+    {
+      "id": "anagram-prefix-count",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "benchmark": "n=q=100000",
+      "python_ms": 149.223,
+      "java_ms": 66.49,
+      "benchmark_equal": true
+    },
+    {
+      "id": "brackets",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2
+    },
+    {
+      "id": "brackets-catalan",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "benchmark": "n=2000",
+      "python_ms": 276.284,
+      "java_ms": 10.165,
+      "benchmark_equal": true
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "mo-1",
+    "question": "Mo algoritmi qaysi turdagi so‘rovga mos?",
+    "options": [
+      "Har javobga bog‘liq onlayn so‘rov",
+      "Oldindan ma’lum statik so‘rovlar",
+      "Faqat satr qo‘shish",
+      "Faqat saralash"
+    ],
+    "correct": 1,
+    "explanation": "So‘rovlarni qayta tartiblash uchun ularning hammasi avvaldan ma’lum bo‘lishi zarur."
+  },
+  {
+    "id": "mo-2",
+    "question": "Joriy oyna [L,R) bo‘lsa o‘ngga kengayish?",
+    "options": [
+      "add(R), keyin R++",
+      "R++, keyin add(R)",
+      "remove(R)",
+      "add(L−1)"
+    ],
+    "correct": 0,
+    "explanation": "Eski R oynaga kirmagan birinchi indeks."
+  },
+  {
+    "id": "mo-3",
+    "question": "O‘ngdan qisqartirish?",
+    "options": [
+      "L++",
+      "remove(R), keyin R--",
+      "add(R)",
+      "R--, keyin remove(R)"
+    ],
+    "correct": 3,
+    "explanation": "Eski R eksklyuziv, oxirgi mavjud indeks R−1."
+  },
+  {
+    "id": "mo-4",
+    "question": "f chastotali harfga bitta belgi qo‘shilganda yangi juftlar?",
+    "options": [
+      "f−1",
+      "f+1",
+      "f",
+      "2f+1"
+    ],
+    "correct": 2,
+    "explanation": "Yangi indeks oldingi f ta indeksning har biri bilan juft hosil qiladi."
+  },
+  {
+    "id": "mo-5",
+    "question": "f chastotadan bitta harf o‘chirilganda yo‘qoladigan juftlar?",
+    "options": [
+      "f",
+      "f−1",
+      "f+1",
+      "0"
+    ],
+    "correct": 1,
+    "explanation": "Qolgan f−1 indeks bilan bog‘langan juftlar yo‘qoladi."
+  },
+  {
+    "id": "mo-6",
+    "question": "ababa satrida teng juftlar soni?",
+    "options": [
+      "4",
+      "5",
+      "2",
+      "6"
+    ],
+    "correct": 0,
+    "explanation": "a uchun C(3,2)=3, b uchun C(2,2)=1."
+  },
+  {
+    "id": "mo-7",
+    "question": "Javoblarni qaysi tartibda chiqarish kerak?",
+    "options": [
+      "Tasodifiy",
+      "Mo saralash tartibida",
+      "Faqat kamayuvchi",
+      "Asl id tartibida"
+    ],
+    "correct": 3,
+    "explanation": "Saralash bajarish tartibini o‘zgartiradi, chiqish formatini emas."
+  },
+  {
+    "id": "mo-8",
+    "question": "Odatdagi blok hajmi n≈q bo‘lsa?",
+    "options": [
+      "0",
+      "n²",
+      "sqrt(n)",
+      "q²"
+    ],
+    "correct": 2,
+    "explanation": "Chap va o‘ng harakat chegaralari muvozanatlanadi."
+  },
+  {
+    "id": "mo-9",
+    "question": "Bitta blokda o‘ng chegara qanday yuradi?",
+    "options": [
+      "Albatta tasodifiy",
+      "Monoton",
+      "Har doim nolga",
+      "Faqat chapga"
+    ],
+    "correct": 1,
+    "explanation": "Saralash r ni o‘suvchi yoki kamayuvchi tartibda joylaydi."
+  },
+  {
+    "id": "mo-10",
+    "question": "Kichik 26 harfli statik chastota so‘rovida qaysi muqobil ko‘pincha qulay?",
+    "options": [
+      "Prefiks chastotalari",
+      "Ukkonen",
+      "FFT",
+      "Hirschberg"
+    ],
+    "correct": 0,
+    "explanation": "Har so‘rovda 26 ta prefiks farqini olish ko‘pincha Mo dan tez."
+  }
+]

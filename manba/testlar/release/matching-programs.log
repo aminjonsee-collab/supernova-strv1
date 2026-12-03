@@ -1,0 +1,24 @@
+PASS naive {'id': 'naive', 'python_random': 100, 'java_random': 100, 'cli_samples': 2, 'benchmark': 'Avvalgi katalog benchmark o‘lchami', 'python_ms': 276.342, 'java_ms': 25.737, 'benchmark_equal': True}
+PASS naive-hamming {'id': 'naive-hamming', 'python_random': 100, 'java_random': 100, 'cli_samples': 2, 'benchmark': 'n=5000,m=1000', 'python_ms': 241.114, 'java_ms': 30.91, 'benchmark_equal': True}
+PASS prefix {'id': 'prefix', 'python_random': 100, 'java_random': 100, 'cli_samples': 2, 'benchmark': 'Avvalgi katalog benchmark o‘lchami', 'python_ms': 42.746, 'java_ms': 56.042, 'benchmark_equal': True}
+PASS prefix-borders {'id': 'prefix-borders', 'python_random': 100, 'java_random': 100, 'cli_samples': 2, 'benchmark': 'n=200000', 'python_ms': 41.564, 'java_ms': 35.74, 'benchmark_equal': True}
+PASS kmp {'id': 'kmp', 'python_random': 100, 'java_random': 100, 'cli_samples': 2, 'benchmark': 'Avvalgi katalog benchmark o‘lchami', 'python_ms': 26.445, 'java_ms': 12.916, 'benchmark_equal': True}
+PASS kmp-count {'id': 'kmp-count', 'python_random': 100, 'java_random': 100, 'cli_samples': 2, 'benchmark': 'n=200000,m=1000', 'python_ms': 17.888, 'java_ms': 13.886, 'benchmark_equal': True}
+PASS kmp-automaton {'id': 'kmp-automaton', 'python_random': 100, 'java_random': 100, 'cli_samples': 2, 'benchmark': 'Avvalgi katalog benchmark o‘lchami', 'python_ms': 50.972, 'java_ms': 19.688, 'benchmark_equal': True}
+PASS automaton-dp {'id': 'automaton-dp', 'python_random': 100, 'java_random': 100, 'cli_samples': 2, 'benchmark': 'n=1000,m=200', 'python_ms': 42.144, 'java_ms': 13.961, 'benchmark_equal': True}
+PASS zfunc {'id': 'zfunc', 'python_random': 100, 'java_random': 100, 'cli_samples': 2, 'benchmark': 'Avvalgi katalog benchmark o‘lchami', 'python_ms': 77.127, 'java_ms': 23.372, 'benchmark_equal': True}
+PASS z-search {'id': 'z-search', 'python_random': 100, 'java_random': 100, 'cli_samples': 2, 'benchmark': 'Avvalgi katalog benchmark o‘lchami', 'python_ms': 73.022, 'java_ms': 12.683, 'benchmark_equal': True}
+PASS periods {'id': 'periods', 'python_random': 100, 'java_random': 100, 'cli_samples': 2, 'benchmark': 'Avvalgi katalog benchmark o‘lchami', 'python_ms': 81.053, 'java_ms': 55.849, 'benchmark_equal': True}
+PASS periods-root {'id': 'periods-root', 'python_random': 100, 'java_random': 100, 'cli_samples': 2, 'benchmark': 'n=200000', 'python_ms': 19.257, 'java_ms': 10.712, 'benchmark_equal': True}
+PASS rabin-karp {'id': 'rabin-karp', 'python_random': 100, 'java_random': 100, 'cli_samples': 2, 'benchmark': 'Avvalgi katalog benchmark o‘lchami', 'python_ms': 117.491, 'java_ms': 13.941, 'benchmark_equal': True}
+PASS rk-rolling {'id': 'rk-rolling', 'python_random': 100, 'java_random': 100, 'cli_samples': 2, 'benchmark': 'n=200000,m=1000', 'python_ms': 40.472, 'java_ms': 13.07, 'benchmark_equal': True}
+PASS hash {'id': 'hash', 'python_random': 100, 'java_random': 100, 'cli_samples': 2, 'benchmark': 'Avvalgi katalog benchmark o‘lchami', 'python_ms': 57.56, 'java_ms': 102.814, 'benchmark_equal': True}
+PASS hash-mersenne {'id': 'hash-mersenne', 'python_random': 100, 'java_random': 100, 'cli_samples': 2, 'benchmark': 'n=q=100000', 'python_ms': 149.329, 'java_ms': 46.532, 'benchmark_equal': True}
+PASS hash-lcp {'id': 'hash-lcp', 'python_random': 100, 'java_random': 100, 'cli_samples': 2, 'benchmark': 'Avvalgi katalog benchmark o‘lchami', 'python_ms': 303.33, 'java_ms': 24.209, 'benchmark_equal': True}
+PASS hash-lexcompare {'id': 'hash-lexcompare', 'python_random': 100, 'java_random': 100, 'cli_samples': 2, 'benchmark': 'n=q=100000', 'python_ms': 908.452, 'java_ms': 201.317, 'benchmark_equal': True}
+PASS hash-2d {'id': 'hash-2d', 'python_random': 100, 'java_random': 100, 'cli_samples': 2, 'benchmark': 'Avvalgi katalog benchmark o‘lchami', 'python_ms': 68.451, 'java_ms': 19.179, 'benchmark_equal': True}
+PASS hash2d-double {'id': 'hash2d-double', 'python_random': 100, 'java_random': 100, 'cli_samples': 2, 'benchmark': 'h=w=400,x=y=30', 'python_ms': 132.732, 'java_ms': 35.153, 'benchmark_equal': True}
+PASS shift-and {'id': 'shift-and', 'python_random': 100, 'java_random': 100, 'cli_samples': 2, 'benchmark': 'Avvalgi katalog benchmark o‘lchami', 'python_ms': 25.255, 'java_ms': 19.725, 'benchmark_equal': True}
+PASS shift-and-wide {'id': 'shift-and-wide', 'python_random': 100, 'java_random': 100, 'cli_samples': 2, 'benchmark': 'n=200000,m=256', 'python_ms': 25.566, 'java_ms': 4.552, 'benchmark_equal': True}
+PASS ntt-wildcard {'id': 'ntt-wildcard', 'python_random': 100, 'java_random': 100, 'cli_samples': 2, 'benchmark': 'Avvalgi katalog benchmark o‘lchami', 'python_ms': 481.458, 'java_ms': 19.919, 'benchmark_equal': True}
+PASS fft-wildcard {'id': 'fft-wildcard', 'python_random': 100, 'java_random': 100, 'cli_samples': 2, 'benchmark': 'n=20000,m=5000', 'python_ms': 374.417, 'java_ms': 11.584, 'benchmark_equal': True}

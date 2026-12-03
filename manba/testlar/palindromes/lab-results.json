@@ -1,0 +1,15 @@
+{
+  "seed": 43026,
+  "random": {
+    "center": 100,
+    "manacher": 100,
+    "eertree": 100,
+    "pal-dp": 100,
+    "pal-hash": 100
+  },
+  "exhaustive": 1275,
+  "content": 5,
+  "quiz": 50,
+  "collision": 1,
+  "invalid": 6
+}

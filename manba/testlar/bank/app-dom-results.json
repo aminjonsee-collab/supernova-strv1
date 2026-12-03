@@ -1,0 +1,11 @@
+{
+  "passed": [
+    "app boshlanishi",
+    "hash route",
+    "app save() test storage",
+    "eksport Blob JSON",
+    "import File handler",
+    "eski eksport mosligi"
+  ],
+  "errors": []
+}

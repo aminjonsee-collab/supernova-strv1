@@ -1,0 +1,17 @@
+{
+  "counts": {
+    "structure": 1,
+    "problem-search": 481,
+    "lesson-search": 45,
+    "section-anchor": 488,
+    "glossary-index": 153,
+    "template-source": 90,
+    "recommendation": 264,
+    "conditional": 1,
+    "normalization": 1
+  },
+  "total": 1524,
+  "index": 1468,
+  "templates": 90,
+  "choices": 33
+}

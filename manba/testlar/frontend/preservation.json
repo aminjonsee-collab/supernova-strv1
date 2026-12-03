@@ -1,0 +1,19 @@
+{
+  "previous": 696,
+  "unchanged": 687,
+  "changed": [
+    "README.md",
+    "assets/js/app.js",
+    "assets/js/bank.js",
+    "assets/js/lessons.js",
+    "index.html",
+    "manba/build.py",
+    "manba/sw-template.js",
+    "manifest.webmanifest",
+    "sw.js"
+  ],
+  "removed": [],
+  "protected_unchanged": 551,
+  "new_files": 29,
+  "total_files": 725
+}

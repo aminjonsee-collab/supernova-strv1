@@ -1,0 +1,122 @@
+[
+  {
+    "id": "booth-1",
+    "question": "baca satrining minimal rotatsiyasi qaysi?",
+    "options": [
+      "acab",
+      "abac",
+      "baca",
+      "caba"
+    ],
+    "correct": 1,
+    "explanation": "Uchinchi indeksdan abac hosil bo‘ladi, acab dan ikkinchi belgida kichik."
+  },
+  {
+    "id": "booth-2",
+    "question": "Uzunligi n bo‘lgan satr uchun qancha indeks nomzodi bor?",
+    "options": [
+      "n",
+      "2n",
+      "n²",
+      "n−1"
+    ],
+    "correct": 0,
+    "explanation": "Har bir boshlanish 0 dan n−1 gacha bitta rotatsiya beradi."
+  },
+  {
+    "id": "booth-3",
+    "question": "Klassik Booth da bo‘sh chegara qanday saqlanadi?",
+    "options": [
+      "0",
+      "1",
+      "−1",
+      "n"
+    ],
+    "correct": 2,
+    "explanation": "f chegaraning oxirgi indeksini saqlaydi; uzunlik f+1."
+  },
+  {
+    "id": "booth-4",
+    "question": "Ikki nomzodning h ta belgisi mos, keyingi belgi birinchida katta. Qancha start chiqariladi?",
+    "options": [
+      "1",
+      "h",
+      "2h",
+      "h+1"
+    ],
+    "correct": 3,
+    "explanation": "Har d=0..h uchun birinchi farq saqlanadi; barchasi yutqazadi."
+  },
+  {
+    "id": "booth-5",
+    "question": "aaba uchun to‘g‘ri minimal rotatsiya?",
+    "options": [
+      "aaba",
+      "aaab",
+      "abaa",
+      "baaa"
+    ],
+    "correct": 1,
+    "explanation": "Oxirgi a dan boshlangan rotatsiya aaab eng kichik."
+  },
+  {
+    "id": "booth-6",
+    "question": "Booth ning erta chiqish sharti haqida qaysi fikr to‘g‘ri?",
+    "options": [
+      "j−k≥n har doim to‘g‘ri",
+      "j−k>n har doim to‘g‘ri",
+      "Ikkala qisqartma ham kontrmisolga ega",
+      "j=1 da chiqish mumkin"
+    ],
+    "correct": 2,
+    "explanation": "Klassik kodda muallif qayd etgan xatoni chetlash uchun bu shartlar olib tashlangan."
+  },
+  {
+    "id": "booth-7",
+    "question": "abab satrida minimal rotatsiyaga teng indekslar soni?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct": 1,
+    "explanation": "0 va 2 indekslarida abab hosil bo‘ladi."
+  },
+  {
+    "id": "booth-8",
+    "question": "Klassik Booth vaqt murakkabligi?",
+    "options": [
+      "O(n²)",
+      "O(log n)",
+      "O(n log n)",
+      "O(n)"
+    ],
+    "correct": 3,
+    "explanation": "Failure qaytishlar amortizatsiya orqali chiziqli."
+  },
+  {
+    "id": "booth-9",
+    "question": "Akslantirish ham ruxsat etilsa qanday vakil kerak?",
+    "options": [
+      "Asl va teskari satr minimal rotatsiyalarining minimumi",
+      "Faqat reverse",
+      "Faqat sort",
+      "Eng uzun prefiks"
+    ],
+    "correct": 0,
+    "explanation": "Ikkala yo‘nalishdagi barcha rotatsiyalar qamrab olinadi."
+  },
+  {
+    "id": "booth-10",
+    "question": "f[j−k−1] nima uchun ishlatiladi?",
+    "options": [
+      "Jami rotatsiya soni",
+      "Eng uzun xos chegaradan davom etish",
+      "Hash hisoblash",
+      "Suffikslarni saralash"
+    ],
+    "correct": 1,
+    "explanation": "KMP kabi mos kelishi mumkin bo‘lgan chegarani qayta ishlatadi."
+  }
+]

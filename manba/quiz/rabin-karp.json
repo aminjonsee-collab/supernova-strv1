@@ -1,0 +1,122 @@
+[
+  {
+    "id": "rabin-karp-1",
+    "question": "Hash teng bo‘lmasa nima aniq?",
+    "options": [
+      "Satrlar teng emas",
+      "Satrlar teng",
+      "Kolliziya topildi",
+      "Namuna bo‘sh"
+    ],
+    "correct": 0,
+    "explanation": "Teng satrlar doimo bir xil imzo beradi."
+  },
+  {
+    "id": "rabin-karp-2",
+    "question": "Hash teng bo‘lsa aniq variantda?",
+    "options": [
+      "Belgilar tekshiriladi",
+      "Darhol moslik yoziladi",
+      "Modul nol qilinadi",
+      "Boshqa satr olinadi"
+    ],
+    "correct": 0,
+    "explanation": "Kolliziyani istisno qilish uchun bevosita tenglik kerak."
+  },
+  {
+    "id": "rabin-karp-3",
+    "question": "Chap belgining rolling hash darajasi?",
+    "options": [
+      "m−1",
+      "m",
+      "n",
+      "0"
+    ],
+    "correct": 0,
+    "explanation": "Eng chap had eng katta darajaga ega."
+  },
+  {
+    "id": "rabin-karp-4",
+    "question": "B=3,M=7,a=1,b=2,c=3 da aa va cb hash?",
+    "options": [
+      "Ikkalasi 4",
+      "Ikkalasi 0",
+      "4 va 5",
+      "2 va 3"
+    ],
+    "correct": 0,
+    "explanation": "aa=4, cb=11 mod 7=4, kolliziya."
+  },
+  {
+    "id": "rabin-karp-5",
+    "question": "Aniq tasdiqlash bilan eng yomon vaqt?",
+    "options": [
+      "O(nm)",
+      "O(n+m) har doim",
+      "O(log n)",
+      "O(m)"
+    ],
+    "correct": 0,
+    "explanation": "Hamma oyna hash nomzodi bo‘lishi mumkin."
+  },
+  {
+    "id": "rabin-karp-6",
+    "question": "Bitta rolling hash yordamchi xotirasi (javobsiz)?",
+    "options": [
+      "O(1)",
+      "O(nm)",
+      "O(n)",
+      "O(m²)"
+    ],
+    "correct": 0,
+    "explanation": "Joriy hash va daraja yetarli."
+  },
+  {
+    "id": "rabin-karp-7",
+    "question": "Java manfiy qoldiqda nima qilish kerak?",
+    "options": [
+      "Normallashtirish",
+      "Manfiy holatni mos deb olish",
+      "int ga o‘tkazish",
+      "Modulni olib tashlash"
+    ],
+    "correct": 0,
+    "explanation": "Qoldiqni 0..M−1 oralig‘iga keltiramiz."
+  },
+  {
+    "id": "rabin-karp-8",
+    "question": "Ko‘p teng uzunlikli namunalarda nima foydali?",
+    "options": [
+      "Hash xaritasi",
+      "Har oynani saralash",
+      "DP jadvali",
+      "Catalan"
+    ],
+    "correct": 0,
+    "explanation": "Oyna imzosi bilan bir nechta nomzodga murojaat qilish mumkin."
+  },
+  {
+    "id": "rabin-karp-9",
+    "question": "Bitta namuna uchun deterministik chiziqli muqobil?",
+    "options": [
+      "KMP",
+      "Rabin–Karp tasdiqlashsiz",
+      "Sodda qidiruv",
+      "Mo"
+    ],
+    "correct": 0,
+    "explanation": "KMP da hash kolliziyasi va kvadratik tasdiqlash yo‘q."
+  },
+  {
+    "id": "rabin-karp-10",
+    "question": "m>n bo‘lsa rolling oynalar soni?",
+    "options": [
+      "0",
+      "1",
+      "m",
+      "n"
+    ],
+    "correct": 0,
+    "explanation": "Namuna sig‘maydi."
+  }
+]

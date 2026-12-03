@@ -1,0 +1,767 @@
+[
+  {
+    "uz": "Alifbo",
+    "en": "Alphabet",
+    "definition": "Ruxsat etilgan belgilar to‘plami."
+  },
+  {
+    "uz": "Satr",
+    "en": "String",
+    "definition": "Belgilar tartibli ketma-ketligi."
+  },
+  {
+    "uz": "Kod nuqtasi",
+    "en": "Code point",
+    "definition": "Unicode da belgi uchun tayinlangan son."
+  },
+  {
+    "uz": "Kod birligi",
+    "en": "Code unit",
+    "definition": "Kodlash shaklining asosiy saqlash birligi."
+  },
+  {
+    "uz": "Bayt",
+    "en": "Byte",
+    "definition": "Sakkiz bitdan iborat birlik."
+  },
+  {
+    "uz": "Kodlash",
+    "en": "Encoding",
+    "definition": "Kod nuqtalarini birliklar bilan ifodalash."
+  },
+  {
+    "uz": "Grafema",
+    "en": "Grapheme cluster",
+    "definition": "Foydalanuvchi bitta belgi sifatida qabul qiladigan ketma-ketlik."
+  },
+  {
+    "uz": "O‘zgarmaslik",
+    "en": "Immutability",
+    "definition": "Obyekt qiymatini joyida o‘zgartirib bo‘lmasligi."
+  },
+  {
+    "uz": "Qism satr",
+    "en": "Substring",
+    "definition": "Uzluksiz intervaldagi satr."
+  },
+  {
+    "uz": "Qism ketma-ketlik",
+    "en": "Subsequence",
+    "definition": "Tartib saqlangan holda belgilarni tanlash."
+  },
+  {
+    "uz": "Prefiks",
+    "en": "Prefix",
+    "definition": "Satr boshidan boshlanuvchi qism."
+  },
+  {
+    "uz": "Suffiks",
+    "en": "Suffix",
+    "definition": "Satr oxirida tugaydigan qism."
+  },
+  {
+    "uz": "Bufer",
+    "en": "Buffer",
+    "definition": "Ma’lumotni vaqtincha yig‘ib turuvchi xotira."
+  },
+  {
+    "uz": "Token",
+    "en": "Token",
+    "definition": "Ajratuvchilar orasidagi ma’lumot bo‘lagi."
+  },
+  {
+    "uz": "EOF",
+    "en": "End of file",
+    "definition": "Oqimning tugashi."
+  },
+  {
+    "uz": "Leksikografik tartib",
+    "en": "Lexicographic order",
+    "definition": "Birinchi farqli belgi asosidagi tartib."
+  },
+  {
+    "uz": "Umumiy prefiks",
+    "en": "Longest common prefix",
+    "definition": "Ikki satrning eng uzun teng boshlanishi."
+  },
+  {
+    "uz": "Barqaror saralash",
+    "en": "Stable sort",
+    "definition": "Teng kalitlarning avvalgi tartibini saqlovchi saralash."
+  },
+  {
+    "uz": "Ikki ko‘rsatkich",
+    "en": "Two pointers",
+    "definition": "Ikki indeks orqali ketma-ketlikni nazorat qilish."
+  },
+  {
+    "uz": "Siljuvchi oyna",
+    "en": "Sliding window",
+    "definition": "Ketma-ket interval holatini yangilash."
+  },
+  {
+    "uz": "Chastota",
+    "en": "Frequency",
+    "definition": "Qiymatning uchrashlar soni."
+  },
+  {
+    "uz": "Invariant",
+    "en": "Invariant",
+    "definition": "Algoritm qadamlarida saqlanadigan tasdiq."
+  },
+  {
+    "uz": "Prefiks yig‘indi",
+    "en": "Prefix sum",
+    "definition": "Dastlabki elementlarning jamlanma qiymati."
+  },
+  {
+    "uz": "Anagramma",
+    "en": "Anagram",
+    "definition": "Belgilar miqdori teng bo‘lgan qayta tartiblangan satr."
+  },
+  {
+    "uz": "Bit niqobi",
+    "en": "Bitmask",
+    "definition": "Xususiyatlarni bitlarda ifodalash."
+  },
+  {
+    "uz": "Paritet",
+    "en": "Parity",
+    "definition": "Qiymatning juft yoki toqligi."
+  },
+  {
+    "uz": "Stek",
+    "en": "Stack",
+    "definition": "Oxirgi kirgan birinchi chiqadigan tuzilma."
+  },
+  {
+    "uz": "Balans",
+    "en": "Balance",
+    "definition": "Ochuvchi va yopuvchi qavslar soni farqi."
+  },
+  {
+    "uz": "Catalan soni",
+    "en": "Catalan number",
+    "definition": "n juft to‘g‘ri oddiy qavslar soni."
+  },
+  {
+    "uz": "Dinamik dasturlash",
+    "en": "Dynamic programming",
+    "definition": "Qism masalalar natijalarini saqlab yechish."
+  },
+  {
+    "uz": "Amortizatsiya",
+    "en": "Amortized analysis",
+    "definition": "Amallar ketma-ketligining umumiy xarajatini baholash."
+  },
+  {
+    "uz": "Brute force",
+    "en": "Brute force",
+    "definition": "Variantlarni bevosita tekshiruvchi sodda usul."
+  },
+  {
+    "uz": "Normalizatsiya",
+    "en": "Normalization",
+    "definition": "Unicode ketma-ketliklarini belgilangan shaklga keltirish."
+  },
+  {
+    "uz": "Monotonlik",
+    "en": "Monotonicity",
+    "definition": "Xususiyatning o‘zgarish bo‘yicha bir yo‘nalishli bo‘lishi."
+  },
+  {
+    "uz": "Sodda qidiruv",
+    "en": "Naive string matching",
+    "definition": "Har bir mumkin bo‘lgan siljishni mustaqil tekshirish."
+  },
+  {
+    "uz": "Moslik",
+    "en": "Occurrence",
+    "definition": "Namunaning matnda to‘liq uchragan pozitsiyasi."
+  },
+  {
+    "uz": "Xos prefiks",
+    "en": "Proper prefix",
+    "definition": "Butun satrdan qisqaroq prefiks."
+  },
+  {
+    "uz": "Chegara",
+    "en": "Border",
+    "definition": "Bir vaqtning o‘zida prefiks va suffiks bo‘lgan bo‘lak."
+  },
+  {
+    "uz": "Prefiks funksiya",
+    "en": "Prefix function",
+    "definition": "Har prefiksning eng uzun xos chegara uzunligi."
+  },
+  {
+    "uz": "KMP",
+    "en": "Knuth–Morris–Pratt",
+    "definition": "Prefiks funksiyasi bilan matnni bir marta yurib qidirish."
+  },
+  {
+    "uz": "Qaytish",
+    "en": "Fallback",
+    "definition": "Uzun moslikni davom ettirib bo‘lmasa qisqa chegaraga o‘tish."
+  },
+  {
+    "uz": "Avtomat",
+    "en": "Automaton",
+    "definition": "Holatlar va belgili o‘tishlar tizimi."
+  },
+  {
+    "uz": "Qabul holati",
+    "en": "Accepting state",
+    "definition": "Moslik tugaganini bildiruvchi holat."
+  },
+  {
+    "uz": "O‘tish jadvali",
+    "en": "Transition table",
+    "definition": "Holat va belgi bo‘yicha keyingi holat jadvali."
+  },
+  {
+    "uz": "Z-funksiya",
+    "en": "Z-function",
+    "definition": "Har indeksdan boshlanuvchi bo‘lakning bosh prefiksga mos maksimal uzunligi."
+  },
+  {
+    "uz": "Z-oyna",
+    "en": "Z-box",
+    "definition": "Prefiksga teng va eng o‘ng chegaraga ega ma’lum interval."
+  },
+  {
+    "uz": "Davr",
+    "en": "Period",
+    "definition": "s[i]=s[i+p] barcha yaroqli i uchun bajariladigan musbat p."
+  },
+  {
+    "uz": "Ibtidoiy ildiz",
+    "en": "Primitive root",
+    "definition": "Satr butun marta takrorlanadigan eng qisqa blok."
+  },
+  {
+    "uz": "Fine–Wilf teoremasi",
+    "en": "Fine–Wilf theorem",
+    "definition": "Yetarli uzunlikda ikki davrning EKUBi ham davr bo‘lishi."
+  },
+  {
+    "uz": "Hash",
+    "en": "Hash",
+    "definition": "Ma’lumotning sonli imzosi."
+  },
+  {
+    "uz": "Siljuvchi hash",
+    "en": "Rolling hash",
+    "definition": "Oyna siljiganda eski imzodan yangi imzo hisoblash."
+  },
+  {
+    "uz": "Polinomial hash",
+    "en": "Polynomial hash",
+    "definition": "Belgilarni asos darajalari bilan og‘irliklab modulda hisoblash."
+  },
+  {
+    "uz": "Kolliziya",
+    "en": "Collision",
+    "definition": "Turli kirishlarning bir xil hash qiymatiga ega bo‘lishi."
+  },
+  {
+    "uz": "Modul",
+    "en": "Modulus",
+    "definition": "Arifmetik qoldiq uchun musbat bo‘luvchi."
+  },
+  {
+    "uz": "Mersenne soni",
+    "en": "Mersenne number",
+    "definition": "2 darajasi minus bir shaklidagi son."
+  },
+  {
+    "uz": "Ikkilik qidiruv",
+    "en": "Binary search",
+    "definition": "Monoton shart bo‘yicha qidiruv oralig‘ini ikki bo‘lish."
+  },
+  {
+    "uz": "Bit niqobi",
+    "en": "Bit mask",
+    "definition": "Alohida holatlarni bitlar bilan belgilovchi son."
+  },
+  {
+    "uz": "Shift-And",
+    "en": "Shift-And",
+    "definition": "Bitlarni siljitish va AND orqali mos prefikslarni yuritish."
+  },
+  {
+    "uz": "Hamming masofasi",
+    "en": "Hamming distance",
+    "definition": "Teng uzunlikdagi satrlar orasidagi farqli pozitsiyalar soni."
+  },
+  {
+    "uz": "Joker belgi",
+    "en": "Wildcard",
+    "definition": "Bu modulda istalgan bitta belgiga mos keluvchi savol belgisi."
+  },
+  {
+    "uz": "Konvolyutsiya",
+    "en": "Convolution",
+    "definition": "Ikki ketma-ketlikning indekslar yig‘indisi bo‘yicha ko‘paytmalar yig‘indisi."
+  },
+  {
+    "uz": "FFT",
+    "en": "Fast Fourier transform",
+    "definition": "Diskret Fourier o‘zgartirishini tez hisoblash algoritmi."
+  },
+  {
+    "uz": "NTT",
+    "en": "Number theoretic transform",
+    "definition": "Tub modul maydonida birlik ildizlari bilan transform."
+  },
+  {
+    "uz": "Butterfly amali",
+    "en": "Butterfly",
+    "definition": "FFT yoki NTT da ikkita qiymatni ildiz yordamida birlashtirish."
+  },
+  {
+    "uz": "Birlik ildizi",
+    "en": "Root of unity",
+    "definition": "Darajaga oshirilganda birga teng qiymat."
+  },
+  {
+    "uz": "Bitlarni teskari tartiblash",
+    "en": "Bit reversal",
+    "definition": "FFT boshida indeks bitlarini teskarilab joylashtirish."
+  },
+  {
+    "uz": "Palindrom",
+    "en": "Palindrome",
+    "definition": "Teskari o‘qilganda ham o‘zgarmaydigan satr."
+  },
+  {
+    "uz": "Markazdan kengaytirish",
+    "en": "Expand around center",
+    "definition": "Simmetrik juftlarni markazdan tashqariga tekshirish."
+  },
+  {
+    "uz": "Toq radius",
+    "en": "Odd radius",
+    "definition": "Markaz harfni o‘z ichiga olgan palindrom radiusi."
+  },
+  {
+    "uz": "Juft radius",
+    "en": "Even radius",
+    "definition": "Ikki harf orasidagi markaz atrofidagi palindrom radiusi."
+  },
+  {
+    "uz": "Ko‘zgu markazi",
+    "en": "Mirror center",
+    "definition": "Saqlangan simmetrik oyna bo‘yicha akslangan markaz."
+  },
+  {
+    "uz": "Manacher algoritmi",
+    "en": "Manacher algorithm",
+    "definition": "Palindrom radiuslarini chiziqli vaqtda hisoblash."
+  },
+  {
+    "uz": "Palindromik daraxt",
+    "en": "Palindromic tree",
+    "definition": "Har turli palindromga alohida tugun ajratadigan tuzilma."
+  },
+  {
+    "uz": "Palindromik suffiks",
+    "en": "Palindromic suffix",
+    "definition": "Satr oxirida joylashgan palindrom."
+  },
+  {
+    "uz": "Suffiks havolasi",
+    "en": "Suffix link",
+    "definition": "Tugundan tegishli qisqaroq suffiks holatiga o‘tish."
+  },
+  {
+    "uz": "Uchrashlar soni",
+    "en": "Occurrence count",
+    "definition": "Bo‘lakning turli boshlanish indekslaridagi uchrashlari soni."
+  },
+  {
+    "uz": "Interval DP",
+    "en": "Interval DP",
+    "definition": "Intervallar bo‘yicha kichik masalalarni saqlaydigan dinamik dasturlash."
+  },
+  {
+    "uz": "Eng uzun palindromik qism ketma-ketlik",
+    "en": "Longest palindromic subsequence",
+    "definition": "Belgilarni tashlab hosil qilinadigan eng uzun palindrom."
+  },
+  {
+    "uz": "Palindromik bo‘linish",
+    "en": "Palindrome partition",
+    "definition": "Satrni uzluksiz palindromik bo‘laklarga ajratish."
+  },
+  {
+    "uz": "Teskari hash",
+    "en": "Reverse hash",
+    "definition": "Bo‘lakni teskari yo‘nalishda ifodalovchi polinomial hash."
+  },
+  {
+    "uz": "Monoton predikat",
+    "en": "Monotone predicate",
+    "definition": "Tartiblangan qiymatlarda rostlik faqat bir chegarada almashadigan shart."
+  },
+  {
+    "uz": "Prefiks daraxti",
+    "en": "Trie",
+    "definition": "Ildizdan har bir yo‘li lug‘at prefiksiga mos daraxt."
+  },
+  {
+    "uz": "Terminal tugun",
+    "en": "Terminal node",
+    "definition": "Aynan shu prefiksda lug‘at so‘zi tugaydigan tugun."
+  },
+  {
+    "uz": "Prefiks hisoblagichi",
+    "en": "Prefix count",
+    "definition": "Prefiks bilan boshlanuvchi elementlar soni."
+  },
+  {
+    "uz": "Kenglik bo‘yicha qidiruv",
+    "en": "Breadth-first search",
+    "definition": "Grafni masofa qatlamlari bo‘yicha aylanib chiqish."
+  },
+  {
+    "uz": "Qaytish havolasi",
+    "en": "Failure link",
+    "definition": "Eng uzun xos lug‘at-prefiks suffiksiga havola."
+  },
+  {
+    "uz": "Chiqish havolasi",
+    "en": "Dictionary link",
+    "definition": "Failure zanjiridagi eng yaqin terminal holatga havola."
+  },
+  {
+    "uz": "Eng kichik yo‘q son",
+    "en": "Mex",
+    "definition": "To‘plamga kirmaydigan eng kichik manfiy bo‘lmagan butun son."
+  },
+  {
+    "uz": "Grundy soni",
+    "en": "Grundy number",
+    "definition": "Impartial normal o‘yin holatining mex orqali aniqlangan qiymati."
+  },
+  {
+    "uz": "Normal yakun",
+    "en": "Normal play",
+    "definition": "Yurish qila olmagan o‘yinchi yutqazadi."
+  },
+  {
+    "uz": "Mustaqil o‘yinlar yig‘indisi",
+    "en": "Disjunctive sum",
+    "definition": "Har yurishda bitta mustaqil o‘yin komponenti o‘zgaradi."
+  },
+  {
+    "uz": "Oxirgi indekslar to‘plami",
+    "en": "Endpos",
+    "definition": "Qism satr uchrashlarining tugash indekslari to‘plami."
+  },
+  {
+    "uz": "Klon holat",
+    "en": "Clone state",
+    "definition": "SAM qurishda endpos sinfi ajralganda yaratiladigan nusxa holat."
+  },
+  {
+    "uz": "Suffiks avtomat",
+    "en": "Suffix automaton",
+    "definition": "Qism satrlarni endpos sinflari bilan ixcham ifodalovchi avtomat."
+  },
+  {
+    "uz": "Yo‘naltirilgan asiklik graf",
+    "en": "Directed acyclic graph",
+    "definition": "Yo‘naltirilgan sikli bo‘lmagan graf."
+  },
+  {
+    "uz": "Matritsa darajalash",
+    "en": "Matrix exponentiation",
+    "definition": "Matritsaning butun darajasini ikkilik usulda hisoblash."
+  },
+  {
+    "uz": "Holat bo‘yicha sanash",
+    "en": "Automaton DP",
+    "definition": "Avtomat holatlarini dinamik dasturlash o‘lchami sifatida ishlatish."
+  },
+  {
+    "uz": "Chiqish soni",
+    "en": "Output count",
+    "definition": "Joriy pozitsiyada tugagan namunalar soni."
+  },
+  {
+    "uz": "Leksikografik blok",
+    "en": "Lexicographic block",
+    "definition": "Umumiy prefiksli ketma-ket tartiblangan elementlar guruhi."
+  },
+  {
+    "uz": "Suffiks massivi",
+    "en": "Suffix array",
+    "definition": "Suffiks boshlanish indekslarining leksikografik tartibi."
+  },
+  {
+    "uz": "Teskari rank",
+    "en": "Inverse suffix rank",
+    "definition": "Boshlanish indeksidan saralangan o‘ringa o‘tish."
+  },
+  {
+    "uz": "Ikkilantirish",
+    "en": "Prefix doubling",
+    "definition": "Har bosqichda taqqoslanadigan uzunlik ikki baravar oshadi."
+  },
+  {
+    "uz": "Barqaror sanash saralashi",
+    "en": "Stable counting sort",
+    "definition": "Teng kalitlarning avvalgi tartibini saqlaydigan bucket saralash."
+  },
+  {
+    "uz": "Yakunlovchi belgi",
+    "en": "Sentinel",
+    "definition": "Kirishda uchramaydigan maxsus belgi."
+  },
+  {
+    "uz": "Qo‘shni LCP",
+    "en": "Adjacent LCP",
+    "definition": "Saralangan qo‘shni suffikslarning umumiy prefiks uzunligi."
+  },
+  {
+    "uz": "Oraliq minimum so‘rovi",
+    "en": "Range minimum query",
+    "definition": "Berilgan intervalning minimal qiymatini topish."
+  },
+  {
+    "uz": "Siyrak jadval",
+    "en": "Sparse table",
+    "definition": "Ikki darajali uzunlikdagi intervallarni oldindan hisoblovchi jadval."
+  },
+  {
+    "uz": "Idempotent amal",
+    "en": "Idempotent operation",
+    "definition": "Bir elementni takror qo‘llash natijani o‘zgartirmaydigan amal."
+  },
+  {
+    "uz": "Siqilgan trie",
+    "en": "Compressed trie",
+    "definition": "Bir farzandli yo‘llar bitta qirra bilan almashtirilgan trie."
+  },
+  {
+    "uz": "Faol nuqta",
+    "en": "Active point",
+    "definition": "Onlayn daraxtda tugun, qirra va qirra ichidagi masofa."
+  },
+  {
+    "uz": "Ochiq barg",
+    "en": "Open leaf",
+    "definition": "Qirra oxiri joriy faza bilan birga o‘sadigan barg."
+  },
+  {
+    "uz": "Qirra bo‘lish",
+    "en": "Edge split",
+    "definition": "Qirra ichida yangi ichki tugun yaratish."
+  },
+  {
+    "uz": "Skip/count",
+    "en": "Skip/count trick",
+    "definition": "Qirra uzunligi yordamida butun qirrani bir amalda o‘tish."
+  },
+  {
+    "uz": "Implicit suffiks daraxti",
+    "en": "Implicit suffix tree",
+    "definition": "Ba’zi suffikslar qirra ichida tugaydigan prefiks daraxti."
+  },
+  {
+    "uz": "Siklik siljish",
+    "en": "Cyclic rotation",
+    "definition": "Satrning boshidagi bo‘lakni oxiriga ko‘chirish."
+  },
+  {
+    "uz": "Kanonik rotatsiya",
+    "en": "Canonical rotation",
+    "definition": "Barcha siklik siljishlar orasidagi leksikografik minimum."
+  },
+  {
+    "uz": "Booth jadvali",
+    "en": "Booth failure table",
+    "definition": "Joriy nomzod chegarasining oxirgi indeksi; bo‘sh chegara −1."
+  },
+  {
+    "uz": "Lyndon so‘zi",
+    "en": "Lyndon word",
+    "definition": "Har bir bo‘sh bo‘lmagan xos suffiksidan qat’iy kichik satr."
+  },
+  {
+    "uz": "Lyndon faktorizatsiyasi",
+    "en": "Lyndon factorization",
+    "definition": "O‘smaydigan Lyndon so‘zlariga yagona ajratish."
+  },
+  {
+    "uz": "Kvadrat bo‘lak",
+    "en": "Square substring",
+    "definition": "Ketma-ket ikkita aynan bir xil bo‘lakdan iborat qism satr."
+  },
+  {
+    "uz": "Ibtidoiy so‘z",
+    "en": "Primitive word",
+    "definition": "Qisqaroq so‘zning ikki yoki undan ko‘p darajasi bo‘lmagan satr."
+  },
+  {
+    "uz": "Maksimal takrorlanish",
+    "en": "Run",
+    "definition": "Uzunligi kamida ikki minimal davr bo‘lgan, ikki tomonga shu davr bilan kengaymaydigan interval."
+  },
+  {
+    "uz": "Daraja",
+    "en": "Exponent",
+    "definition": "Davriy interval uzunligining minimal davrga nisbati."
+  },
+  {
+    "uz": "Siqilgan takrorlar",
+    "en": "Compressed repetitions",
+    "definition": "Bir davrli ketma-ket startlar guruhini interval bilan ifodalash."
+  },
+  {
+    "uz": "Chegarani kesuvchi kvadrat",
+    "en": "Crossing repetition",
+    "definition": "Rekursiya ajratish nuqtasining ikkala tomonini egallagan kvadrat."
+  },
+  {
+    "uz": "Bo‘lib yechish",
+    "en": "Divide and conquer",
+    "definition": "Masalani kichik bo‘laklarga ajratib, natijalarni birlashtirish."
+  },
+  {
+    "uz": "Eng uzun umumiy qism ketma-ketlik",
+    "en": "Longest common subsequence",
+    "definition": "Ikkala satrda tartibi saqlangan maksimal uzunlikdagi umumiy ketma-ketlik."
+  },
+  {
+    "uz": "Optimal tekislash",
+    "en": "Optimal alignment",
+    "definition": "Ikki satrni minimal narxda moslashtiruvchi harf va bo‘shliq ustunlari."
+  },
+  {
+    "uz": "Levenshtein masofasi",
+    "en": "Levenshtein distance",
+    "definition": "Kiritish, o‘chirish va almashtirishning minimal birlik narxi."
+  },
+  {
+    "uz": "Hirschberg kesimi",
+    "en": "Hirschberg split",
+    "definition": "Oldinga va orqaga DP qatorlari bilan optimal yo‘lning o‘rta nuqtasini tanlash."
+  },
+  {
+    "uz": "Bir qatorli DP",
+    "en": "Rolling row DP",
+    "definition": "Faqat zarur oldingi qiymatlarni saqlab xotirani kamaytirish."
+  },
+  {
+    "uz": "Indeks tanlovi",
+    "en": "Index selection",
+    "definition": "Qat’iy o‘suvchi indekslar bilan qism ketma-ketlik hosil qilish."
+  },
+  {
+    "uz": "To‘plam kesishmasi",
+    "en": "Set intersection",
+    "definition": "Ikkala to‘plamda mavjud elementlar."
+  },
+  {
+    "uz": "Muntazam ifoda",
+    "en": "Regular expression",
+    "definition": "Matnlar tilini atomlar va operatorlar orqali ifodalash."
+  },
+  {
+    "uz": "To‘liq moslik",
+    "en": "Full match",
+    "definition": "Butun matnning butun namunaga mosligi."
+  },
+  {
+    "uz": "Bo‘sh o‘tish",
+    "en": "Epsilon transition",
+    "definition": "Belgi iste’mol qilmaydigan avtomat o‘tishi."
+  },
+  {
+    "uz": "Qism ketma-ketlik avtomati",
+    "en": "Subsequence automaton",
+    "definition": "Keyingi eng erta mos indekslarga asoslangan deterministik avtomat."
+  },
+  {
+    "uz": "To‘yingan arifmetika",
+    "en": "Saturating arithmetic",
+    "definition": "Hisobni belgilangan chegarada ushlab turish; k-chi natijada bloklarni tanlash uchun."
+  },
+  {
+    "uz": "Qamrovchi interval",
+    "en": "Covering interval",
+    "definition": "Berilgan ketma-ketlikni o‘z ichiga oluvchi uzluksiz interval."
+  },
+  {
+    "uz": "Monoid",
+    "en": "Monoid",
+    "definition": "Assotsiativ amal va neytral elementga ega to‘plam."
+  },
+  {
+    "uz": "Nuqtaviy yangilash",
+    "en": "Point update",
+    "definition": "Bitta indeks qiymatini almashtirish."
+  },
+  {
+    "uz": "Tartibli birlashtirish",
+    "en": "Ordered merge",
+    "definition": "Chap va o‘ng bo‘laklarning ketma-ketligini saqlovchi amal."
+  },
+  {
+    "uz": "Mo algoritmi",
+    "en": "Mo’s algorithm",
+    "definition": "Statik interval so‘rovlarini qayta tartiblab, oynani ko‘chirish usuli."
+  },
+  {
+    "uz": "Blok hajmi",
+    "en": "Block size",
+    "definition": "So‘rovlarning chap chegarasini guruhlash o‘lchami."
+  },
+  {
+    "uz": "Teng juftlik",
+    "en": "Equal pair",
+    "definition": "Bir xil belgili ikki turli indeks."
+  },
+  {
+    "uz": "Grammatika",
+    "en": "Grammar",
+    "definition": "Yaroqli token ketma-ketliklarini belgilaydigan qoidalar."
+  },
+  {
+    "uz": "Terminal",
+    "en": "Terminal symbol",
+    "definition": "Grammatikaning bevosita kirish belgisi yoki tokeni."
+  },
+  {
+    "uz": "Noterminal",
+    "en": "Nonterminal",
+    "definition": "Grammatika qoidasida boshqa ifodalarga yoyiladigan nom."
+  },
+  {
+    "uz": "Ustuvorlik",
+    "en": "Precedence",
+    "definition": "Qaysi operator oldin qo‘llanishini belgilovchi tartib."
+  },
+  {
+    "uz": "Assotsiativlik",
+    "en": "Associativity",
+    "definition": "Bir ustuvorlikdagi operatorlarning bog‘lanish yo‘nalishi."
+  },
+  {
+    "uz": "Rekursiv tushish",
+    "en": "Recursive descent",
+    "definition": "Har noterminal uchun funksiya orqali sintaksis tahlili."
+  },
+  {
+    "uz": "Unary operator",
+    "en": "Unary operator",
+    "definition": "Bitta operandga qo‘llanadigan operator."
+  },
+  {
+    "uz": "Kursor",
+    "en": "Cursor",
+    "definition": "Keyingi o‘qiladigan tokenning joriy indeksi."
+  }
+]

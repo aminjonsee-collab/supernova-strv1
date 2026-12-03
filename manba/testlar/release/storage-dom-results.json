@@ -1,0 +1,10 @@
+{
+  "passed": [
+    "eski progress buzilgan seansdan mustaqil saqlanadi",
+    "kasr indeks, noto‘g‘ri tezlik, yaroqsiz sana va seanslar tozalandi",
+    "bitta buzilgan seans yaroqli importni rad etmaydi",
+    "yaroqsiz envelope mavjud progressni almashtirmaydi",
+    "pageerror yo‘q"
+  ],
+  "errors": []
+}

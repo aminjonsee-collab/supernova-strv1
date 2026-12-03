@@ -1,0 +1,122 @@
+[
+  {
+    "id": "aho-corasick-1",
+    "question": "Failure nimani bildiradi?",
+    "options": [
+      "Har doim terminal",
+      "Oddiy ota",
+      "Eng qisqa so‘z",
+      "Eng uzun xos trie-prefiks suffiksi"
+    ],
+    "correct": 3,
+    "explanation": "Failure lug‘atda mavjud qisqaroq mos suffiksni saqlaydi."
+  },
+  {
+    "id": "aho-corasick-2",
+    "question": "she va he namunalarda fail[she]?",
+    "options": [
+      "s",
+      "she",
+      "he",
+      "sh"
+    ],
+    "correct": 2,
+    "explanation": "he eng uzun xos suffiks va lug‘at prefiksi."
+  },
+  {
+    "id": "aho-corasick-3",
+    "question": "Dictionary nimani ko‘rsatadi?",
+    "options": [
+      "Keyingi matn harfi",
+      "Failure zanjiridagi eng yaqin terminal",
+      "Har doim ota",
+      "Ildizdan eng uzoq tugun"
+    ],
+    "correct": 1,
+    "explanation": "Terminal bo‘lmagan holatlar chiqarishda tashlanadi."
+  },
+  {
+    "id": "aho-corasick-4",
+    "question": "Ildiz farzandining fail qiymati?",
+    "options": [
+      "Ildiz",
+      "O‘zi",
+      "Barg",
+      "Minus bir"
+    ],
+    "correct": 0,
+    "explanation": "Bir harfli satrning yagona xos suffiksi bo‘sh."
+  },
+  {
+    "id": "aho-corasick-5",
+    "question": "Nega BFS?",
+    "options": [
+      "Matnni saralaydi",
+      "Hash hisoblaydi",
+      "Faqat barglarni ko‘radi",
+      "Qisqa failure jadvali oldin tayyor"
+    ],
+    "correct": 3,
+    "explanation": "Chuqurlik bo‘yicha o‘suvchi tartib formulaga mos."
+  },
+  {
+    "id": "aho-corasick-6",
+    "question": "ushers ichida she boshlanish indeksi?",
+    "options": [
+      "3",
+      "0",
+      "1",
+      "2"
+    ],
+    "correct": 2,
+    "explanation": "U nol, s bir, h ikki, e uchda."
+  },
+  {
+    "id": "aho-corasick-7",
+    "question": "Moslik topilganda holatni ildizga qaytarish kerakmi?",
+    "options": [
+      "Faqat terminal bo‘lmasa",
+      "Yo‘q",
+      "Har doim",
+      "Faqat uzun namuna bo‘lsa"
+    ],
+    "correct": 1,
+    "explanation": "Joriy suffiks keyingi ustma-ust moslik uchun kerak."
+  },
+  {
+    "id": "aho-corasick-8",
+    "question": "Faqat chastota uchun qaysi tartibda fail ga yig‘iladi?",
+    "options": [
+      "Teskari BFS",
+      "Oldinga BFS",
+      "Tasodifiy",
+      "Alifbo bo‘yicha"
+    ],
+    "correct": 0,
+    "explanation": "Chuqur avlod hissasi avval ota holatga yetadi."
+  },
+  {
+    "id": "aho-corasick-9",
+    "question": "K ta moslikni chiqarish vaqti?",
+    "options": [
+      "O(n) har doim",
+      "O(K²)",
+      "O(log n)",
+      "O(n+K), qurishdan keyin"
+    ],
+    "correct": 3,
+    "explanation": "Har natijani chiqarishning o‘zi kamida bir amal."
+  },
+  {
+    "id": "aho-corasick-10",
+    "question": "Birinchi uchrash uchun qanday agregatsiya?",
+    "options": [
+      "XOR",
+      "Median",
+      "Minimum tugash indeksi",
+      "Maksimum uzunlik"
+    ],
+    "correct": 2,
+    "explanation": "Boshlanish indeksi tugash minus uzunlik plus bir."
+  }
+]

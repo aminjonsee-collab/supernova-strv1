@@ -1,0 +1,122 @@
+[
+  {
+    "id": "fft-wildcard-1",
+    "question": "Joker kod va mask qiymati?",
+    "options": [
+      "0,0",
+      "0,1",
+      "1,0",
+      "26,1"
+    ],
+    "correct": 0,
+    "explanation": "Joker pozitsiyasi yig‘indiga hissa qo‘shmaydi."
+  },
+  {
+    "id": "fft-wildcard-2",
+    "question": "E_i nol bo‘lsa?",
+    "options": [
+      "Barcha oddiy belgilar mos",
+      "Faqat bitta belgi mos",
+      "Satr bo‘sh",
+      "Hash kolliziyasi aniq"
+    ],
+    "correct": 0,
+    "explanation": "Manfiy bo‘lmagan kvadratlar yig‘indisi nol bo‘lishi uchun hammasi nol."
+  },
+  {
+    "id": "fft-wildcard-3",
+    "question": "Namuna konvolyutsiyada nima qilinadi?",
+    "options": [
+      "Teskari aylantiriladi",
+      "Saralanadi",
+      "Nusxasi o‘chiriladi",
+      "Ikki baravar uzaytiriladi"
+    ],
+    "correct": 0,
+    "explanation": "k−t=m−1−j indeksi mos pozitsiyani beradi."
+  },
+  {
+    "id": "fft-wildcard-4",
+    "question": "Siljish i uchun koeffitsiyent?",
+    "options": [
+      "i+m−1",
+      "i",
+      "m−i",
+      "n+m"
+    ],
+    "correct": 0,
+    "explanation": "Teskari namuna bilan indekslar moslashadi."
+  },
+  {
+    "id": "fft-wildcard-5",
+    "question": "FFT uzunligi N kamida?",
+    "options": [
+      "n+m−1",
+      "n−m",
+      "m",
+      "n/2"
+    ],
+    "correct": 0,
+    "explanation": "Chiziqli konvolyutsiya uchun nol bilan to‘ldirish kerak."
+  },
+  {
+    "id": "fft-wildcard-6",
+    "question": "Kvadrat xato uchun nechta konvolyutsiya?",
+    "options": [
+      "2",
+      "1",
+      "26 majburiy",
+      "0"
+    ],
+    "correct": 0,
+    "explanation": "U va V konvolyutsiya, Z o‘zgarmas."
+  },
+  {
+    "id": "fft-wildcard-7",
+    "question": "FFT vaqti?",
+    "options": [
+      "O(N log N)",
+      "O(N²)",
+      "O(log N)",
+      "O(nm) har doim"
+    ],
+    "correct": 0,
+    "explanation": "Juft-toq rekursiya har bosqichda chiziqli ish qiladi."
+  },
+  {
+    "id": "fft-wildcard-8",
+    "question": "Kompleks FFT xavfi?",
+    "options": [
+      "Yaxlitlash xatosi",
+      "Java char uzunligi",
+      "Hash bazasi",
+      "Faqat bo‘sh satr"
+    ],
+    "correct": 0,
+    "explanation": "Floating-point aniqligi cheklangan."
+  },
+  {
+    "id": "fft-wildcard-9",
+    "question": "998244353 modulli NTT maksimal ikki darajasi?",
+    "options": [
+      "2^23",
+      "2^61",
+      "2^31",
+      "2^8"
+    ],
+    "correct": 0,
+    "explanation": "M−1 ning ikki darajali bo‘luvchisi 2^23."
+  },
+  {
+    "id": "fft-wildcard-10",
+    "question": "E<M nima uchun kerak?",
+    "options": [
+      "Modular nol haqiqiy nol bo‘lishi uchun",
+      "FFT tezligi uchun",
+      "Namuna teskari bo‘lishi uchun",
+      "Satrni saralash uchun"
+    ],
+    "correct": 0,
+    "explanation": "Musbat M ga karrali xato ham modulo bo‘yicha nol bo‘lishi mumkin."
+  }
+]

@@ -1,0 +1,5 @@
+suffix-array 100 PASS
+kasai 100 PASS
+suffix-app 100 PASS
+suffix-tree 100 PASS
+PASS {"seed":45026,"random":{"suffix-array":100,"kasai":100,"suffix-app":100,"suffix-tree":100},"exhaustive":1020,"quiz":40,"invalid":6}

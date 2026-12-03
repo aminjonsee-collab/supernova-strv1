@@ -1,0 +1,140 @@
+{
+  "python": "3.13.5",
+  "java": "openjdk version \"21.0.12.1\" 2026-08-18",
+  "random_per_language": 100,
+  "method": "100 ta mustaqil oracle sinovi, maxsus testlar va CLI namuna. Yangi dasturlar uchun solve() vaqti: I/O va JVM start kirmaydi; katta testlarda tillararo javoblar solishtirildi.",
+  "results": [
+    {
+      "id": "trie",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "special_per_language": 1,
+      "benchmark": "n=q=20000, |s|=10",
+      "python_ms": 113.656,
+      "java_ms": 42.841,
+      "benchmark_equal": true
+    },
+    {
+      "id": "trie-exact",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "special_per_language": 1,
+      "benchmark": "n=q=20000, |s|=10",
+      "python_ms": 52.321,
+      "java_ms": 21.216,
+      "benchmark_equal": true
+    },
+    {
+      "id": "trie-game",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "special_per_language": 2,
+      "benchmark": "20000 so‘z, |s|=10",
+      "python_ms": 67.87,
+      "java_ms": 14.098,
+      "benchmark_equal": true
+    },
+    {
+      "id": "trie-grundy",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "special_per_language": 2,
+      "benchmark": "20000 so‘z va token",
+      "python_ms": 42.252,
+      "java_ms": 36.107,
+      "benchmark_equal": true
+    },
+    {
+      "id": "aho-corasick",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "special_per_language": 1,
+      "benchmark": "n=100000, q=10000, |p|=8",
+      "python_ms": 30.069,
+      "java_ms": 13.608,
+      "benchmark_equal": true
+    },
+    {
+      "id": "aho-first",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "special_per_language": 2,
+      "benchmark": "n=100000, q=10000, |p|=8",
+      "python_ms": 116.411,
+      "java_ms": 45.132,
+      "benchmark_equal": true
+    },
+    {
+      "id": "aho-dp",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "special_per_language": 3,
+      "benchmark": "n=500, q=40, |p|=8",
+      "python_ms": 9.532,
+      "java_ms": 5.818,
+      "benchmark_equal": true
+    },
+    {
+      "id": "aho-matrix",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "special_per_language": 4,
+      "benchmark": "n=10^18, q=5, |p|=6",
+      "python_ms": 53.574,
+      "java_ms": 9.402,
+      "benchmark_equal": true
+    },
+    {
+      "id": "sam",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "special_per_language": 3,
+      "benchmark": "n=100000",
+      "python_ms": 246.491,
+      "java_ms": 68.611,
+      "benchmark_equal": true
+    },
+    {
+      "id": "sam-occ",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "special_per_language": 2,
+      "benchmark": "n=100000, q=10000, |p|=8",
+      "python_ms": 341.754,
+      "java_ms": 102.58,
+      "benchmark_equal": true
+    },
+    {
+      "id": "sam-lcs",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "special_per_language": 2,
+      "benchmark": "n=m=100000",
+      "python_ms": 254.319,
+      "java_ms": 61.261,
+      "benchmark_equal": true
+    },
+    {
+      "id": "sam-kth",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "special_per_language": 4,
+      "benchmark": "n=100000, k=123456789",
+      "python_ms": 390.355,
+      "java_ms": 79.818,
+      "benchmark_equal": true
+    }
+  ]
+}

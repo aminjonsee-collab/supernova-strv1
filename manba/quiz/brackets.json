@@ -1,0 +1,122 @@
+[
+  {
+    "id": "brackets-1",
+    "question": "Bir turdagi qavs satri qachon to‘g‘ri?",
+    "options": [
+      "Har prefiks balansi ≥0 va yakuniy balans 0",
+      "Faqat yakuniy balans 0",
+      "Faqat juft uzunlik",
+      "Faqat ochuvchilar ko‘p"
+    ],
+    "correct": 0,
+    "explanation": "Manfiy prefiks yopuvchiga oldinda juft yo‘qligini bildiradi."
+  },
+  {
+    "id": "brackets-2",
+    "question": "([)] satri to‘g‘rimi?",
+    "options": [
+      "Yo‘q",
+      "Ha",
+      "Faqat ikki turda ha",
+      "Faqat uzunlik 4 bo‘lsa"
+    ],
+    "correct": 0,
+    "explanation": "Qavslar kesishadi; ) kelganda stek tepasi [ bo‘ladi."
+  },
+  {
+    "id": "brackets-3",
+    "question": "Stek qaysi qoida bilan ishlaydi?",
+    "options": [
+      "LIFO",
+      "FIFO",
+      "Leksikografik",
+      "Tasodifiy"
+    ],
+    "correct": 0,
+    "explanation": "Oxirgi ochilgan qavs birinchi yopilishi kerak."
+  },
+  {
+    "id": "brackets-4",
+    "question": "Bo‘sh satr to‘g‘ri qavs satrimi?",
+    "options": [
+      "Ha",
+      "Yo‘q",
+      "Faqat n=1 da",
+      "Faqat uch turda"
+    ],
+    "correct": 0,
+    "explanation": "Rekursiv ta’rifning boshlang‘ich holati bo‘sh satr."
+  },
+  {
+    "id": "brackets-5",
+    "question": "([{}]) maksimal chuqurligi?",
+    "options": [
+      "3",
+      "2",
+      "6",
+      "1"
+    ],
+    "correct": 0,
+    "explanation": "Bir vaqtning o‘zida uch ochuvchi stekda turadi."
+  },
+  {
+    "id": "brackets-6",
+    "question": "Catalan C[0] qiymati?",
+    "options": [
+      "1",
+      "0",
+      "2",
+      "-1"
+    ],
+    "correct": 0,
+    "explanation": "Bo‘sh satr bitta variant. Nol boshlang‘ich qiymat barcha ko‘paytmalarni yo‘qqa chiqaradi."
+  },
+  {
+    "id": "brackets-7",
+    "question": "3 juft oddiy qavs uchun nechta to‘g‘ri satr?",
+    "options": [
+      "5",
+      "6",
+      "8",
+      "3"
+    ],
+    "correct": 0,
+    "explanation": "C3=C0*C2+C1*C1+C2*C0=2+1+2=5."
+  },
+  {
+    "id": "brackets-8",
+    "question": "Catalan DP vaqt murakkabligi?",
+    "options": [
+      "O(n²)",
+      "O(n)",
+      "O(log n)",
+      "O(2^n)"
+    ],
+    "correct": 0,
+    "explanation": "Har t uchun t ta bo‘linish tekshiriladi, yig‘indi n(n+1)/2."
+  },
+  {
+    "id": "brackets-9",
+    "question": "Java da modul ostidagi dp qiymatlarini ko‘paytirishda nima kerak?",
+    "options": [
+      "long",
+      "byte",
+      "char",
+      "int yetarli"
+    ],
+    "correct": 0,
+    "explanation": "Ikki 10^9 ga yaqin son ko‘paytmasi int ga sig‘maydi."
+  },
+  {
+    "id": "brackets-10",
+    "question": "Dinamik qavs intervalini tekshirish uchun segment daraxtida nima saqlanadi?",
+    "options": [
+      "Jami balans va minimal prefiks",
+      "Faqat uzunlik",
+      "Faqat maksimal balans",
+      "Faqat harflar soni"
+    ],
+    "correct": 0,
+    "explanation": "Yaroqlilik jami nol va minimal prefiks manfiy emasligiga bog‘liq; birlashtirish formulasi mavjud."
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "hash-2d-1",
+    "question": "H×W matnda X×Y namuna boshlanishlari soni (sig‘sa)?",
+    "options": [
+      "(H−X+1)(W−Y+1)",
+      "HW",
+      "XY",
+      "H+W"
+    ],
+    "correct": 0,
+    "explanation": "Ikkala koordinata mustaqil yaroqli diapazonda."
+  },
+  {
+    "id": "hash-2d-2",
+    "question": "Qator hashida daraja asosi?",
+    "options": [
+      "B",
+      "C faqat",
+      "X",
+      "H"
+    ],
+    "correct": 0,
+    "explanation": "Gorizontal belgilar B bilan og‘irliklanadi."
+  },
+  {
+    "id": "hash-2d-3",
+    "question": "Vertikal rolling hashda qaysi daraja ayriladi?",
+    "options": [
+      "C^X",
+      "C^(X−1) har doim",
+      "B^X",
+      "B^Y"
+    ],
+    "correct": 0,
+    "explanation": "Yangi qator qo‘shilgach eski qator darajasi X bo‘ladi."
+  },
+  {
+    "id": "hash-2d-4",
+    "question": "X>H bo‘lsa?",
+    "options": [
+      "0 moslik",
+      "1 moslik",
+      "H moslik",
+      "Qatorlarni aylantiramiz"
+    ],
+    "correct": 0,
+    "explanation": "Namuna vertikal sig‘maydi."
+  },
+  {
+    "id": "hash-2d-5",
+    "question": "Ikkala hash teng bo‘lsa?",
+    "options": [
+      "Ehtimoliy moslik",
+      "Mutlaq moslik",
+      "Doim farqli",
+      "Indeks yo‘q"
+    ],
+    "correct": 0,
+    "explanation": "Hash kolliziyasi mumkin."
+  },
+  {
+    "id": "hash-2d-6",
+    "question": "Bir modulda tayyorlash va yurish vaqti?",
+    "options": [
+      "O(HW+XY)",
+      "O(HWXY)",
+      "O(log H)",
+      "O(X+Y)"
+    ],
+    "correct": 0,
+    "explanation": "Har qator va ustun bir martadan ishlanadi."
+  },
+  {
+    "id": "hash-2d-7",
+    "question": "B=C ishlatilsa qanday xavf?",
+    "options": [
+      "Bir xil darajali diagonallar kolliziyasi",
+      "Xotira nol",
+      "Hash har doim aniq",
+      "Faqat sekinlik"
+    ],
+    "correct": 0,
+    "explanation": "i+j darajalari teng pozitsiyalar almashishi mumkin."
+  },
+  {
+    "id": "hash-2d-8",
+    "question": "To‘liq vertikal oyna qachon mavjud?",
+    "options": [
+      "i+1≥X",
+      "i<X",
+      "j=0",
+      "i=0 har doim"
+    ],
+    "correct": 0,
+    "explanation": "Kamida X qator qo‘shilgan bo‘lishi zarur."
+  },
+  {
+    "id": "hash-2d-9",
+    "question": "Aniq tasdiqlash har nomzodda qancha?",
+    "options": [
+      "O(XY)",
+      "O(1) har doim",
+      "O(log Y)",
+      "O(H+W)"
+    ],
+    "correct": 0,
+    "explanation": "Barcha kataklar tekshirilishi mumkin."
+  },
+  {
+    "id": "hash-2d-10",
+    "question": "O‘zgarmas namunali oqimda xotirani kamaytirish?",
+    "options": [
+      "X qatorli halqa bufer",
+      "Hamma qatorni ikki marta nusxalash",
+      "Har katakni saralash",
+      "Kolliziyani o‘chirish"
+    ],
+    "correct": 0,
+    "explanation": "Vertikal oynadan chiqadigan qator hashini saqlash yetarli."
+  }
+]

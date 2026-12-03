@@ -1,0 +1,6 @@
+center 100 PASS
+manacher 100 PASS
+eertree 100 PASS
+pal-dp 100 PASS
+pal-hash 100 PASS
+PASS {"seed":43026,"random":{"center":100,"manacher":100,"eertree":100,"pal-dp":100,"pal-hash":100},"exhaustive":1275,"content":5,"quiz":50,"collision":1,"invalid":6}

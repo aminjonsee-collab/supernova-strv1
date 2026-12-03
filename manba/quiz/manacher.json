@@ -1,0 +1,122 @@
+[
+  {
+    "id": "manacher-1",
+    "question": "d1[i]=3 bo‘lsa maksimal toq uzunlik?",
+    "options": [
+      "5",
+      "3",
+      "6",
+      "7"
+    ],
+    "correct": 0,
+    "explanation": "Toq radius markazni o‘z ichiga oladi: 2k−1."
+  },
+  {
+    "id": "manacher-2",
+    "question": "d2[i]=3 bo‘lsa maksimal juft uzunlik?",
+    "options": [
+      "7",
+      "6",
+      "5",
+      "3"
+    ],
+    "correct": 1,
+    "explanation": "Juft uzunlik 2k ga teng."
+  },
+  {
+    "id": "manacher-3",
+    "question": "Yopiq [l,r] oynada toq ko‘zgu indeksi?",
+    "options": [
+      "r−i",
+      "i−l",
+      "l+r−i",
+      "l+r−i+1"
+    ],
+    "correct": 2,
+    "explanation": "Ko‘zgu nuqtalari yig‘indisi l+r ga teng."
+  },
+  {
+    "id": "manacher-4",
+    "question": "Juft ko‘zgu indeksi?",
+    "options": [
+      "l+r−i",
+      "l−r+i",
+      "r+1",
+      "l+r−i+1"
+    ],
+    "correct": 3,
+    "explanation": "Markaz i−1/2 nuqtasida bo‘lganligi uchun bir qo‘shiladi."
+  },
+  {
+    "id": "manacher-5",
+    "question": "Oyna ichida radiusni nimadan boshlaymiz?",
+    "options": [
+      "min(d[mirror],r−i+1)",
+      "max(d[mirror],r−i+1)",
+      "Har doim 0",
+      "Har doim n"
+    ],
+    "correct": 0,
+    "explanation": "Faqat oyna ichidagi belgilar kafolatlangan."
+  },
+  {
+    "id": "manacher-6",
+    "question": "aaaa satrining toq radiuslari?",
+    "options": [
+      "1,1,1,1",
+      "1,2,2,1",
+      "1,2,3,4",
+      "0,1,2,1"
+    ],
+    "correct": 1,
+    "explanation": "Markazga eng yaqin satr chegarasi radiusni cheklaydi."
+  },
+  {
+    "id": "manacher-7",
+    "question": "aaaa satrining juft radiuslari?",
+    "options": [
+      "1,1,1,1",
+      "0,0,0,0",
+      "0,1,2,1",
+      "1,2,2,1"
+    ],
+    "correct": 2,
+    "explanation": "Eng katta juft palindrom markazi indeks ikki."
+  },
+  {
+    "id": "manacher-8",
+    "question": "Barcha palindromik uchrashlar soni qanday olinadi?",
+    "options": [
+      "Faqat maksimal radius",
+      "d1 va d2 ko‘paytmasi",
+      "Faqat d2 yig‘indisi",
+      "d1 va d2 yig‘indisi"
+    ],
+    "correct": 3,
+    "explanation": "Har musbat radius darajasi bitta intervalga mos."
+  },
+  {
+    "id": "manacher-9",
+    "question": "Statik satrda Manacher tayyorgarligidan keyin interval so‘rovi?",
+    "options": [
+      "O(1)",
+      "O(n)",
+      "O(log n)",
+      "O(n²)"
+    ],
+    "correct": 0,
+    "explanation": "Markaz va talab qilingan radius bevosita hisoblanadi."
+  },
+  {
+    "id": "manacher-10",
+    "question": "Ichki kengayishlar nega jami chiziqli?",
+    "options": [
+      "Hash ishlatiladi",
+      "Eng o‘ng chegara monoton oshadi",
+      "Har markazda faqat bitta iteratsiya",
+      "Satr saralanadi"
+    ],
+    "correct": 1,
+    "explanation": "Muvaffaqiyatli qo‘shimcha kengayish oyna chegarasini siljitadi."
+  }
+]

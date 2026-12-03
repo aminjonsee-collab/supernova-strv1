@@ -1,0 +1,122 @@
+[
+  {
+    "id": "segment-hash-1",
+    "question": "H(xy) qanday hisoblanadi?",
+    "options": [
+      "H(y)P[|y|]+H(x)",
+      "H(x)P[|y|]+H(y)",
+      "H(x)+H(y)",
+      "H(x)P[|x|]+H(y)"
+    ],
+    "correct": 1,
+    "explanation": "Chap bo‘lak darajalari o‘ng bo‘lak uzunligiga siljiydi; natija modul bo‘yicha olinadi."
+  },
+  {
+    "id": "segment-hash-2",
+    "question": "R(xy) formulasi qaysi?",
+    "options": [
+      "R(y)P[|x|]+R(x)",
+      "R(x)P[|y|]+R(y)",
+      "R(x)-R(y)",
+      "R(y)P[|y|]"
+    ],
+    "correct": 0,
+    "explanation": "Teskari birikmada y avval, x keyin keladi."
+  },
+  {
+    "id": "segment-hash-3",
+    "question": "Bo‘sh tugun uzunligi?",
+    "options": [
+      "n",
+      "1",
+      "2",
+      "0"
+    ],
+    "correct": 3,
+    "explanation": "Neytral tugun boshqa bo‘lakning darajasini o‘zgartirmaydi."
+  },
+  {
+    "id": "segment-hash-4",
+    "question": "Merge amali qanday?",
+    "options": [
+      "Ikkalasi ham emas",
+      "Kommutativ, lekin assotsiativ emas",
+      "Assotsiativ, lekin kommutativ emas",
+      "Faqat ayirish"
+    ],
+    "correct": 2,
+    "explanation": "Tartibli birikmada guruhlash mumkin, ammo bo‘laklar o‘rnini almashtirib bo‘lmaydi."
+  },
+  {
+    "id": "segment-hash-5",
+    "question": "O‘ng yig‘uvchiga yangi tugun qayerdan qo‘shiladi?",
+    "options": [
+      "Oxiridan",
+      "Boshidan",
+      "Har doim ildizdan",
+      "Faqat chap yig‘uvchiga"
+    ],
+    "correct": 1,
+    "explanation": "O‘ngdan topilgan tugunlar o‘ngdan chapga aniqlanadi."
+  },
+  {
+    "id": "segment-hash-6",
+    "question": "Bitta nuqtaviy yangilash vaqti?",
+    "options": [
+      "O(log n)",
+      "O(n²)",
+      "O(n log n)",
+      "O(n)"
+    ],
+    "correct": 0,
+    "explanation": "Bargdan ildizgacha bitta yo‘l qayta hisoblanadi."
+  },
+  {
+    "id": "segment-hash-7",
+    "question": "Ikki hash tengligi nimani kafolatlaydi?",
+    "options": [
+      "Uzunlik nol",
+      "Mutlaq palindrom",
+      "Albatta turli satr",
+      "Palindrom bo‘lishi mumkin, kolliziya istisno emas"
+    ],
+    "correct": 3,
+    "explanation": "Hashlar ehtimoliy tekshiruv; farqli hash esa aniq tengsizlik."
+  },
+  {
+    "id": "segment-hash-8",
+    "question": "Statik palindrom so‘rovlari uchun aniq algoritm?",
+    "options": [
+      "Duval",
+      "Mo juftlik",
+      "Manacher",
+      "Trie Game"
+    ],
+    "correct": 2,
+    "explanation": "Radiuslar tayyor bo‘lsa, interval aniq O(1) vaqtda tekshiriladi."
+  },
+  {
+    "id": "segment-hash-9",
+    "question": "Java modular ko‘paytmasi uchun nima kerak?",
+    "options": [
+      "Natijani keyin int qilish",
+      "Operandlarni oldindan long qilish",
+      "Float ishlatish",
+      "Modulni olib tashlash"
+    ],
+    "correct": 1,
+    "explanation": "int ko‘paytmasi long ga o‘tkazishdan oldin overflow bo‘lishi mumkin."
+  },
+  {
+    "id": "segment-hash-10",
+    "question": "Bir asosli yopiq [L,R] intervalni nol asosli yarim ochiqqa o‘tkazish?",
+    "options": [
+      "[L−1,R)",
+      "[L,R−1)",
+      "[L−1,R−1)",
+      "[L,R+1)"
+    ],
+    "correct": 0,
+    "explanation": "Oxirgi bir asosli indeks nol asosda R−1, eksklyuziv chegara R."
+  }
+]

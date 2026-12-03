@@ -1,0 +1,7 @@
+{
+  "status": "BLOCKED",
+  "passed": [],
+  "errors": [
+    "Chromium navigation: net::ERR_BLOCKED_BY_ADMINISTRATOR (local HTTP URL)"
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "python": "3.13.5",
+  "java": "openjdk version \"21.0.12.1\" 2026-08-18",
+  "random_per_language": 100,
+  "method": "100 ta mustaqil oracle sinovi, maxsus testlar va CLI namuna. Yangi dasturlar uchun solve() vaqti: I/O va JVM start kirmaydi; katta testlarda tillararo javoblar solishtirildi.",
+  "results": [
+    {
+      "id": "suffix-array",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "special_per_language": 3,
+      "benchmark": "n=100000",
+      "python_ms": 397.773,
+      "java_ms": 206.048,
+      "benchmark_equal": true
+    },
+    {
+      "id": "suffix-radix",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "special_per_language": 3,
+      "benchmark": "n=100000",
+      "python_ms": 407.448,
+      "java_ms": 124.553,
+      "benchmark_equal": true
+    },
+    {
+      "id": "kasai",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "special_per_language": 2,
+      "benchmark": "n=q=50000",
+      "python_ms": 211.421,
+      "java_ms": 114.526,
+      "benchmark_equal": true
+    },
+    {
+      "id": "kasai-array",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "special_per_language": 3,
+      "benchmark": "n=100000",
+      "python_ms": 411.141,
+      "java_ms": 194.994,
+      "benchmark_equal": true
+    },
+    {
+      "id": "suffix-app",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "special_per_language": 3,
+      "benchmark": "n=100000",
+      "python_ms": 438.282,
+      "java_ms": 107.039,
+      "benchmark_equal": true
+    },
+    {
+      "id": "suffix-kth",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "special_per_language": 3,
+      "benchmark": "n=100000",
+      "python_ms": 631.891,
+      "java_ms": 118.232,
+      "benchmark_equal": true
+    },
+    {
+      "id": "suffix-tree",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "special_per_language": 4,
+      "benchmark": "n=100000",
+      "python_ms": 462.367,
+      "java_ms": 121.597,
+      "benchmark_equal": true
+    },
+    {
+      "id": "ukkonen",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "special_per_language": 4,
+      "benchmark": "n=100000",
+      "python_ms": 196.386,
+      "java_ms": 50.466,
+      "benchmark_equal": true
+    }
+  ]
+}

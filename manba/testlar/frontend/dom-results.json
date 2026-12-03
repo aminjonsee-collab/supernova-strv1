@@ -1,0 +1,24 @@
+{
+  "passed": [
+    "desktop bosh sahifa va 45 roadmap katagi",
+    "roadmap ochish/yopish",
+    "Ctrl+K, masala turi, Enter marshrut",
+    "progress va takrorlash bosh sahifada",
+    "qidiruv klaviatura, Escape va fokus qaytishi",
+    "dars bo‘limiga chuqur havola va fokus",
+    "algoritm yordamchisi va 90 qatorli jadval",
+    "shablonlar, til, qidiruv va clipboard handler (test clipboard)",
+    "lug‘at chuqur havola",
+    "45 dars va masalalar DOM regressiyasi",
+    "20 visualizer va Step Player DOM regressiyasi",
+    "Kanban due filter va pointer drag/drop",
+    "dark mavzu va test-storage",
+    "390px mobil navigatsiya, dark, shablon",
+    "mobil dars mundarijasi",
+    "mobil Kanban holati, overflow",
+    "export Blob va eski JSON import mosligi",
+    "404 marshruti",
+    "JS pageerror yo‘q"
+  ],
+  "errors": []
+}

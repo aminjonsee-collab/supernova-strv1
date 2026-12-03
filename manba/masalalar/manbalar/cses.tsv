@@ -1,0 +1,44 @@
+# id|title|local difficulty|lesson IDs|hint|analysis
+1731|Word Combinations|H|trie,aho-corasick,aho-dp|dp[i] prefiksni lug‘atdan yasash usullari soni.|Har yaroqli i dan Trie bo‘ylab yurib terminalda dp[j+1]+=dp[i]; modulo.
+1753|String Matching|M|naive,prefix,kmp,zfunc,rabin-karp,shift-and|Mosliklar ustma-ust kelishi mumkin.|KMP da moslikdan so‘ng j=pi[m-1]; O(n+m).
+1732|Finding Borders|M|prefix,kmp,zfunc,periods|pi[n-1] dan chegaralar zanjiri bo‘ylab qayting.|Har b uchun b=pi[b-1]; teskari tartibda chiqaring. O(n).
+1733|Finding Periods|M|periods,prefix,zfunc,runs|Davr p bo‘lsa n-p uzunlikli chegara mavjud.|Z[p]>=n-p bo‘lgan p lar va n ni chiqaring.
+1110|Minimal Rotation|H|booth,duval,suffix-array|Ikki nusxada leksikografik minimal n uzunlikli kesim.|Booth yoki Duval bilan nomzodlarni chiziqli vaqtda chiqarib tashlang.
+1111|Longest Palindrome|M|center,manacher,pal-hash,eertree|Toq va juft radiuslarning maksimumi.|Manacher bilan d1,d2 hisoblab eng uzun intervalni chiqaring. O(n).
+3138|All Palindromes|H|eertree,manacher,center|Har prefiksning eng uzun palindromik suffiksi kerak.|Eertree last tugunining uzunligini har yangi belgidan keyin yozing; O(n) kichik alifboda.
+1112|Required Substring|H|kmp-automaton,aho-dp,kmp|Hech qachon to‘liq namuna holatiga o‘tmaydigan satrlarni sanang.|26^n dan KMP avtomat DP orqali topilgan taqiqlangan namunasiz satrlarni ayiring.
+2420|Palindrome Queries|H|segment-hash,pal-hash|Yangilashda oldinga va teskari hash kerak.|Segment daraxtida tartibli merge, ikki modul bilan tenglik; O(log n) amal.
+2102|Finding Patterns|H|aho-corasick,trie,suffix-array,suffix-tree,sam|Barcha namunalarni bir avtomatga qo‘shing.|Matnda o‘tilgan holatlarni belgilab failure bo‘yicha teskari BFS da yig‘ing; har terminalni tekshiring.
+2103|Counting Patterns|H|aho-corasick,sam,suffix-array,suffix-tree|Har holatga necha marta kelganingizni sanang.|AC failure daraxti bo‘ylab teskari BFS da sonlarni ota holatga qo‘shing.
+2104|Pattern Positions|H|aho-corasick,sam,suffix-tree,hash-lcp|Har holat uchun minimal tugash indeksini saqlang.|Failure bo‘yicha minimumlarni yig‘ing; terminaldan uzunlikni ayirib boshlanishni toping.
+2105|Distinct Substrings|H|suffix-array,kasai,suffix-app,sam,sam-app,suffix-tree|Takroriy prefikslar sonini ayirish kerak.|n(n+1)/2-sum(LCP) yoki SAM len-link yig‘indisi.
+1149|Distinct Subsequences|M|distinct-subseq,subseq-automaton|Oxirgi uchrashdan takrorlangan hissani ayiring.|D=2D-last[c]; last[c]=oldD; bo‘sh subsequence ni ayirib modulo oling.
+2106|Repeating Substring|H|suffix-array,kasai,suffix-app,sam-app,suffix-tree,hash-lcp|Eng uzun takroriy bo‘lak qo‘shni suffikslar orasida ham mavjud.|SA+LCP maksimumidan intervalni tiklang; topilmasa -1.
+2107|String Functions|M|prefix,zfunc,kmp|Pi va Z massivlari bir-biridan farq qiladi.|Ikkalasini alohida chiziqli algoritmda hisoblang; birinchi katak uchun masala konvensiyasi 0.
+3225|Inverse Suffix Array|H|suffix-array,kasai,lexsort|Teskari rank massivi orqali teng bosh harf imkonini tekshiring.|SA tartibida qo‘shni suffikslarning keyingi ranklari o‘smasa yangi harf boshlang; alifbo yetarliligini tekshiring.
+1113|String Transform|H|suffix-array,booth,duval|Burrows–Wheeler transformida bir xil belgilarning tartibi saqlanadi.|L va saralangan F ustunlari o‘rtasida occurrence rank orqali LF xarita quring, # dan originalni tiklang.
+2108|Substring Order I|H|suffix-app,sam-app,suffix-tree,kasai|Har suffiks n-SA[r]-LCP yangi bo‘lak beradi.|K dan to‘liq bloklarni ayiring; mos blokdagi prefiksni chiqaring.
+2109|Substring Order II|H|sam-app,suffix-tree,suffix-app,sam|Takroriy bo‘laklarni uchrash soni bilan og‘irlang.|SAM da occ va DAG bo‘yicha vaznli yo‘l sanog‘i; lex bloklar orqali k ni kamaytiring.
+2110|Substring Distribution|H|suffix-app,kasai,sam,suffix-tree|Har suffiks yangi uzunliklar intervalini beradi.|[LCP+1,n-SA[r]] ga difference array orqali +1; prefiks yig‘indi chiqaring.
+1069|Repetitions|E|runs,window,encoding,strings|Bir xil belgi guruhining joriy uzunligini saqlang.|Har farqda 1 ga qayting, maksimumni yangilang. O(n).
+1755|Palindrome Reorder|E|anagram,center|Ko‘pi bilan bitta toq chastota mumkin.|Juft yarimlarni akslantirib, toq belgini markazga qo‘ying.
+1622|Creating Strings|E|lexsort,anagram,strings|Chastota orqali takrorsiz permutatsiya yarating.|Har bosqichda mavjud harflarni alifbo tartibida tanlang; javoblar takrorlanmaydi.
+1743|String Reorder|M|lexsort,anagram|Har pozitsiyada eng kichik yaroqli belgini tanlang.|Qolgan chastotalarning maksimal qiymati qolgan o‘rinlarda ajratib joylashishiga imkon berishini tekshiring.
+1141|Playlist|M|window,mo|Sonlar ham belgi kabi last xaritada saqlanadi.|Takrorsiz eng uzun oyna, l=max(l,last[x]+1).
+3421|Distinct Values Subsequences|M|distinct-subseq,anagram|Har qiymatdan hech biri yoki bitta uchrash tanlanadi.|Chastota f uchun f+1 tanlovni ko‘paytiring, bo‘sh tanlovni ayiring.
+1639|Edit Distance|M|edit-distance,lcs|Insert, delete, replace orasidagi minimum.|Ikki qatorli DP bilan O(nm) vaqt va O(min(n,m)) xotira.
+3403|Longest Common Subsequence|M|lcs,edit-distance|Teng elementda diagonal+1, aks holda max.|To‘liq DP dan orqaga yurib optimal ketma-ketlikni tiklang.
+1647|Static Range Minimum Queries|M|kasai,segment-hash|RMQ LCP so‘rovining tayanch komponenti.|Sparse table da ikkita ustma-ust 2^k blok minimumini oling; O(1) so‘rov.
+1734|Distinct Values Queries|H|mo,window,anagram|Offline so‘rovlar va chastotalarni oyna bilan yuriting.|Mo ishlaydi; optimallash uchun o‘ng chegara bo‘yicha saralab oxirgi uchrashlarni Fenwick da saqlash ham mumkin.
+2064|Bracket Sequences I|M|brackets|n toq bo‘lsa javob nol.|n=2m da Catalan C(2m,m)/(m+1) ni modulo hisoblang.
+2187|Bracket Sequences II|H|brackets,pal-dp|Berilgan prefiks balansi hech qachon manfiy bo‘lmasin.|Qolgan ochuvchi/yopuvchilar uchun ballot/reflection formulasi bilan manfiy yo‘llarni ayiring.
+2209|Counting Necklaces|H|booth,duval,periods|Siklik ekvivalentlik uchun Burnside lemmasi.|Har rotatsiya k uchun m^gcd(n,k) ranglash o‘zgarmaydi; o‘rtachasini modulo oling.
+1730|Nim Game I|M|trie-game|Mustaqil uyumlar Grundy soni hajmiga teng.|XOR nol bo‘lmasa birinchi o‘yinchi yutadi.
+2207|Grundy's Game|H|trie-game|Uyumni ikki teng bo‘lmagan qismga ajrating.|Kichik n uchun mex(g[a]^g[n-a]) jadvali; katta n bo‘yicha masala chegaralariga mos isbot/periodik xususiyatni alohida tekshiring.
+2136|Hamming Distance|H|shift-and,fft-wildcard,naive|Ikkilik satrni bit maskaga siqing.|Har juftning XOR popcount minimumini toping.
+2072|Cut and Paste|H|segment-hash,strings|Dinamik bo‘laklar uchun implicit treap.|Ikki split bilan intervalni ajrating, qolgan qismlardan keyin merge qiling.
+2073|Substring Reversals|H|segment-hash,strings|Implicit treap da lazy reverse flag.|Split bilan intervalni ajratib reverse belgisini almashtiring, merge qiling.
+2112|One Bit Positions|H|fft-wildcard,shift-and|Ikkilik massivni teskari nusxasi bilan konvolyutsiya qiling.|n-1+k koeffitsiyenti k masofadagi 1 juftlarni beradi.
+2113|Signal Processing|H|fft-wildcard|Bir signalni teskari qilib konvolyutsiya qiling.|Siljishga mos koeffitsiyentlarni FFT yoki NTT orqali hisoblang.
+3222|Sliding Window Distinct Values|M|window,mo|Oynada chastotasi noldan musbatga o‘tgan elementlarni sanang.|Har siljishda chiqayotgan va kirayotgan element chastotasini yangilang.
+1080|Empty String|H|pal-dp,brackets|Birinchi belgi qaysi teng belgi bilan o‘chirilishini tanlang.|Interval DP; ichki va tashqi o‘chirish tartiblarini binomial koeffitsiyent bilan birlashtiring.

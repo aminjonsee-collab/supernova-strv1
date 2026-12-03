@@ -1,0 +1,122 @@
+[
+  {
+    "id": "prefix-1",
+    "question": "π[i] nimani saqlaydi?",
+    "options": [
+      "Eng uzun xos prefiks-suffiks uzunligi",
+      "Eng uzun qism satr",
+      "Harf chastotasi",
+      "Suffiks indeksi"
+    ],
+    "correct": 0,
+    "explanation": "Butun prefiksning o‘zi hisobga olinmaydi."
+  },
+  {
+    "id": "prefix-2",
+    "question": "π[0] necha?",
+    "options": [
+      "0",
+      "1",
+      "−1",
+      "n"
+    ],
+    "correct": 0,
+    "explanation": "Bir belgining xos chegarasi faqat bo‘sh."
+  },
+  {
+    "id": "prefix-3",
+    "question": "`ababa` uchun π massivi?",
+    "options": [
+      "0 0 1 2 3",
+      "0 1 2 3 4",
+      "0 0 0 0 0",
+      "1 0 1 2 3"
+    ],
+    "correct": 0,
+    "explanation": "Har navbatdagi mos prefiks bitta belgiga o‘sadi."
+  },
+  {
+    "id": "prefix-4",
+    "question": "Moslik buzilganda j qayerga qaytadi?",
+    "options": [
+      "π[j−1]",
+      "π[j]",
+      "j+1",
+      "i−1"
+    ],
+    "correct": 0,
+    "explanation": "j uzunlikdagi prefiksning oxirgi indeksi j−1."
+  },
+  {
+    "id": "prefix-5",
+    "question": "`aaaa` ning musbat xos chegaralari?",
+    "options": [
+      "1, 2, 3",
+      "1, 2, 4",
+      "4",
+      "0, 4"
+    ],
+    "correct": 0,
+    "explanation": "Butun uzunlik xos chegara emas."
+  },
+  {
+    "id": "prefix-6",
+    "question": "π[i] ko‘pi bilan qancha?",
+    "options": [
+      "i",
+      "i+1",
+      "n+1",
+      "−1"
+    ],
+    "correct": 0,
+    "explanation": "Uzunligi i+1 prefiksning xos chegarasi qisqaroq."
+  },
+  {
+    "id": "prefix-7",
+    "question": "`abababa` ning eng kichik davri?",
+    "options": [
+      "2",
+      "3",
+      "5",
+      "7"
+    ],
+    "correct": 0,
+    "explanation": "n−π[n−1]=7−5=2."
+  },
+  {
+    "id": "prefix-8",
+    "question": "Ichki while bo‘lsa ham vaqt?",
+    "options": [
+      "O(n)",
+      "O(n²)",
+      "O(n³)",
+      "O(log n)"
+    ],
+    "correct": 0,
+    "explanation": "j oshishlari jami n, kamayishlar ham bundan oshmaydi."
+  },
+  {
+    "id": "prefix-9",
+    "question": "Chegaralar zanjiri qanday tartibda?",
+    "options": [
+      "Qat’iy kamayuvchi",
+      "O‘suvchi",
+      "Tasodifiy",
+      "Har doim teng"
+    ],
+    "correct": 0,
+    "explanation": "π[j−1]<j bo‘lgani uchun sikl tugaydi."
+  },
+  {
+    "id": "prefix-10",
+    "question": "Prefiks funksiyasida kolliziya bormi?",
+    "options": [
+      "Yo‘q, belgilar aniq taqqoslanadi",
+      "Doim bor",
+      "Faqat Java da",
+      "Faqat n katta bo‘lsa"
+    ],
+    "correct": 0,
+    "explanation": "Hash ishlatilmaydi."
+  }
+]

@@ -1,0 +1,10 @@
+PASS center {'id': 'center', 'python_random': 100, 'java_random': 100, 'cli_samples': 2, 'benchmark': 'n=2000, bir xil harflar', 'python_ms': 172.995, 'java_ms': 15.93, 'benchmark_equal': True}
+PASS center-longest {'id': 'center-longest', 'python_random': 100, 'java_random': 100, 'cli_samples': 2, 'benchmark': 'n=2000, bir xil harflar', 'python_ms': 255.562, 'java_ms': 15.674, 'benchmark_equal': True}
+PASS manacher {'id': 'manacher', 'python_random': 100, 'java_random': 100, 'cli_samples': 2, 'benchmark': 'n=200000, bir xil harflar', 'python_ms': 156.431, 'java_ms': 15.828, 'benchmark_equal': True}
+PASS manacher-queries {'id': 'manacher-queries', 'python_random': 100, 'java_random': 100, 'cli_samples': 2, 'benchmark': 'n=q=100000', 'python_ms': 100.154, 'java_ms': 67.373, 'benchmark_equal': True}
+PASS eertree {'id': 'eertree', 'python_random': 100, 'java_random': 100, 'cli_samples': 2, 'benchmark': 'n=200000, bir xil harflar', 'python_ms': 144.509, 'java_ms': 30.555, 'benchmark_equal': True}
+PASS eertree-frequency {'id': 'eertree-frequency', 'python_random': 100, 'java_random': 100, 'cli_samples': 2, 'benchmark': 'n=200000, bir xil harflar', 'python_ms': 144.733, 'java_ms': 42.733, 'benchmark_equal': True}
+PASS pal-dp {'id': 'pal-dp', 'python_random': 100, 'java_random': 100, 'cli_samples': 2, 'benchmark': 'n=2000', 'python_ms': 179.054, 'java_ms': 18.245, 'benchmark_equal': True}
+PASS pal-dp-partition {'id': 'pal-dp-partition', 'python_random': 100, 'java_random': 100, 'cli_samples': 2, 'benchmark': 'n=2000, bir xil harflar', 'python_ms': 272.048, 'java_ms': 18.093, 'benchmark_equal': True}
+PASS pal-hash {'id': 'pal-hash', 'python_random': 100, 'java_random': 100, 'cli_samples': 2, 'benchmark': 'n=q=100000', 'python_ms': 367.182, 'java_ms': 179.603, 'benchmark_equal': True}
+PASS pal-hash-longest {'id': 'pal-hash-longest', 'python_random': 100, 'java_random': 100, 'cli_samples': 2, 'benchmark': 'n=20000, bir xil harflar', 'python_ms': 741.373, 'java_ms': 49.968, 'benchmark_equal': True}

@@ -1,0 +1,6 @@
+{
+  "passed": [],
+  "errors": [
+    "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:39841/#/darslar\nCall log:\n  - navigating to \"http://127.0.0.1:39841/#/darslar\", waiting until \"load\"\n"
+  ]
+}

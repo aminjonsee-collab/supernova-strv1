@@ -1,0 +1,13 @@
+naive 100 PASS
+prefix 100 PASS
+kmp 100 PASS
+kmp-automaton 100 PASS
+zfunc 100 PASS
+periods 100 PASS
+rabin-karp 100 PASS
+hash 100 PASS
+hash-lcp 100 PASS
+hash-2d 100 PASS
+shift-and 100 PASS
+fft-wildcard 100 PASS
+PASS 12 dars; 1200 random; 3 maxsus; 12 noto‘g‘ri kirish

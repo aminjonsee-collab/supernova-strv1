@@ -1,0 +1,122 @@
+[
+  {
+    "id": "parsing-1",
+    "question": "2+3*4 natijasi?",
+    "options": [
+      "20",
+      "14",
+      "24",
+      "9"
+    ],
+    "correct": 1,
+    "explanation": "Term ko‘paytirishni Expr qo‘shishidan oldin hisoblaydi."
+  },
+  {
+    "id": "parsing-2",
+    "question": "8-3-2 natijasi?",
+    "options": [
+      "3",
+      "7",
+      "13",
+      "0"
+    ],
+    "correct": 0,
+    "explanation": "Ayirish chapga assotsiativ: (8−3)−2."
+  },
+  {
+    "id": "parsing-3",
+    "question": "8-(3-2) natijasi?",
+    "options": [
+      "13",
+      "3",
+      "1",
+      "7"
+    ],
+    "correct": 3,
+    "explanation": "Qavs ichidagi ifoda avval hisoblanadi."
+  },
+  {
+    "id": "parsing-4",
+    "question": "Unary minus qaysi vazifani bajaradi?",
+    "options": [
+      "Sonlarni saralaydi",
+      "Har doim ikkita operand ayiradi",
+      "Bitta operand ishorasini o‘zgartiradi",
+      "Qavsni yopadi"
+    ],
+    "correct": 2,
+    "explanation": "Unary minus uchun chap operand kerak emas."
+  },
+  {
+    "id": "parsing-5",
+    "question": "12 - -3 * (2+4) natijasi?",
+    "options": [
+      "−6",
+      "30",
+      "54",
+      "−30"
+    ],
+    "correct": 1,
+    "explanation": "Qavs 6, ko‘paytma −18, tashqi ayirish 12−(−18)."
+  },
+  {
+    "id": "parsing-6",
+    "question": "EOF tekshiruvi nima uchun?",
+    "options": [
+      "Ortiqcha tokenlarni rad etish",
+      "Har doim nol qaytarish",
+      "Sonni teskarilash",
+      "Qavs chuqurligini oshirish"
+    ],
+    "correct": 0,
+    "explanation": "Yaroqli prefiks butun kirish yaroqli ekanini anglatmaydi."
+  },
+  {
+    "id": "parsing-7",
+    "question": "1 2 kengaytirilgan parserda qanday?",
+    "options": [
+      "2",
+      "12",
+      "3",
+      "ERROR"
+    ],
+    "correct": 3,
+    "explanation": "Bo‘sh joy tokenlarni ajratadi, son ichida ruxsat etilmaydi."
+  },
+  {
+    "id": "parsing-8",
+    "question": "Chap rekursiyani bu yerda qanday yo‘qotamiz?",
+    "options": [
+      "Suffix Array bilan",
+      "Hash bilan",
+      "Takrorlash sikli bilan",
+      "Kursorni kamaytirib"
+    ],
+    "correct": 2,
+    "explanation": "Expr o‘zini iste’molsiz chaqirsa cheksiz rekursiya yuz beradi."
+  },
+  {
+    "id": "parsing-9",
+    "question": "Parserning ishchi steki nimaga bog‘liq?",
+    "options": [
+      "Barcha sonlar yig‘indisiga",
+      "Qavslarning ichma-ich chuqurligiga",
+      "Modul qiymatiga",
+      "Har doim n² ga"
+    ],
+    "correct": 1,
+    "explanation": "Binary va unary zanjirlar siklda bajariladi, qavslar rekursiv."
+  },
+  {
+    "id": "parsing-10",
+    "question": "Modular bo‘lishni nega oddiy bo‘lish bilan almashtirmaymiz?",
+    "options": [
+      "Semantikalari farqli",
+      "Ikkalasi aynan bir xil",
+      "Java bo‘lishni bilmaydi",
+      "Qavslar taqiqlangan"
+    ],
+    "correct": 0,
+    "explanation": "Butun bo‘lish va modular invers turli matematik amallardir."
+  }
+]

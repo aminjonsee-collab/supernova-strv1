@@ -1,0 +1,18 @@
+{
+  "passed": 2588,
+  "groups": {
+    "schema": 1,
+    "problem": 481,
+    "lesson": 45,
+    "dates": 1,
+    "progress": 3,
+    "import": 2,
+    "statistics": 1,
+    "filters": 54,
+    "random": 2000
+  },
+  "problems": 481,
+  "lessons": 45,
+  "assignments": 680,
+  "bankOnly": 5
+}

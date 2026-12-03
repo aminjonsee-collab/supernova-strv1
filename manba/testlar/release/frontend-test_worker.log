@@ -1,0 +1,9 @@
+[
+  'install va addAll',
+  'yangi assetlar keshda',
+  'faqat o‘z scope keshini tozalash',
+  'kesh hit va navigatsiya fallback',
+  'cross-origin, boshqa scope va POST o‘tkazib yuboriladi',
+  'yo‘q assetni HTML bilan almashtirmaydi',
+  'tarmoq fallback'
+]

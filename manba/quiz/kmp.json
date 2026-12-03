@@ -1,0 +1,122 @@
+[
+  {
+    "id": "kmp-1",
+    "question": "KMP tayyorgarligida π qaysi satrga quriladi?",
+    "options": [
+      "Namuna",
+      "Faqat matn",
+      "Teskari matn",
+      "Saralangan matn"
+    ],
+    "correct": 0,
+    "explanation": "Qaytishlar namunaning chegaralarini ifodalaydi."
+  },
+  {
+    "id": "kmp-2",
+    "question": "`aaaaa` ichida `aa` boshlanishlari?",
+    "options": [
+      "0 1 2 3",
+      "0 2",
+      "1 3",
+      "0 1 2 3 4"
+    ],
+    "correct": 0,
+    "explanation": "Ustma-ust to‘rtta moslik bor."
+  },
+  {
+    "id": "kmp-3",
+    "question": "To‘liq moslik i da tugasa boshlanish?",
+    "options": [
+      "i−m+1",
+      "i−m",
+      "i+m",
+      "i+1"
+    ],
+    "correct": 0,
+    "explanation": "Yopiq intervalning m belgisi hisoblanadi."
+  },
+  {
+    "id": "kmp-4",
+    "question": "Moslikdan keyin j nima bo‘ladi?",
+    "options": [
+      "π[m−1]",
+      "m",
+      "−1",
+      "i"
+    ],
+    "correct": 0,
+    "explanation": "Xos chegara keyingi ustma-ust moslikni saqlaydi."
+  },
+  {
+    "id": "kmp-5",
+    "question": "KMP umumiy vaqt?",
+    "options": [
+      "O(n+m)",
+      "O(nm)",
+      "O(n log m)",
+      "O(m²)"
+    ],
+    "correct": 0,
+    "explanation": "Prefiks va matn yurishi chiziqli."
+  },
+  {
+    "id": "kmp-6",
+    "question": "While ichida i nima qiladi?",
+    "options": [
+      "O‘zgarmaydi",
+      "Orqaga qaytadi",
+      "m ga oshadi",
+      "Nol bo‘ladi"
+    ],
+    "correct": 0,
+    "explanation": "Shu matn belgisi qisqaroq nomzod bilan tekshiriladi."
+  },
+  {
+    "id": "kmp-7",
+    "question": "Oqim bo‘laklarida nimalarni saqlash kerak?",
+    "options": [
+      "π, j va global indeks",
+      "Faqat oxirgi harf",
+      "Faqat matn uzunligi",
+      "Saralangan belgilar"
+    ],
+    "correct": 0,
+    "explanation": "Moslik ikki bo‘lak orasida kesilishi mumkin."
+  },
+  {
+    "id": "kmp-8",
+    "question": "Namuna bo‘sh bo‘lsa ushbu dastur shartiga mosmi?",
+    "options": [
+      "Yo‘q",
+      "Ha, doim",
+      "Faqat Java",
+      "Faqat Python"
+    ],
+    "correct": 0,
+    "explanation": "Dars p bo‘sh emas deb belgilaydi."
+  },
+  {
+    "id": "kmp-9",
+    "question": "KMP hash kolliziyasiga bog‘liqmi?",
+    "options": [
+      "Yo‘q",
+      "Ha, bir modulga",
+      "Ha, ikki modulga",
+      "Faqat takrorda"
+    ],
+    "correct": 0,
+    "explanation": "Aniq belgi tengligidan foydalanadi."
+  },
+  {
+    "id": "kmp-10",
+    "question": "Ko‘p namunani bitta matnda qidirish uchun umumiy muqobil?",
+    "options": [
+      "Aho–Corasick",
+      "Catalan",
+      "Mo",
+      "Manacher"
+    ],
+    "correct": 0,
+    "explanation": "Trie avtomati umumiy prefikslarni birlashtiradi."
+  }
+]

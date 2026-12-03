@@ -1,0 +1,122 @@
+[
+  {
+    "id": "wildcard-regex-1",
+    "question": "Wildcard yulduzi nimaga mos?",
+    "options": [
+      "Aynan bitta harf",
+      "Faqat bo‘sh satr",
+      "Istalgan uzunlikdagi bo‘lak",
+      "Oldingi atom takrori"
+    ],
+    "correct": 2,
+    "explanation": "Wildcard * mustaqil bo‘lib nol yoki ko‘proq belgi iste’mol qiladi."
+  },
+  {
+    "id": "wildcard-regex-2",
+    "question": "Regex a* nimani anglatadi?",
+    "options": [
+      "Faqat b",
+      "Nol yoki ko‘proq a",
+      "a va ixtiyoriy bo‘lak",
+      "Aynan bitta a"
+    ],
+    "correct": 1,
+    "explanation": "Yulduz oldingi a atomini takrorlaydi."
+  },
+  {
+    "id": "wildcard-regex-3",
+    "question": "Wildcard ? nimaga mos?",
+    "options": [
+      "Aynan bitta belgi",
+      "Istalgan uzunlik",
+      "Nol belgi",
+      "Faqat ?"
+    ],
+    "correct": 0,
+    "explanation": "Savol belgisi bitta matn belgisini iste’mol qiladi."
+  },
+  {
+    "id": "wildcard-regex-4",
+    "question": "Regex . nimaga mos?",
+    "options": [
+      "Nol belgi",
+      "Oldingi atom",
+      "Har qanday uzunlik",
+      "Aynan bitta belgi"
+    ],
+    "correct": 3,
+    "explanation": "Nuqta bitta belgili joker."
+  },
+  {
+    "id": "wildcard-regex-5",
+    "question": "Wildcard * uchun DP?",
+    "options": [
+      "W[i][j−2]",
+      "W[i−1][j−1]+1",
+      "W[i][j−1] yoki W[i−1][j]",
+      "Faqat diagonal"
+    ],
+    "correct": 2,
+    "explanation": "Nol iste’mol yoki shu yulduz bilan yana belgi iste’mol qilish."
+  },
+  {
+    "id": "wildcard-regex-6",
+    "question": "Regex x* nol takrorda qaysi katak?",
+    "options": [
+      "R[i−1][j−1]",
+      "R[i][j−2]",
+      "R[i][j−1]",
+      "R[i−1][j]"
+    ],
+    "correct": 1,
+    "explanation": "Atom va yulduz birgalikda tashlanadi."
+  },
+  {
+    "id": "wildcard-regex-7",
+    "question": "Bo‘sh matn c*a* regex ga mosmi?",
+    "options": [
+      "Ha",
+      "Yo‘q",
+      "Faqat c=a bo‘lsa",
+      "Aniqlanmagan"
+    ],
+    "correct": 0,
+    "explanation": "Ikkala atom uchun nol takror tanlash mumkin."
+  },
+  {
+    "id": "wildcard-regex-8",
+    "question": "abbc wildcard a*c ga mosmi?",
+    "options": [
+      "NO",
+      "Faqat bo‘sh matnda",
+      "Syntax xato",
+      "YES"
+    ],
+    "correct": 3,
+    "explanation": "Yulduz bb ni iste’mol qiladi."
+  },
+  {
+    "id": "wildcard-regex-9",
+    "question": "Regex **a ushbu grammatika uchun qanday?",
+    "options": [
+      "Faqat a ga mos",
+      "Bo‘sh satrga mos",
+      "Yaroqsiz",
+      "To‘g‘ri va hammasiga mos"
+    ],
+    "correct": 2,
+    "explanation": "Yulduz oldidan atom bo‘lishi va ketma-ket yulduz bo‘lmasligi kerak."
+  },
+  {
+    "id": "wildcard-regex-10",
+    "question": "Ikkala DP uchun faqat YES/NO xotira?",
+    "options": [
+      "O(n²)",
+      "O(m+1)",
+      "O(nm) majburiy",
+      "O(2^m)"
+    ],
+    "correct": 1,
+    "explanation": "Oldingi va joriy qator natija uchun kifoya."
+  }
+]

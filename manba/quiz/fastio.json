@@ -1,0 +1,122 @@
+[
+  {
+    "id": "fastio-1",
+    "question": "Bo‘sh qator va EOF Java da qanday farqlanadi?",
+    "options": [
+      "Bo‘sh satr va null",
+      "Ikkalasi null",
+      "Ikkalasi bo‘sh satr",
+      "Ikkalasi 0"
+    ],
+    "correct": 0,
+    "explanation": "BufferedReader.readLine haqiqiy bo‘sh qatorda \"\" qaytaradi, EOF da null."
+  },
+  {
+    "id": "fastio-2",
+    "question": "Bo‘shliqli matnni saqlash uchun qaysi usul?",
+    "options": [
+      "Qatorlab o‘qish",
+      "Butun kirishni split qilish",
+      "Faqat son o‘qish",
+      "strip va split"
+    ],
+    "correct": 0,
+    "explanation": "Tokenlash bo‘shliqni yo‘qotadi. Qator mazmuni muhim bo‘lsa readLine/readline kerak."
+  },
+  {
+    "id": "fastio-3",
+    "question": "Python buffer.read().split() nimalarni qaytaradi?",
+    "options": [
+      "Bayt tokenlari",
+      "Unicode kod nuqtalari massivi",
+      "Butun sonlar",
+      "Faqat bitta qator"
+    ],
+    "correct": 0,
+    "explanation": "buffer.read bytes oladi, split bytes bo‘laklari ro‘yxatini beradi. int tokenni o‘zgartira oladi."
+  },
+  {
+    "id": "fastio-4",
+    "question": "5,10,-2,7,0,5 kirishida n=5 bo‘lsa yig‘indi?",
+    "options": [
+      "20",
+      "25",
+      "15",
+      "30"
+    ],
+    "correct": 0,
+    "explanation": "Birinchi 5 sonlar soni, yig‘indiga kirmaydi. 10-2+7+0+5=20."
+  },
+  {
+    "id": "fastio-5",
+    "question": "100000 ta 10^9 son yig‘indisi Java da qaysi turga sig‘adi?",
+    "options": [
+      "long",
+      "int",
+      "short",
+      "byte"
+    ],
+    "correct": 0,
+    "explanation": "10^14 int chegarasidan katta, long ga sig‘adi."
+  },
+  {
+    "id": "fastio-6",
+    "question": "Tez I/O O(n²) algoritmni O(n) qiladimi?",
+    "options": [
+      "Yo‘q",
+      "Ha",
+      "Faqat Python da",
+      "Faqat Java da"
+    ],
+    "correct": 0,
+    "explanation": "I/O koeffitsiyent va parsing xarajatini kamaytiradi, hisoblash algoritmi murakkabligini o‘zgartirmaydi."
+  },
+  {
+    "id": "fastio-7",
+    "question": "Interaktiv masalada read() nega xavfli?",
+    "options": [
+      "EOF ni kutib qolishi mumkin",
+      "Faqat bitta belgini oladi",
+      "Har doim xato son beradi",
+      "Stekni tozalaydi"
+    ],
+    "correct": 0,
+    "explanation": "Hakam keyingi javobni dastur so‘rovidan keyin yuborishi mumkin; to‘liq o‘qish bloklanadi."
+  },
+  {
+    "id": "fastio-8",
+    "question": "Butun kirishni xotiraga olish narxi?",
+    "options": [
+      "O(N)",
+      "O(1)",
+      "O(log N)",
+      "O(N²)"
+    ],
+    "correct": 0,
+    "explanation": "N bayt yoki belgi va tokenlar qo‘shimcha obyektlari xotirada turadi."
+  },
+  {
+    "id": "fastio-9",
+    "question": "Qatorlar bo‘ylab tarqalgan sonlarni qanday o‘qiymiz?",
+    "options": [
+      "Token oqimi",
+      "Har safar bitta butun qatorni int qilish",
+      "Faqat birinchi qator",
+      "Qatorlarni saralash"
+    ],
+    "correct": 0,
+    "explanation": "Whitespace ajratuvchi bo‘lsa, token oqimi qator chegarasiga bog‘liq bo‘lmaydi."
+  },
+  {
+    "id": "fastio-10",
+    "question": "Chiqishni yig‘ishning maqsadi?",
+    "options": [
+      "Ko‘p mayda yozish chaqiruvlarini kamaytirish",
+      "Natijani o‘zgartirish",
+      "Xotirani doim O(1) qilish",
+      "Hakamga debug yuborish"
+    ],
+    "correct": 0,
+    "explanation": "Join yoki StringBuilder chiqish xarajatini kamaytirishi mumkin, lekin javob xotirada saqlanadi."
+  }
+]

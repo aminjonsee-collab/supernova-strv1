@@ -1,0 +1,108 @@
+{
+  "python": "3.13.5",
+  "java": "openjdk version \"21.0.12.1\" 2026-08-18",
+  "random_per_language": 100,
+  "method": "100 ta mustaqil oracle sinovi, CLI namuna. Yangi dasturlar uchun solve() vaqti: I/O va JVM start kirmaydi; katta testlarda tillararo javoblar solishtirildi.",
+  "results": [
+    {
+      "id": "center",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "benchmark": "n=2000, bir xil harflar",
+      "python_ms": 206.308,
+      "java_ms": 17.262,
+      "benchmark_equal": true
+    },
+    {
+      "id": "center-longest",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "benchmark": "n=2000, bir xil harflar",
+      "python_ms": 274.74,
+      "java_ms": 20.007,
+      "benchmark_equal": true
+    },
+    {
+      "id": "manacher",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "benchmark": "n=200000, bir xil harflar",
+      "python_ms": 229.584,
+      "java_ms": 13.689,
+      "benchmark_equal": true
+    },
+    {
+      "id": "manacher-queries",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "benchmark": "n=q=100000",
+      "python_ms": 106.652,
+      "java_ms": 50.571,
+      "benchmark_equal": true
+    },
+    {
+      "id": "eertree",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "benchmark": "n=200000, bir xil harflar",
+      "python_ms": 153.514,
+      "java_ms": 22.606,
+      "benchmark_equal": true
+    },
+    {
+      "id": "eertree-frequency",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "benchmark": "n=200000, bir xil harflar",
+      "python_ms": 136.695,
+      "java_ms": 41.055,
+      "benchmark_equal": true
+    },
+    {
+      "id": "pal-dp",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "benchmark": "n=2000",
+      "python_ms": 210.923,
+      "java_ms": 16.828,
+      "benchmark_equal": true
+    },
+    {
+      "id": "pal-dp-partition",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "benchmark": "n=2000, bir xil harflar",
+      "python_ms": 302.28,
+      "java_ms": 27.579,
+      "benchmark_equal": true
+    },
+    {
+      "id": "pal-hash",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "benchmark": "n=q=100000",
+      "python_ms": 455.605,
+      "java_ms": 87.478,
+      "benchmark_equal": true
+    },
+    {
+      "id": "pal-hash-longest",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "benchmark": "n=20000, bir xil harflar",
+      "python_ms": 511.83,
+      "java_ms": 18.477,
+      "benchmark_equal": true
+    }
+  ]
+}

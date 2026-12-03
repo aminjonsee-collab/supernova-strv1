@@ -1,0 +1,122 @@
+[
+  {
+    "id": "periods-1",
+    "question": "Davr p ta’rifi?",
+    "options": [
+      "s[i]=s[i+p] barcha i<n−p uchun",
+      "p har doim n ni bo‘ladi",
+      "p faqat tub",
+      "p faqat juft"
+    ],
+    "correct": 0,
+    "explanation": "Satr oxirida blokning qismi qolishi mumkin."
+  },
+  {
+    "id": "periods-2",
+    "question": "`abababa` minimal davri?",
+    "options": [
+      "2",
+      "7",
+      "3",
+      "1"
+    ],
+    "correct": 0,
+    "explanation": "Har ikki indeks oralig‘idagi belgilar teng."
+  },
+  {
+    "id": "periods-3",
+    "question": "`abababa` to‘liq blok uzunligi?",
+    "options": [
+      "7",
+      "2",
+      "5",
+      "3"
+    ],
+    "correct": 0,
+    "explanation": "Uzunlik 7 ikkiga bo‘linmaydi."
+  },
+  {
+    "id": "periods-4",
+    "question": "Chegara b bo‘lsa mos davr?",
+    "options": [
+      "n−b",
+      "b−1",
+      "n+b",
+      "0"
+    ],
+    "correct": 0,
+    "explanation": "Prefiks va suffiks orasidagi siljish n−b."
+  },
+  {
+    "id": "periods-5",
+    "question": "Fine–Wilf sharti?",
+    "options": [
+      "n≥p+q−gcd(p,q)",
+      "n≥gcd(p,q)",
+      "n=pq",
+      "n<p+q−gcd(p,q)"
+    ],
+    "correct": 0,
+    "explanation": "Yetarli uzunlik EKUB davrini kafolatlaydi."
+  },
+  {
+    "id": "periods-6",
+    "question": "`abaaba` p=3 va q=5 bo‘lsa EKUB davrmi?",
+    "options": [
+      "Yo‘q",
+      "Ha",
+      "Har doim",
+      "Satrni ko‘rmasdan ha"
+    ],
+    "correct": 0,
+    "explanation": "n=6<7, turli harflar g=1 ni rad etadi."
+  },
+  {
+    "id": "periods-7",
+    "question": "Eng kichik davr π orqali?",
+    "options": [
+      "n−π[n−1]",
+      "π[0]",
+      "π[n−1]",
+      "n+π[n−1]"
+    ],
+    "correct": 0,
+    "explanation": "Eng katta chegaradan eng kichik davr keladi."
+  },
+  {
+    "id": "periods-8",
+    "question": "Har bo‘sh bo‘lmagan satr uchun qaysi davr mavjud?",
+    "options": [
+      "n",
+      "0",
+      "1",
+      "2"
+    ],
+    "correct": 0,
+    "explanation": "n da tekshiriladigan juftlik yo‘q."
+  },
+  {
+    "id": "periods-9",
+    "question": "`ababab` ning to‘liq minimal bloki?",
+    "options": [
+      "ab",
+      "aba",
+      "abab",
+      "b"
+    ],
+    "correct": 0,
+    "explanation": "2 uzunlik 6 ni bo‘ladi va davr."
+  },
+  {
+    "id": "periods-10",
+    "question": "Barcha davrlarni Z orqali topish vaqti?",
+    "options": [
+      "O(n)",
+      "O(n²)",
+      "O(n³)",
+      "O(log n)"
+    ],
+    "correct": 0,
+    "explanation": "Z qurib har p ni bir marta tekshiramiz."
+  }
+]

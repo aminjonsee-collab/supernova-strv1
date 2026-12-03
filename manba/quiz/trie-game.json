@@ -1,0 +1,122 @@
+[
+  {
+    "id": "trie-game-1",
+    "question": "Normal play da barg qanday holat?",
+    "options": [
+      "WIN",
+      "Durang",
+      "Aniqlanmagan",
+      "LOSE"
+    ],
+    "correct": 3,
+    "explanation": "Yurish yo‘q bo‘lsa navbatdagi o‘yinchi yutqazadi."
+  },
+  {
+    "id": "trie-game-2",
+    "question": "win[v] qachon true?",
+    "options": [
+      "Terminal bo‘lsa",
+      "Chuqurlik juft",
+      "Kamida bitta LOSE farzand bor",
+      "Barcha farzand WIN"
+    ],
+    "correct": 2,
+    "explanation": "Raqibni yutqazuvchi holatga o‘tkazish kifoya."
+  },
+  {
+    "id": "trie-game-3",
+    "question": "mex({0,2,3}) nechaga teng?",
+    "options": [
+      "4",
+      "1",
+      "0",
+      "2"
+    ],
+    "correct": 1,
+    "explanation": "Bir to‘plamda yo‘q eng kichik manfiy bo‘lmagan son."
+  },
+  {
+    "id": "trie-game-4",
+    "question": "Grundy nol bo‘lsa?",
+    "options": [
+      "Yutqazuvchi holat",
+      "Har doim yutuq",
+      "Majburiy durang",
+      "Ikki yurish qolgan"
+    ],
+    "correct": 0,
+    "explanation": "Mex nol bo‘lsa nol qiymatli farzand yo‘q."
+  },
+  {
+    "id": "trie-game-5",
+    "question": "Ikki token Grundy qiymatlari 1 va 1. XOR?",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "0"
+    ],
+    "correct": 3,
+    "explanation": "Bir xil bitlar XORda bekor bo‘ladi."
+  },
+  {
+    "id": "trie-game-6",
+    "question": "Qiymatlar 2 va 1 bo‘lsa XOR?",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "0"
+    ],
+    "correct": 2,
+    "explanation": "Ikkilik yozuv 10 XOR 01 = 11."
+  },
+  {
+    "id": "trie-game-7",
+    "question": "Nega teskari tugun tartibi ishlaydi?",
+    "options": [
+      "Terminal indeksi katta",
+      "Ota farzandidan avval yaratiladi",
+      "Har tugun barg",
+      "Qirra ildizga boradi"
+    ],
+    "correct": 1,
+    "explanation": "Farzand DP qiymati ota ishlanishidan oldin tayyor."
+  },
+  {
+    "id": "trie-game-8",
+    "question": "Mex yuqori chegarasi?",
+    "options": [
+      "Farzandlar soni",
+      "Daraxt chuqurligining kvadrati",
+      "Har doim 26 dan katta",
+      "Terminal soni"
+    ],
+    "correct": 0,
+    "explanation": "d ta qiymat d+1 ta mumkin sonning hammasini qoplay olmaydi."
+  },
+  {
+    "id": "trie-game-9",
+    "question": "XOR formulasi qaysi shartda ishlaydi?",
+    "options": [
+      "Tokenlar bir-birini bloklaydi",
+      "Har safar hamma token siljiydi",
+      "Tasodifiy yurishlar",
+      "Mustaqil normal play tokenlar"
+    ],
+    "correct": 3,
+    "explanation": "Bir yurish faqat bitta mustaqil komponentni o‘zgartiradi."
+  },
+  {
+    "id": "trie-game-10",
+    "question": "Terminal va farzandli tugunda yurish mumkinmi?",
+    "options": [
+      "Faqat Grundy nol bo‘lsa",
+      "Faqat ildizda",
+      "Ha, dars qoidasi bo‘yicha",
+      "Yo‘q, har doim tugaydi"
+    ],
+    "correct": 2,
+    "explanation": "Ushbu modelda terminal emas, yurish qolmasligi yakun sharti."
+  }
+]

@@ -1,0 +1,7 @@
+trie 100 PASS
+trie-game 100 PASS
+aho-corasick 100 PASS
+aho-dp 100 PASS
+sam 100 PASS
+sam-app 100 PASS
+PASS {"seed":44026,"random":{"trie":100,"trie-game":100,"aho-corasick":100,"aho-dp":100,"sam":100,"sam-app":100},"exhaustive":510,"content":6,"quiz":60,"invalid":7}

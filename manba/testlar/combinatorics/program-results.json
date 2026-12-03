@@ -1,0 +1,80 @@
+{
+  "python": "3.13.5",
+  "java": "openjdk version \"21.0.12.1\" 2026-08-18",
+  "random_per_language": 100,
+  "method": "100 ta mustaqil oracle sinovi, maxsus testlar va CLI namuna. Yangi dasturlar uchun solve() vaqti: I/O va JVM start kirmaydi; katta testlarda tillararo javoblar solishtirildi.",
+  "results": [
+    {
+      "id": "booth",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "special_per_language": 12,
+      "exhaustive_per_language": 0,
+      "benchmark": "n=200000",
+      "python_ms": 40.948,
+      "java_ms": 25.091,
+      "benchmark_equal": true
+    },
+    {
+      "id": "booth-classic",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "special_per_language": 12,
+      "exhaustive_per_language": 1023,
+      "benchmark": "n=200000",
+      "python_ms": 83.241,
+      "java_ms": 2.069,
+      "benchmark_equal": true
+    },
+    {
+      "id": "duval",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "special_per_language": 12,
+      "exhaustive_per_language": 0,
+      "benchmark": "n=200000",
+      "python_ms": 20.474,
+      "java_ms": 8.238,
+      "benchmark_equal": true
+    },
+    {
+      "id": "duval-rotation",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "special_per_language": 12,
+      "exhaustive_per_language": 1023,
+      "benchmark": "n=200000",
+      "python_ms": 48.729,
+      "java_ms": 1.014,
+      "benchmark_equal": true
+    },
+    {
+      "id": "runs-basic",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "special_per_language": 12,
+      "exhaustive_per_language": 0,
+      "benchmark": "n=2000 (bir xil)",
+      "python_ms": 567.253,
+      "java_ms": 15.268,
+      "benchmark_equal": true
+    },
+    {
+      "id": "main-lorentz",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "special_per_language": 12,
+      "exhaustive_per_language": 1023,
+      "benchmark": "n=100000 (bir xil)",
+      "python_ms": 1792.047,
+      "java_ms": 323.324,
+      "benchmark_equal": true
+    }
+  ]
+}

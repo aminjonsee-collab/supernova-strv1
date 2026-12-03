@@ -1,0 +1,128 @@
+{
+  "python": "3.13.5",
+  "java": "openjdk version \"21.0.12.1\" 2026-08-18",
+  "random_per_language": 100,
+  "method": "100 ta mustaqil oracle sinovi, maxsus testlar va CLI namuna. Yangi dasturlar uchun solve() vaqti: I/O va JVM start kirmaydi; katta testlarda tillararo javoblar solishtirildi.",
+  "results": [
+    {
+      "id": "lcs",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "special_per_language": 7,
+      "exhaustive_per_language": 0,
+      "benchmark": "n=m=1500",
+      "python_ms": 315.066,
+      "java_ms": 49.112,
+      "benchmark_equal": true
+    },
+    {
+      "id": "lcs-linear",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "special_per_language": 7,
+      "exhaustive_per_language": 0,
+      "benchmark": "n=m=1500",
+      "python_ms": 195.915,
+      "java_ms": 27.467,
+      "benchmark_equal": true
+    },
+    {
+      "id": "edit-distance",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "special_per_language": 7,
+      "exhaustive_per_language": 0,
+      "benchmark": "n=m=1500",
+      "python_ms": 330.364,
+      "java_ms": 28.844,
+      "benchmark_equal": true
+    },
+    {
+      "id": "hirschberg-edit",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "special_per_language": 7,
+      "exhaustive_per_language": 0,
+      "benchmark": "n=m=1500",
+      "python_ms": 701.333,
+      "java_ms": 33.199,
+      "benchmark_equal": true
+    },
+    {
+      "id": "distinct-subseq",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "special_per_language": 5,
+      "exhaustive_per_language": 0,
+      "benchmark": "n=200000",
+      "python_ms": 18.946,
+      "java_ms": 4.324,
+      "benchmark_equal": true
+    },
+    {
+      "id": "subseq-target-count",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "special_per_language": 7,
+      "exhaustive_per_language": 0,
+      "benchmark": "n=m=1500",
+      "python_ms": 126.392,
+      "java_ms": 24.938,
+      "benchmark_equal": true
+    },
+    {
+      "id": "wildcard",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "special_per_language": 5,
+      "exhaustive_per_language": 0,
+      "benchmark": "n=m=1500",
+      "python_ms": 206.858,
+      "java_ms": 17.403,
+      "benchmark_equal": true
+    },
+    {
+      "id": "regex-dp",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "special_per_language": 5,
+      "exhaustive_per_language": 0,
+      "benchmark": "n=m=1500",
+      "python_ms": 171.364,
+      "java_ms": 19.041,
+      "benchmark_equal": true
+    },
+    {
+      "id": "subseq-automaton",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "special_per_language": 5,
+      "exhaustive_per_language": 0,
+      "benchmark": "n=50000, q=10000, m=20",
+      "python_ms": 100.312,
+      "java_ms": 18.379,
+      "benchmark_equal": true
+    },
+    {
+      "id": "subseq-sparse",
+      "python_random": 100,
+      "java_random": 100,
+      "cli_samples": 2,
+      "special_per_language": 5,
+      "exhaustive_per_language": 0,
+      "benchmark": "n=50000, q=10000, m=20",
+      "python_ms": 44.025,
+      "java_ms": 35.556,
+      "benchmark_equal": true
+    }
+  ]
+}

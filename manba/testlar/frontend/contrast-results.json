@@ -1,0 +1,50 @@
+[
+  {
+    "pair": "light text",
+    "contrast": 14.66
+  },
+  {
+    "pair": "light muted",
+    "contrast": 6.05
+  },
+  {
+    "pair": "light accent",
+    "contrast": 7.19
+  },
+  {
+    "pair": "light primary",
+    "contrast": 7.19
+  },
+  {
+    "pair": "light active",
+    "contrast": 5.55
+  },
+  {
+    "pair": "light green",
+    "contrast": 5.08
+  },
+  {
+    "pair": "dark text",
+    "contrast": 15.19
+  },
+  {
+    "pair": "dark muted",
+    "contrast": 8.32
+  },
+  {
+    "pair": "dark accent",
+    "contrast": 9.06
+  },
+  {
+    "pair": "dark primary",
+    "contrast": 10.29
+  },
+  {
+    "pair": "dark active",
+    "contrast": 6.91
+  },
+  {
+    "pair": "dark green",
+    "contrast": 7.3
+  }
+]

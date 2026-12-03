@@ -1,0 +1,122 @@
+[
+  {
+    "id": "lexsort-1",
+    "question": "ab va aba orasida qaysi kichik?",
+    "options": [
+      "ab",
+      "aba",
+      "Teng",
+      "Uzunligi katta bo‘lgani"
+    ],
+    "correct": 0,
+    "explanation": "To‘liq prefiks o‘zidan uzun satrdan kichik hisoblanadi."
+  },
+  {
+    "id": "lexsort-2",
+    "question": "Matn sifatida 10 va 2 qanday tartibda?",
+    "options": [
+      "10, 2",
+      "2, 10",
+      "Teng",
+      "Taqqoslanmaydi"
+    ],
+    "correct": 0,
+    "explanation": "Birinchi belgilar 1 va 2; 1 kichik, son qiymati bu yerda muhim emas."
+  },
+  {
+    "id": "lexsort-3",
+    "question": "banana ning saralangan suffiks indekslari?",
+    "options": [
+      "5 3 1 0 4 2",
+      "0 1 2 3 4 5",
+      "5 4 3 2 1 0",
+      "1 3 5 0 2 4"
+    ],
+    "correct": 0,
+    "explanation": "a, ana, anana, banana, na, nana tartibida."
+  },
+  {
+    "id": "lexsort-4",
+    "question": "aba va abc ning LCP uzunligi?",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "0"
+    ],
+    "correct": 0,
+    "explanation": "Dastlabki a,b teng, uchinchi belgi farq qiladi."
+  },
+  {
+    "id": "lexsort-5",
+    "question": "Java compareTo manfiy qiymat qaytarsa?",
+    "options": [
+      "Chap satr kichik",
+      "Chap satr katta",
+      "Ikkalasi teng",
+      "Har doim -1"
+    ],
+    "correct": 0,
+    "explanation": "Natijaning belgisi tartibni bildiradi, aniq qiymati -1 bo‘lishi shart emas."
+  },
+  {
+    "id": "lexsort-6",
+    "question": "Maksimal juft LCP ni topish uchun saralashdan keyin nima yetarli?",
+    "options": [
+      "Qo‘shni juftlar",
+      "Faqat birinchi va oxirgi",
+      "Har doim q² juft",
+      "Faqat eng uzun so‘z"
+    ],
+    "correct": 0,
+    "explanation": "Bir xil prefiksli satrlar uzluksiz blok hosil qiladi, maksimal prefiksli qo‘shnilar mavjud."
+  },
+  {
+    "id": "lexsort-7",
+    "question": "q ta uzunligi L gacha so‘zlarni taqqoslab saralash eng yomon vaqt?",
+    "options": [
+      "O(q L log q)",
+      "O(q)",
+      "O(L)",
+      "O(log q)"
+    ],
+    "correct": 0,
+    "explanation": "O(q log q) ta taqqoslash, har biri O(L) bo‘lishi mumkin."
+  },
+  {
+    "id": "lexsort-8",
+    "question": "Barqaror saralash nimani saqlaydi?",
+    "options": [
+      "Teng kalitlarning nisbiy tartibini",
+      "Faqat uzunlikni",
+      "Barcha indekslarni o‘zgarmas",
+      "Har doim xotirani O(1)"
+    ],
+    "correct": 0,
+    "explanation": "Radix sortda oldingi past ahamiyatli kalit bo‘yicha tartibni saqlash uchun barqarorlik kerak."
+  },
+  {
+    "id": "lexsort-9",
+    "question": "Barcha suffikslarni nusxalash necha belgi oladi?",
+    "options": [
+      "n(n+1)/2",
+      "n",
+      "2n",
+      "log n"
+    ],
+    "correct": 0,
+    "explanation": "Suffiks uzunliklari n,n-1,...,1; yig‘indi kvadratik."
+  },
+  {
+    "id": "lexsort-10",
+    "question": "Saralash takroriy so‘zlarni o‘chiradimi?",
+    "options": [
+      "Yo‘q",
+      "Ha",
+      "Faqat Java da",
+      "Faqat Python da"
+    ],
+    "correct": 0,
+    "explanation": "Saralash tartibni o‘zgartiradi, element sonini emas. Noyoblashtirish alohida amal."
+  }
+]

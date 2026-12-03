@@ -1,0 +1,122 @@
+[
+  {
+    "id": "anagram-1",
+    "question": "P[i][c] nimani saqlaydi?",
+    "options": [
+      "Dastlabki i belgida c soni",
+      "Faqat s[i] qiymati",
+      "Oxirgi i belgi soni",
+      "Butun satr uzunligi"
+    ],
+    "correct": 0,
+    "explanation": "P[0] bo‘sh prefiks, P[n] butun satr. Indeks belgining o‘zi emas, prefiks uzunligi."
+  },
+  {
+    "id": "anagram-2",
+    "question": "[l,r) interval chastotasi?",
+    "options": [
+      "P[r][c]-P[l][c]",
+      "P[r][c]+P[l][c]",
+      "P[r-1][c]-P[l][c]",
+      "P[l][c]-P[r][c]"
+    ],
+    "correct": 0,
+    "explanation": "Katta prefiksdan kichik prefiksni ayirish intervalni ajratadi."
+  },
+  {
+    "id": "anagram-3",
+    "question": "abacaba satrining [2,6) qismida a soni?",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "0"
+    ],
+    "correct": 0,
+    "explanation": "acab tarkibida ikki a bor; P[6][a]-P[2][a]=3-1."
+  },
+  {
+    "id": "anagram-4",
+    "question": "Qaysi ikki satr anagramma?",
+    "options": [
+      "aabc va caba",
+      "aab va abb",
+      "abc va ab",
+      "a va aaa"
+    ],
+    "correct": 0,
+    "explanation": "Har bir harfning miqdori teng bo‘lishi kerak."
+  },
+  {
+    "id": "anagram-5",
+    "question": "cbaebabacd matni va abc namunasida mos oyna soni?",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "8"
+    ],
+    "correct": 0,
+    "explanation": "cba va bac mos, boshlanishlari 0 va 6."
+  },
+  {
+    "id": "anagram-6",
+    "question": "Oyna m dan uzun bo‘lganda i qadamda qaysi indeks chiqadi?",
+    "options": [
+      "i-m",
+      "i-m+1",
+      "i+1",
+      "m-i"
+    ],
+    "correct": 0,
+    "explanation": "Yangi s[i] qo‘shilganda m pozitsiya oldingi element eng eskisidir."
+  },
+  {
+    "id": "anagram-7",
+    "question": "Prefiks jadvali n=200000, sigma=26 bo‘lsa int elementlari taxminan qancha?",
+    "options": [
+      "20.8 MB",
+      "2 MB",
+      "200 KB",
+      "200 MB"
+    ],
+    "correct": 0,
+    "explanation": "200001×26×4 bayt taxminan 20.8 million bayt, obyekt xarajati bundan tashqari."
+  },
+  {
+    "id": "anagram-8",
+    "question": "Python [[0]*26]*(n+1) nega xavfli?",
+    "options": [
+      "Qatorlar bitta ro‘yxatga havola qiladi",
+      "Massiv doim bo‘sh",
+      "Har katak string bo‘ladi",
+      "Vaqt O(n³)"
+    ],
+    "correct": 0,
+    "explanation": "Bitta qatorni o‘zgartirish barcha havolalarda ko‘rinadi; mustaqil nusxalar zarur."
+  },
+  {
+    "id": "anagram-9",
+    "question": "Paritet maskasi anagramma tengligi uchun yetarlimi?",
+    "options": [
+      "Yo‘q",
+      "Ha doim",
+      "Faqat uzunlik teng bo‘lsa",
+      "Faqat Java da"
+    ],
+    "correct": 0,
+    "explanation": "Masalan aa va bb bir xil nol parity maskaga ega, lekin chastotalari turli."
+  },
+  {
+    "id": "anagram-10",
+    "question": "Palindromga qayta tartiblash uchun necha toq chastota mumkin?",
+    "options": [
+      "Ko‘pi bilan bitta",
+      "Aynan ikkita",
+      "Har doim nol",
+      "Istalgancha"
+    ],
+    "correct": 0,
+    "explanation": "Juftlar simmetrik joylashadi, toq chastotaning faqat markazda bittasi bo‘lishi mumkin."
+  }
+]

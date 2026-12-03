@@ -1,0 +1,17 @@
+{
+  "passed": [
+    "30 masalali pagination",
+    "manba va matn filtrlari",
+    "masala tafsiloti, yashirin yechim",
+    "status, sana va izoh DOM qayta render",
+    "Chromium real pointer drag-and-drop (filtrlangan doska)",
+    "390px mobil select va overflow",
+    "390px dark DOM skrinshot",
+    "bosh sahifa, takrorlash",
+    "statistika grafiklari",
+    "holatlar tarixi",
+    "45 dars DOM integratsiyasi",
+    "DOM sinovlarida JS xatosi yo‘q"
+  ],
+  "errors": []
+}

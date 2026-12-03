@@ -1,0 +1,122 @@
+[
+  {
+    "id": "hash-1",
+    "question": "Prefiks hash boshlanishi H[0],P[0]?",
+    "options": [
+      "0,1",
+      "1,0",
+      "0,0",
+      "1,1"
+    ],
+    "correct": 0,
+    "explanation": "Bo‘sh polinom nol, nol daraja bir."
+  },
+  {
+    "id": "hash-2",
+    "question": "[l,r) uchun formula?",
+    "options": [
+      "H[r]−H[l]P[r−l] mod M",
+      "H[r]−H[l]",
+      "H[l]+H[r]",
+      "H[l]P[r]"
+    ],
+    "correct": 0,
+    "explanation": "Chap prefiksni kerakli darajada ayiramiz."
+  },
+  {
+    "id": "hash-3",
+    "question": "B=3,M=7 da `aa` hashi?",
+    "options": [
+      "4",
+      "2",
+      "6",
+      "0"
+    ],
+    "correct": 0,
+    "explanation": "1·3+1=4."
+  },
+  {
+    "id": "hash-4",
+    "question": "Hash tengligi satr tengligini kafolatlaydimi?",
+    "options": [
+      "Yo‘q",
+      "Ha",
+      "Faqat ikki modulda",
+      "Faqat 61 bitda"
+    ],
+    "correct": 0,
+    "explanation": "Kolliziya mavjud bo‘lishi mumkin."
+  },
+  {
+    "id": "hash-5",
+    "question": "2^61−1 modulida 2^61 nimaga kongruent?",
+    "options": [
+      "1",
+      "0",
+      "−1",
+      "2"
+    ],
+    "correct": 0,
+    "explanation": "M+1 bo‘lgan qiymat qoldig‘i bir."
+  },
+  {
+    "id": "hash-6",
+    "question": "Java 61 bitli ko‘paytma uchun nima kerak?",
+    "options": [
+      "Yuqori va quyi bitlar bilan kamaytirish",
+      "Oddiy int",
+      "Faqat cast",
+      "StringBuilder"
+    ],
+    "correct": 0,
+    "explanation": "Ko‘paytma 122 bitgacha chiqadi."
+  },
+  {
+    "id": "hash-7",
+    "question": "Prefiks hash q so‘rov bilan vaqt?",
+    "options": [
+      "O(n+q)",
+      "O(nq)",
+      "O(log n)",
+      "O(n²)"
+    ],
+    "correct": 0,
+    "explanation": "Tayyorgarlikdan keyin har so‘rov O(1)."
+  },
+  {
+    "id": "hash-8",
+    "question": "Turli uzunlikdagi intervallar uchun?",
+    "options": [
+      "Uzunlikni ham tekshirish",
+      "Faqat hash yetarli",
+      "Har doim teng",
+      "Faqat birinchi belgi"
+    ],
+    "correct": 0,
+    "explanation": "Hash uzunlikni mutlaq kodlamaydi."
+  },
+  {
+    "id": "hash-9",
+    "question": "Tasodifiy B ildiz chegarasi nimaga bog‘liq?",
+    "options": [
+      "Farq polinomi darajasiga va tanlov hajmiga",
+      "Faqat n=1 ga",
+      "Faqat tilga",
+      "Faqat vaqtga"
+    ],
+    "correct": 0,
+    "explanation": "Nol bo‘lmagan polinomning ildizlari soni darajadan oshmaydi."
+  },
+  {
+    "id": "hash-10",
+    "question": "Fixed B uchun ehtimol kafolatimi?",
+    "options": [
+      "Yo‘q, alohida tasodifiy tanlov kerak",
+      "Har doim 1/M",
+      "Har doim nol",
+      "Faqat Python da bor"
+    ],
+    "correct": 0,
+    "explanation": "Polinom ildizlari dalili tasodifiy asosga bog‘liq."
+  }
+]

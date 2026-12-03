@@ -1,0 +1,7 @@
+3 4
+abab
+baba
+abab
+2 2
+ab
+ba

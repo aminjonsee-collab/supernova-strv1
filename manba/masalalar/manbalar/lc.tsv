@@ -1,0 +1,224 @@
+# id|title|difficulty|lessons|hint|analysis (optional)
+13|Roman to Integer|E|encoding,parsing|Belgini o‘ngidagi qiymat bilan taqqoslang.|Kichik qiymat kattasidan oldin bo‘lsa ayiring, aks holda qo‘shing; O(n).
+14|Longest Common Prefix|E|lexsort,naive,trie,kasai,hash-lcp|Eng qisqa so‘zdan uzunroq prefiks bo‘la olmaydi.|Barcha so‘zlarni ustunlar bo‘yicha taqqoslang; birinchi farqda to‘xtang.
+20|Valid Parentheses|E|brackets,parsing|Ochuvchi qavslar uchun stek ishlating.|Yopuvchi qavs stek tepasiga mos bo‘lishi kerak; oxirida stek bo‘sh. O(n).
+28|Find the Index of the First Occurrence in a String|E|naive,prefix,kmp,zfunc,rabin-karp,shift-and|Namuna prefiks funksiyasini quring.|KMP da moslik to‘lganda i-m+1 ni qaytaring; O(n+m). Kichik chegarada sodda taqqoslash ham yetarli.
+58|Length of Last Word|E|fastio,strings|Oxirdagi bo‘shliqlarni tashlang.|Oxirdan birinchi bo‘shliqqacha belgilarni sanang; O(n).
+67|Add Binary|E|encoding,strings,parsing|Ikki satrni o‘ngdan boshlab carry bilan qo‘shing.|Har ustunda yig‘indi mod 2, keyingi carry yig‘indi // 2. O(n+m).
+125|Valid Palindrome|E|center,strings,encoding|Faqat harf-raqamlarni ikki tomondan tekshiring.|Ikki ko‘rsatkich boshqa belgilarni o‘tkazadi va kichik harfga keltirib solishtiradi. O(n).
+168|Excel Sheet Column Title|E|encoding,strings|Har raqamdan oldin sonni bittaga kamaytiring.|1-asosli 26 lik sanoqda n-1 ning qoldig‘i harfni beradi; O(log n).
+171|Excel Sheet Column Number|E|encoding,parsing|A harfiga 1 mos keladi.|Javobni 26 ga ko‘paytirib navbatdagi harf qiymatini qo‘shing.
+205|Isomorphic Strings|E|encoding,anagram|Ikki yo‘nalishli moslikni saqlang.|Har bir belgi faqat bitta belgiga va aksincha mos kelishi kerak. O(n).
+242|Valid Anagram|E|anagram,encoding|Ikki satr chastotalarini taqqoslang.|Bir satr hisoblagichini oshiring, ikkinchisinikini kamaytiring; hammasi nol bo‘lsa teng.
+290|Word Pattern|E|fastio,anagram|So‘zlarga va namuna harflariga ikki tomonlama xarita tuzing.|Tokenlar sonini tekshiring; bijektiv xarita har juftlikda saqlanishi shart.
+344|Reverse String|E|strings|Ikki chetdagi belgilarni almashtiring.|l va r uchrashguncha joyida swap qiling. O(n) vaqt, O(1) xotira.
+345|Reverse Vowels of a String|E|strings,encoding|Faqat unli belgilarni ikki ko‘rsatkich bilan toping.|Unli bo‘lmaganlarni o‘tkazing va topilgan ikkita unlini almashtiring.
+383|Ransom Note|E|anagram|Har bir kerakli belgini mavjud chastotadan ayiring.|Istalgan chastota manfiy bo‘lsa yetarli emas; O(n+m).
+387|First Unique Character in a String|E|anagram,encoding|Avval chastota, keyin indeks.|Ikkinchi yurishda chastotasi 1 bo‘lgan birinchi indeksni qaytaring.
+389|Find the Difference|E|anagram,encoding|XOR yoki chastotalar farqidan foydalaning.|Har ikki satrni XOR qilsangiz juft belgilar bekor bo‘ladi.
+392|Is Subsequence|E|subseq-automaton,strings,lcs|Namuna ko‘rsatkichini faqat teng belgida siljiting.|Matnni bir marta yurib namuna tugashini tekshiring. Ko‘p so‘rovda next jadvali quriladi.
+405|Convert a Number to Hexadecimal|E|encoding|Sonning oxirgi to‘rt bitini ajrating.|32 bitli unsigned ko‘rinishni 4 bitdan hex belgiga aylantiring.
+409|Longest Palindrome|E|anagram,center|Har belgidan juft miqdorini oling.|Barcha 2*(cnt//2) ni qo‘shing; toq qoldiq bo‘lsa markazga bitta belgi qo‘ying.
+412|Fizz Buzz|E|fastio,strings|3 va 5 ga bo‘linishni birgalikda tekshiring.|Har i uchun ikkala shart, keyin alohida shartlar, aks holda son matni.
+415|Add Strings|E|encoding,parsing,strings|O‘ngdan o‘nlik carry bilan ishlang.|Butun son turiga aylantirmay, digitlar yig‘indisi va carry hisoblang.
+434|Number of Segments in a String|E|fastio,parsing|So‘z boshlanishi bo‘shliqdan belgiga o‘tishdir.|Oldingi belgi bo‘shliq yoki indeks nol bo‘lgan harfda sanagichni oshiring.
+459|Repeated Substring Pattern|E|prefix,kmp,zfunc,periods,runs|p=n-pi[n-1] ni tekshiring.|p<n va n%p=0 bo‘lsa to‘liq takrorlanadi; O(n).
+482|License Key Formatting|E|strings,fastio|Ajratgichlarni olib tashlab, o‘ngdan guruhlang.|Katta harfga o‘tkazing; har k belgidan guruh tuzing.
+500|Keyboard Row|E|encoding,anagram|Har harfning klaviatura qatori raqamini saqlang.|So‘zdagi barcha harflar bir xil qatorga tegishlimi tekshiring.
+504|Base 7|E|encoding,strings|Qoldiqlarni teskari tartibda yozing.|Mutlaq qiymatni 7 ga bo‘lib qoldiqlarni yig‘ing; ishorani unutmang.
+520|Detect Capital|E|encoding|Katta harflar sonini hisoblang.|Hammasi katta, hammasi kichik yoki faqat birinchi katta bo‘lishi mumkin.
+521|Longest Uncommon Subsequence I|E|lcs,subseq-automaton|Ikki satr aynan tengmi?|Teng bo‘lsa -1; aks holda uzunrog‘i boshqa satrning qism ketma-ketligi bo‘la olmaydi.
+541|Reverse String II|E|strings|2k blokning birinchi k belgisini teskarilang.|Har 2k qadamda [i,min(i+k,n)) ni almashtiring.
+551|Student Attendance Record I|E|naive,runs,kmp-automaton|Ketma-ket L va jami A ni sanang.|Bitta A dan ko‘p yoki uchta ketma-ket L bo‘lsa rad eting.
+557|Reverse Words in a String III|E|strings,fastio|So‘z chegaralarini saqlab har birini teskari qiling.|Tokenlarni teskarilab bo‘shliqlar bilan birlashtiring yoki joyida intervalni aylantiring.
+599|Minimum Index Sum of Two Lists|E|fastio,anagram|Birinchi ro‘yxat so‘zlarini indeksga xaritalang.|Ikkinchi ro‘yxatdagi umumiy so‘zlar uchun indekslar yig‘indisi minimumini saqlang.
+657|Robot Return to Origin|E|encoding,fastio|Har buyruq koordinatani o‘zgartiradi.|U/D va L/R farqlarini hisoblang; ikkalasi nol bo‘lishi kerak.
+680|Valid Palindrome II|E|center,pal-dp|Birinchi farqda ikki mumkin bo‘lgan o‘chirish bor.|s[l+1:r+1] yoki s[l:r] palindromligini tekshiring; O(n).
+696|Count Binary Substrings|E|runs,window,periods|Ketma-ket bir xil bitlarning guruh uzunliklarini oling.|Qo‘shni guruhlar uchun min(prev,cur) ni yig‘ing.
+709|To Lower Case|E|encoding|ASCII katta harflar oralig‘ini ajrating.|A..Z ni a..z ga o‘tkazing; qolganini o‘zgartirmang.
+748|Shortest Completing Word|E|anagram|Kerakli harflarning chastotasini ajrating.|So‘z chastotasi talabni qoplasa, eng qisqasini tanlang.
+771|Jewels and Stones|E|encoding,anagram|Qimmatbaho belgilarni to‘plamga oling.|Toshlarning har biri to‘plamda bormi, sanang.
+796|Rotate String|E|booth,duval,kmp,periods|goal satri s+s ichida bormi?|Uzunliklar teng bo‘lsa KMP yoki oddiy qidiruv bilan tekshiring.
+804|Unique Morse Code Words|E|encoding,trie|Har harf uchun Morse kodini birlashtiring.|Kodlangan so‘zlarni set ga kiriting va hajmini oling.
+806|Number of Lines To Write String|E|encoding,strings|Joriy qator kengligi 100 dan oshmasin.|Har harf kengligini qo‘shing; oshsa yangi qator oching.
+819|Most Common Word|E|fastio,anagram,parsing|Tinish belgilarini token chegarasi deb oling.|Kichik harfga keltirib, taqiqlanmagan so‘zlar chastotasini toping.
+821|Shortest Distance to a Character|E|window,strings|Chap va o‘ngdan ikki yurish qiling.|Har pozitsiyada eng yaqin chap va o‘ng c masofalarining minimumini oling.
+824|Goat Latin|E|fastio,strings|Har bir so‘zni alohida o‘zgartiring.|Unli bilan boshlanmasa birinchi belgini oxirga o‘tkazing; talab qilingan suffiksni qo‘shing.
+830|Positions of Large Groups|E|runs,strings|Bir xil belgili maksimal bloklarni toping.|Har blok uzunligi kamida 3 bo‘lsa chegaralarini yozing.
+844|Backspace String Compare|E|strings,brackets|Orqadan o‘qiganda backspace sanagichini saqlang.|# ko‘rsa skip oshadi, boshqa belgini skip bilan tashlang; qolganlarni taqqoslang.
+859|Buddy Strings|E|anagram,strings|Farqli indekslar soni 0 yoki 2 bo‘lishi kerak.|Ikki farqda kesishma tengligini; nol farqda takroriy belgi borligini tekshiring.
+884|Uncommon Words from Two Sentences|E|fastio,anagram|Ikkala jumladagi so‘zlarni bitta chastota xaritasiga yig‘ing.|Chastotasi 1 bo‘lgan so‘zlar javob.
+917|Reverse Only Letters|E|strings,encoding|Ikki tomondan faqat harflarni tanlang.|Harf bo‘lmagan belgilar o‘z indeksida qoladi.
+925|Long Pressed Name|E|runs,window|Har bir belgi guruhini moslashtiring.|Typed guruhining belgisi bir xil va uzunligi name guruhidan kam bo‘lmasligi kerak.
+929|Unique Email Addresses|E|parsing,fastio|Faqat @ dan oldingi qismini normallashtiring.|Nuqtalarni olib tashlang, + dan keyin mahalliy qismni kesing, domenni saqlang.
+942|DI String Match|E|strings,lexsort|Qolgan sonlarning eng kichik va eng kattasini saqlang.|I uchun minimum, D uchun maksimumni tanlang; oxirida bitta son qoladi.
+944|Delete Columns to Make Sorted|E|lexsort,naive|Har ustunni alohida tekshiring.|Qo‘shni qatorlarda kamayish uchrasa shu ustunni sanang.
+3|Longest Substring Without Repeating Characters|M|window,mo|Oxirgi uchrash indeksini saqlang.|l=max(l,last[c]+1), javob=max(javob,r-l+1). O(n).
+5|Longest Palindromic Substring|M|center,manacher,pal-hash,eertree|Toq va juft markazlarni ajrating.|Kichik n da markazdan kengaytiring, katta n da Manacher radiusidan maksimal intervalni oling.
+6|Zigzag Conversion|M|strings|Qator raqami yuqori va pastga yuradi.|Har belgini joriy qatorga yozing, chekkada yo‘nalishni almashtiring.
+8|String to Integer (atoi)|M|parsing,encoding|Bo‘shliq, ishora, raqamlar va overflow ni alohida ko‘ring.|Raqamni qo‘shishdan oldin 32 bit chegarasini tekshiring.
+12|Integer to Roman|M|encoding,parsing|Katta Rim qiymatidan boshlab greedy tanlang.|900,400,90 kabi maxsus juftliklar bilan qiymatlarni kamayish tartibida ajrating.
+17|Letter Combinations of a Phone Number|M|trie,encoding|Har raqamga harflar ro‘yxati mos keladi.|DFS da har pozitsiyaga bitta harf tanlang; javob hajmiga bog‘liq.
+22|Generate Parentheses|M|brackets|Faqat yaroqli prefikslarni kengaytiring.|Ochilganlar n dan oshmasin, yopilganlar ochilganlardan oshmasin; DFS.
+38|Count and Say|M|runs,strings|Joriy satrni ketma-ket teng belgilar guruhlariga ajrating.|Har guruh uchun son+belgini yozing, n-1 marta takrorlang.
+43|Multiply Strings|M|encoding,parsing|Boshlang‘ich maktab ko‘paytirishini raqamlarda bajaring.|i+j+1 indeksiga mahsulot qo‘shing, carry tarqating; O(nm).
+49|Group Anagrams|M|anagram,lexsort|So‘zning kanonik imzosini hisoblang.|Saralangan harflar yoki 26 chastota vektori bo‘yicha guruhlang.
+71|Simplify Path|M|parsing,brackets,fastio|Slash bilan tokenlarga ajrating.|.. stekdan olib tashlaydi, . va bo‘sh token o‘tkaziladi.
+72|Edit Distance|M|edit-distance,lcs|Oxirgi belgiga ta’sir qiladigan uch amalni ajrating.|dp[i][j]=min(delete,insert,replace); teng belgida diagonal xarajati nol.
+79|Word Search|M|trie,hash-2d|Har katakdan DFS, qayta ishlatilgan katakni belgilash.|Namuna indeksi bo‘yicha 4 qo‘shnini tekshiring; orqaga qaytganda belgini tiklang.
+91|Decode Ways|M|kmp-automaton,aho-dp,parsing|Bitta va ikkita raqamli kodlarni ajrating.|dp[i] ga 1..9 va 10..26 shartlariga mos oldingi qiymatlarni qo‘shing.
+93|Restore IP Addresses|M|parsing,naive|To‘rt qismning har biri 1–3 raqam.|DFS; bosh nol va 255 chegarasini tekshiring.
+97|Interleaving String|M|lcs,edit-distance,wildcard-regex|i+j uzunlikli natija prefiksini o‘ylang.|dp[i][j] ga ikkita mumkin bo‘lgan oxirgi belgidan o‘ting.
+131|Palindrome Partitioning|M|pal-dp,center,eertree|Palindrom intervallarni oldindan belgilang.|DFS da faqat palindrom bo‘lgan prefiksni kesib qolganini rekursiv ko‘ring.
+139|Word Break|M|trie,aho-corasick,aho-dp|dp[i] prefiks bo‘linadimi degani.|Yaroqli oldingi indeksdan lug‘atdagi so‘z bilan i ga o‘ting; Trie bilan tezlashtiring.
+151|Reverse Words in a String|M|strings,fastio|So‘zlarni ajratib teskari tartibda birlashtiring.|Ortiqcha bo‘shliqlarni tashlang; O(n).
+165|Compare Version Numbers|M|lexsort,parsing|Nuqta orasidagi sonlarni taqqoslang.|Yetishmaydigan reviziya nol; bosh nollarni hisobga olmang.
+166|Fraction to Recurring Decimal|M|periods,parsing|Qoldiq birinchi uchragan indeksni saqlang.|Qoldiq takrorlansa davr boshlanishiga qavs qo‘ying.
+179|Largest Number|M|lexsort,duval,booth|a+b va b+a ni taqqoslang.|Kombinatsiyalangan tartib bilan saralang; bosh nol bo‘lsa javob 0.
+187|Repeated DNA Sequences|M|rabin-karp,hash,sam-app,runs|10 belgili oynani kodlang.|4 harfga 2 bit yetadi; 20 bitli rolling niqob bilan takrorlarni aniqlang.
+208|Implement Trie (Prefix Tree)|M|trie,trie-game|Har qirra bitta belgini ifodalaydi.|Insert yo‘lda yo‘q tugunlarni yaratadi; search oxirida terminalni tekshiradi.
+211|Design Add and Search Words Data Structure|M|trie,wildcard-regex|Nuqta uchun barcha mavjud farzandlarga tarmoqlaning.|Trie DFS; oddiy belgida bitta o‘tish, . da barcha o‘tishlar.
+227|Basic Calculator II|M|parsing|Ko‘paytirish va bo‘lish qo‘shishdan ustun.|So‘nggi term qiymatini darhol * yoki / bilan yangilang, keyin yig‘indiga qo‘shing.
+241|Different Ways to Add Parentheses|M|parsing,pal-dp|Har operatorni oxirgi bajariladigan amal deb ko‘ring.|Interval memoizatsiyasi; chap/o‘ng natijalar dekart ko‘paytmasi.
+299|Bulls and Cows|M|anagram|Avval bir xil indeksdagi raqamlarni ajrating.|Qolgan raqamlar uchun min chastotalarni yig‘ing.
+306|Additive Number|M|naive,parsing,runs|Birinchi ikkita sonning uzunligini tanlang.|Keyingi son faqat yig‘indi; bosh nollarni rad eting, katta sonlarga satr arifmetikasi.
+316|Remove Duplicate Letters|M|lexsort,duval|Monoton stekdan foydalaning.|Kattaroq tepa keyin yana uchrasa va yangi belgi kichik bo‘lsa pop qiling.
+318|Maximum Product of Word Lengths|M|anagram,shift-and|Har so‘zni 26 bitli to‘plamga aylantiring.|Niqoblar AND i nol bo‘lsa uzunliklar ko‘paytmasini maksimum qiling.
+331|Verify Preorder Serialization of a Binary Tree|M|parsing,brackets|Bo‘sh slotlar sonini saqlang.|Har token bitta slotni sarflaydi, ichki tugun ikkita qo‘shadi.
+385|Mini Parser|M|parsing,brackets|[ va ] rekursiv ro‘yxat chegaralaridir.|Raqam/ishorani o‘qing yoki qavs ichidagi elementlarni rekursiv ajrating.
+388|Longest Absolute File Path|M|parsing,fastio|Tab chuqurligi bo‘yicha prefiks uzunligini saqlang.|Faylga yetganda ota yo‘li uzunligi bilan birga maksimumni yangilang.
+394|Decode String|M|parsing,brackets|k[expr] ni rekursiv yoki stek bilan oching.|Sonni yig‘ing, ichki bo‘lakni yakunlagach k marta takrorlang.
+395|Longest Substring with At Least K Repeating Characters|M|window,anagram|Turli harflar sonini belgilab oyna yuring.|Har d=1..26 uchun aynan d turli harf va kamida k chastotali d harf bo‘lgan oynani toping.
+402|Remove K Digits|M|lexsort,strings|Monoton o‘suvchi stek.|Katta tepa keyingi kichik raqamdan oldin tursa, k mavjudligida o‘chiring.
+423|Reconstruct Original Digits from English|M|anagram,encoding|Ba’zi raqam nomlarida yagona harf bor.|z,w,u,x,g orqali juft raqamlarni ajratib, qolganlarini chastotadan ayiring.
+424|Longest Repeating Character Replacement|M|window,anagram|Oyna uzunligi minus maksimal chastota k dan oshmasin.|Oynani kengaytirib, shart buzilganda chapni siljiting.
+438|Find All Anagrams in a String|M|anagram,window,mo|Namuna uzunligidagi chastota oynasi.|Har qadamda kiruvchi/chiqayotgan belgini yangilang; chastota vektori tengligini tekshiring.
+443|String Compression|M|strings,runs|Ketma-ket teng guruhlarni joyida yozing.|Belgi va guruh sonining raqamlarini write ko‘rsatkichiga yozing.
+451|Sort Characters By Frequency|M|anagram,lexsort|Belgi chastotalarini saralang.|Katta chastotadan kichigiga belgini kerakli marta takrorlang.
+467|Unique Substrings in Wraparound String|M|runs,distinct-subseq,sam-app|Har oxirgi harf uchun maksimal uzluksiz uzunlikni saqlang.|Ketma-ket siklik alifbo mos bo‘lsa cur++; maxLen[c] yig‘indisi javob.
+468|Validate IP Address|M|parsing,fastio|IPv4 va IPv6 ni alohida grammatikada tekshiring.|Segmentlar soni, uzunligi, bosh nol va belgilar alifbosini tekshiring.
+474|Ones and Zeroes|M|anagram,lcs|Har satrning nol va bir soni — ikkita resurs.|Ikki o‘lchamli 0/1 knapsackni teskari indekslarda yangilang.
+481|Magical String|M|runs,strings|Guruh uzunliklarini satrning o‘zidan oling.|Ikki ko‘rsatkich bilan navbatdagi 1 yoki 2 guruhini yarating.
+516|Longest Palindromic Subsequence|M|pal-dp,lcs|Intervaldagi oxirgi ikki belgi tengmi?|Teng bo‘lsa ichki interval+2, aks holda ikki qisqa interval maksimumi.
+522|Longest Uncommon Subsequence II|M|subseq-automaton,lcs|Har nomzodni boshqa barcha satrga tekshiring.|Uzunlik bo‘yicha kamayishda yuring; greedy subsequence test bilan birinchi yaroqlisini oling.
+524|Longest Word in Dictionary through Deleting|M|subseq-automaton,lexsort|Lug‘at so‘zini subsequence sifatida tekshiring.|Eng uzun yaroqli so‘z, tengda leksikografik minimum. Next jadvali yordam beradi.
+537|Complex Number Multiplication|M|parsing|Haqiqiy va mavhum qismlarni ajrating.|(a+bi)(c+di)=(ac-bd)+(ad+bc)i.
+539|Minimum Time Difference|M|parsing,lexsort,booth|Soatlarni minutlarga aylantiring.|Saralang, qo‘shni farqlar va kun chegarasidagi siklik farqni tekshiring.
+556|Next Greater Element III|M|lexsort,strings|O‘ngdan birinchi ko‘tariluvchi juftni toping.|Keyingi permutatsiya: pivotni keyingi katta bilan almashtirib suffiksni teskarilang; overflow ni tekshiring.
+567|Permutation in String|M|anagram,window,rabin-karp|Teng uzunlikli oynaning chastota vektorini solishtiring.|Kiruvchi va chiquvchi belgilarni O(1) yangilang; 26 harfda O(n).
+583|Delete Operation for Two Strings|M|lcs,edit-distance|Ikkala satrda qoladigan umumiy qism ketma-ketlik maksimal bo‘lsin.|n+m-2*LCS — minimal o‘chirish soni.
+592|Fraction Addition and Subtraction|M|parsing|Har kasrni ishora bilan o‘qing.|Surat/maxrajni umumiy maxrajga keltirib qo‘shing; gcd bilan qisqartiring.
+606|Construct String from Binary Tree|M|parsing,brackets|Preorder bilan qavslarni boshqaring.|O‘ng farzand bor, chap yo‘q bo‘lsa bo‘sh qavs kerak.
+609|Find Duplicate File in System|M|fastio,hash,parsing|Fayl mazmunini kalit qilib guruhlang.|Yo‘l va content tokenlarini ajrating, bir xil content uchun barcha yo‘lni saqlang.
+640|Solve the Equation|M|parsing|x koeffitsiyenti va doimiy hadlarni alohida yig‘ing.|Ikki tomonni bir tomonga o‘tkazing; ax=b holatlarini ajrating.
+647|Palindromic Substrings|M|center,manacher,eertree,pal-hash|Markaz radiuslarining yig‘indisi kerak.|Toq va juft markazlar radiusini sanang; Manacher O(n).
+648|Replace Words|M|trie,aho-corasick|Eng qisqa terminal prefiksni qidiring.|Har so‘zda Trie bo‘ylab yuring, birinchi terminalda to‘xtang.
+649|Dota2 Senate|M|strings,booth,trie-game|Ikki guruhning navbat indekslarini saqlang.|Kichik indeks katta indeksni chiqaradi, g‘olib indeksga n qo‘shib qayta navbatga kiradi.
+676|Implement Magic Dictionary|M|trie,naive,shift-and|Aynan bitta belgi farq qilishi kerak.|Trie DFS da farqlar sonini saqlang yoki bir pozitsiyali wildcard imzolarini guruhlang.
+677|Map Sum Pairs|M|trie,anagram|Prefiks bo‘yicha qiymat yig‘indisini tugunlarda saqlang.|Kalit yangilansa eski qiymatdan farqni barcha prefiks tugunlariga qo‘shing.
+678|Valid Parenthesis String|M|brackets,wildcard-regex|Mumkin balanslarning min va max qiymati.|* uch xil bo‘lishi mumkin; max manfiy bo‘lsa rad, oxirida min nol bo‘lsin.
+686|Repeated String Match|M|periods,kmp,zfunc,rabin-karp,booth|Yetarlicha a ni takrorlab b ni qidiring.|ceil(m/n) va yana bitta takrorni tekshiring; KMP bilan qidiring.
+692|Top K Frequent Words|M|anagram,lexsort,trie|Chastota kamayish, tengda so‘z o‘sish tartibi.|Xarita va comparator yoki heap ishlating.
+712|Minimum ASCII Delete Sum for Two Strings|M|lcs,edit-distance,encoding|LCS ni vaznli qiling.|DP da teng belgining ASCII vaznini saqlash yoki o‘chirish xarajatini minimallashtirish.
+720|Longest Word in Dictionary|M|trie,lexsort,trie-game|Faqat barcha prefikslari terminal bo‘lgan yo‘lga kiring.|Trie DFS; uzunlik va leksikografik tartib bilan eng yaxshisini tanlang.
+722|Remove Comments|M|parsing,kmp-automaton,fastio|Qator va blok kommentari holatlarini ajrating.|// qolgan qatorni, /* ... */ ichki bo‘lakni olib tashlaydi; blok holati qatorlar bo‘ylab saqlanadi.
+763|Partition Labels|M|window,anagram|Har belgi oxirgi uchragan indeksini saqlang.|Oynaning o‘ng chegarasini max(last[c]) bilan yangilang; i==r da kesing.
+767|Reorganize String|M|anagram,strings|Eng ko‘p uchraydigan harfni qo‘shni teng bo‘lmasdan joylashtiring.|Max heap va oldingi harfni vaqtincha ushlab turing; maxCnt <= (n+1)/2.
+777|Swap Adjacent in LR String|M|strings,window|X larni tashlagandagi L/R tartibi teng bo‘lsin.|L faqat chapga, R faqat o‘ngga siljishi mumkin; mos indekslarni tekshiring.
+784|Letter Case Permutation|M|encoding,strings|Faqat harflarda ikkita tanlov bor.|DFS yoki bitmask bilan barcha registr variantlarini yarating.
+791|Custom Sort String|M|lexsort,anagram|Belgilar uchun buyurtma rankini belgilang.|Chastotalarni order tartibida chiqarib, qolganlarini oxiriga qo‘ying.
+792|Number of Matching Subsequences|M|subseq-automaton,trie|So‘zlarni kutayotgan keyingi belgisi bo‘yicha guruhlang.|Matn belgisi kelganda shu guruhni keyingi holatga ko‘chiring yoki next jadvali ishlating.
+809|Expressive Words|M|runs,periods|Har ikki satrning guruhlarini taqqoslang.|Guruh belgisi teng, uzunlik teng yoki asosiy guruh kamida 3 va qisqaroq nomzod bo‘lishi kerak.
+811|Subdomain Visit Count|M|parsing,fastio,trie|Har domenning nuqtadan keyingi suffikslarini ajrating.|Har suffiksga berilgan sonni qo‘shing.
+816|Ambiguous Coordinates|M|parsing,naive|Qavs ichidagi raqamlarni ikki qismga ajrating.|Har qism uchun haqiqiy o‘nli nuqta joylarini tekshiring; bosh/oxir nol qoidalari.
+820|Short Encoding of Words|M|trie,suffix-tree,lexsort|Suffikslarni prefikslarga aylantirish uchun so‘zlarni teskarilang.|Teskari Trie barglarining uzunligi+1 yig‘indisi javob.
+831|Masking Personal Information|M|parsing,strings|Email va telefonni ajrating.|Belgilarni normallashtiring va talab qilingan qismlarni yulduz bilan almashtiring.
+833|Find And Replace in String|M|naive,strings|Har almashtirishni asl satrga nisbatan tekshiring.|Indekslar tartibida mos bo‘laklarni almashtiring, o‘zgarmagan oraliqlarni nusxalang.
+838|Push Dominoes|M|window,strings|L va R kuchlari orasidagi intervallarni ko‘ring.|Qarama-qarshi kuchlar o‘rtaga qarab keladi; bir xil yo‘nalishdagi segment to‘liq to‘ladi.
+842|Split Array into Fibonacci Sequence|M|parsing,naive|Dastlabki ikki sonni tanlash qolganini belgilaydi.|Yig‘indi keyingi bo‘lakka mos bo‘lishi, 32 bitga sig‘ishi kerak.
+848|Shifting Letters|M|encoding,anagram|Suffiks siljishlarining yig‘indisini hisoblang.|O‘ngdan yurib jami mod 26 ni yangilang.
+856|Score of Parentheses|M|brackets,parsing|Ichki () juftining qiymati chuqurlikka bog‘liq.|Stek yoki balans bilan har bevosita () uchun 2^depth qo‘shing.
+880|Decoded String at Index|M|parsing,runs|Katta dekodlangan satrni yaratmang.|Uzunlikni hisoblab, teskari yurishda k ni uzunlikka modullang.
+890|Find and Replace Pattern|M|encoding,anagram|Bijektiv moslik yoki birinchi uchrash ranklari.|Har so‘zni namuna bilan ikki tomonlama moslashtiring.
+893|Groups of Special-Equivalent Strings|M|anagram,lexsort|Juft va toq indekslar mustaqil saralanadi.|Har so‘z uchun ikki chastota imzosini tuzing, turli imzolarni sanang.
+916|Word Subsets|M|anagram|B ro‘yxatidagi harf talablarining maksimumini oling.|A so‘zi barcha 26 maksimum talabini qoplashi kerak.
+921|Minimum Add to Make Parentheses Valid|M|brackets|Balans manfiy bo‘lsa ochuvchi kerak.|Yetishmayotgan ochuvchilar va yakuniy yopuvchilar sonini yig‘ing.
+926|Flip String to Monotone Increasing|M|kmp-automaton,aho-dp|Javob 0 lar prefiksi va 1 lar suffiksidan iborat.|Har kesimda chapdagi 1 va o‘ngdagi 0 sonini minimallashtiring yoki ikki holatli DP.
+937|Reorder Data in Log Files|M|fastio,lexsort|Raqamli loglar tartibini saqlang.|Harfli loglarni content, keyin identifier bo‘yicha barqaror saralang.
+949|Largest Time for Given Digits|M|encoding,naive|24 ta permutatsiyani tekshirish yetarli.|Soat 0..23, minut 0..59 bo‘lgan maksimal juftni tanlang.
+10|Regular Expression Matching|H|wildcard-regex,parsing,kmp-automaton|x* nol marta yoki yana bitta mos belgini yutadi.|DP da dp[i][j-2] yoki atom mos bo‘lsa dp[i-1][j]; oddiy atom diagonal o‘tish.
+30|Substring with Concatenation of All Words|H|window,anagram,rabin-karp,aho-corasick|So‘z uzunligi bo‘yicha boshlanish qoldiqlarini ajrating.|Har qoldiqda so‘z tokenlari chastota oynasini yuriting, ortiqcha tokenlarni chapdan chiqarib boring.
+32|Longest Valid Parentheses|H|brackets,pal-dp|Yaroqsiz chegarani saqlaydigan stek.|Yopuvchi qavsda pop, bo‘sh stekda indeksni yangi baza qiling; maksimal masofani oling.
+44|Wildcard Matching|H|wildcard-regex,kmp-automaton|* bo‘sh bo‘lak yoki yana bitta belgini yutadi.|dp[i][j]=dp[i][j-1] OR dp[i-1][j] yulduz uchun; ? yoki teng belgida diagonal.
+65|Valid Number|H|parsing,kmp-automaton|Son grammatikasini ishora, mantissa va exponentga ajrating.|Har komponentda kamida kerakli raqamlar mavjudligini va butun token tugashini tekshiring.
+68|Text Justification|H|fastio,strings|Qatorga sig‘adigan maksimal so‘zlarni oling.|Bo‘shliqlarni teng taqsimlang, ortiqchasini chapga bering; oxirgi qator alohida.
+76|Minimum Window Substring|H|window,anagram|Talab vektori qoplangach chapni qisqartiring.|Qondirilgan talablar sonini saqlab, har yaroqli oynada uzunlik minimumini yangilang.
+87|Scramble String|H|lcs,wildcard-regex|Ikki bo‘lakning uzunligi va chastotasi bir xil bo‘lishi zarur.|Interval DP har kesimda almashtirilgan va almashtirilmagan variantlarni tekshiradi.
+115|Distinct Subsequences|H|distinct-subseq,lcs|Target DP ni o‘ngdan chapga yangilang.|Har s belgisi target[j-1] ga teng bo‘lsa dp[j]+=dp[j-1]; dp[0]=1.
+126|Word Ladder II|H|trie,edit-distance|Faqat bitta harf farqli qo‘shnilar grafigini quring.|BFS minimal masofa, ota ro‘yxatidan barcha minimal yo‘llarni tiklang.
+127|Word Ladder|H|edit-distance,trie|Bitta belgi o‘zgarishi graf qirrasi.|BFS yoki ikki tomonlama BFS, wildcard imzolar bilan qo‘shnilar.
+132|Palindrome Partitioning II|H|pal-dp,eertree,center|Palindrom bo‘laklar bo‘yicha prefiks DP.|dp[r+1]=min(dp[l]+1) barcha palindrom [l,r] uchun; bo‘laklar sonidan 1 ayiring.
+140|Word Break II|H|trie,aho-corasick,aho-dp|Lug‘at mosliklari DAG qirralaridir.|Memoizatsiya va Trie orqali barcha yaroqli segmentatsiyalarni tiklang.
+212|Word Search II|H|trie,hash-2d,aho-corasick|So‘zlar uchun bitta Trie, doskada DFS.|Joriy Trie o‘tishi yo‘q bo‘lsa yo‘lni darhol kesing; terminalda javob yozing.
+214|Shortest Palindrome|H|prefix,kmp,zfunc,manacher,pal-hash|Eng uzun palindrom prefiksni toping.|s+# +reverse(s) ning oxirgi pi qiymati palindrom prefiks; qolgan suffiksni teskari qilib boshiga qo‘shing.
+224|Basic Calculator|H|parsing,brackets|Qavslar va unary minus uchun rekursiv qoidalar.|Expr ni termlar yig‘indisi sifatida o‘qing, qavsda rekursiya qiling.
+273|Integer to English Words|H|parsing,fastio|Sonni uch raqamli guruhlarga ajrating.|Har guruhni hundred/tens/units bilan yozib masshtab nomini qo‘shing.
+282|Expression Add Operators|H|parsing,naive|Oxirgi ko‘paytma hissasini alohida saqlang.|DFS da raqamli bo‘lak va operator tanlang; * da oxirgi termni almashtiring.
+301|Remove Invalid Parentheses|H|brackets,pal-dp|Minimal o‘chirish uchun BFS qatlamlari.|Har qatlamda yaroqli satrlarni tekshiring; birinchi yaroqli qatlamda to‘xtang.
+336|Palindrome Pairs|H|trie,pal-hash,manacher|So‘zning palindrom prefiksi yoki suffiksi orqali juftni qidiring.|Teskari so‘zlar Trie yoki hash xaritasida, barcha bo‘linishlarni tekshiring.
+420|Strong Password Checker|H|runs,encoding|Takroriy bloklarning uzunligi mod 3 muhim.|Yetishmaydigan belgilar sinfini, uzunlik va takrorlarni hisoblang; o‘chirishlarni samarali taqsimlang.
+466|Count The Repetitions|H|periods,subseq-automaton,kmp-automaton|s1 blokidan keyin s2 ko‘rsatkichi holatini saqlang.|Holat takrorlanganda sikl bo‘yicha ko‘p blokni birdan o‘tkazing.
+472|Concatenated Words|H|trie,aho-corasick,aho-dp|So‘zni kamida ikki lug‘at bo‘lagiga ajratish kerak.|Uzunlik bo‘yicha saralab oldingi so‘zlardan Trie/DP bilan bo‘linishni tekshiring.
+514|Freedom Trail|H|booth,edit-distance|Har kerakli harfning halqadagi barcha pozitsiyalarini oling.|DP o‘tish xarajati min(abs(i-j),n-abs(i-j))+1.
+564|Find the Closest Palindrome|H|center,pal-hash|Sonning birinchi yarmini o‘zgartirib akslantiring.|Prefiks-1, prefiks, prefiks+1 va 10^k chegaralari nomzodlarini solishtiring.
+591|Tag Validator|H|parsing,brackets|Taglar steki va CDATA holati kerak.|Ochish/yopish nomlarini tekshiring, CDATA ni alohida o‘tkazing, bitta ildizni majburlang.
+639|Decode Ways II|H|wildcard-regex,kmp-automaton,aho-dp|* uchun har bir mumkin raqamni kombinatorik sanang.|Bir va ikki raqamli valid kodlar soni bilan oldingi DP larni ko‘paytiring.
+664|Strange Printer|H|pal-dp,lcs|Bir xil belgilarni bir amalda bosish mumkin.|Interval DP; teng belgida bosish amallarini birlashtirishni ko‘ring.
+691|Stickers to Spell Word|H|anagram,distinct-subseq|Qolgan harflar chastotasi holat bo‘lsin.|Memoizatsiya yoki target indekslari bitmask DP, har stiker bilan holatni qisqartiring.
+730|Count Different Palindromic Subsequences|H|pal-dp,distinct-subseq,eertree|Teng chekka belgilar orasidagi takrorlarni ajrating.|Interval DP da 2*ichki son va birinchi/oxirgi teng belgi orqali takrorlarni ayiring.
+736|Parse Lisp Expression|H|parsing,brackets|Qavsli ifoda va o‘zgaruvchi scope larini ajrating.|Rekursiv parser, let uchun mahalliy muhit, add/mult uchun ikkita operand.
+745|Prefix and Suffix Search|H|trie,suffix-array,hash-lcp|Suffiks va prefiksni ajratgich bilan birlashtiring.|Har so‘z suffiksi+# +so‘z ko‘rinishlarini Trie ga yozing; maksimal indeksni saqlang.
+761|Special Binary String|H|brackets,duval,lexsort|Maxsus satr balansli qavsga o‘xshaydi.|Nol balansdagi bloklarni ajrating, ichini rekursiv maksimal qilib, bloklarni kamayishda saralang.
+828|Count Unique Characters of All Substrings of a Given String|H|anagram,mo,sam-app|Har belgi uchrashi qancha intervalda yagona bo‘ladi?|Oldingi va keyingi shu belgi indekslari orqali (i-prev)*(next-i) ni yig‘ing.
+839|Similar String Groups|H|naive,anagram|Ikki satr orasidagi farqlar soni 0 yoki 2.|Mos juftlarni DSU bilan birlashtirib komponentlarni sanang.
+854|K-Similar Strings|H|edit-distance,anagram|Birinchi nomos indeksni keyingi mos belgi bilan tuzating.|BFS minimal swap; faqat birinchi farqni tuzatadigan yurishlarni yarating.
+899|Orderly Queue|H|booth,duval,lexsort|k=1 da faqat rotatsiyalar; k>1 da istalgan permutatsiya.|k=1 uchun minimal rotatsiya, aks holda saralash.
+906|Super Palindromes|H|center,naive|Palindrom ildizlarni yasash osonroq.|Chegaragacha toq/juft palindrom ildizlar yaratib, kvadratini tekshiring.
+936|Stamping The Sequence|H|naive,shift-and|Teskari jarayonda mos stamp bo‘laklarini o‘chiring.|Har oynani qolgan belgilar bilan tekshirib ? ga aylantiring; hammasi o‘chsa javobni teskarilang.
+940|Distinct Subsequences II|H|distinct-subseq,subseq-automaton|Oxirgi belgi bo‘yicha takrorlangan hissani ayiring.|D=2D-last[c], last[c]=eski D; bo‘sh ketma-ketlikni ayiring.
+943|Find the Shortest Superstring|H|prefix,kmp,hash-lcp,lcs|So‘zlar orasidagi suffiks-prefiks overlap ni hisoblang.|Bitmask DP da oxirgi so‘z va ishlatilgan so‘zlar bo‘yicha maksimal overlap, ota orqali tiklash.
+1408|String Matching in an Array|E|naive,kmp,aho-corasick,suffix-tree|Har so‘zni boshqa uzunroq so‘zda qidiring.|Kichik chegarada barcha juftlikni tekshiring; ko‘p namunada AC mumkin.
+1455|Check If a Word Occurs As a Prefix of Any Word in a Sentence|E|fastio,naive,trie,prefix|Har so‘zning boshini namuna bilan solishtiring.|Tokenlarni chapdan o‘ngga tekshiring, birinchi mos so‘zning bir asosli indeksini qaytaring.
+1668|Maximum Repeating Substring|E|periods,runs,kmp,zfunc|word ning takrorlangan nusxalari sequence ichida bo‘lsin.|Har boshlanish uchun ketma-ket word bloklarini sanang yoki dp[i]=dp[i-m]+1.
+2185|Counting Words With a Given Prefix|E|trie,naive,prefix|Har so‘zning dastlabki p belgisini tekshiring.|Bitta so‘rovda bevosita tekshirish, ko‘p so‘rovda Trie hisoblagichlari.
+1023|Camelcase Matching|M|subseq-automaton,wildcard-regex|Namuna ko‘rsatkichi va ortiqcha katta harflar.|Tengda siljing; nomos katta harf rad etadi, nomos kichik harf o‘tkaziladi.
+1764|Form Array by Concatenating Subarrays of Another Array|M|kmp,naive,zfunc,shift-and|Guruhlarni ketma-ket bir-biriga to‘qnashmaydigan qilib qidiring.|Har guruhni oldingisi tugagan joydan KMP bilan birinchi moslikka qadar qidiring.
+1392|Longest Happy Prefix|H|prefix,kmp,zfunc,hash,periods|Oxirgi pi qiymati aynan kerakli chegara.|pi[n-1] uzunlikdagi prefiksni chiqaring; O(n).
+2301|Match Substring After Replacement|H|shift-and,naive,fft-wildcard|Har namuna belgisi uchun ruxsat etilgan matn belgilarini tuzing.|Har siljishda ruxsat matritsasini tekshiring yoki har matn belgisiga bit niqob yasang.
+2430|Maximum Deletions on a String|H|zfunc,hash-lcp,runs,kasai|Har suffiks boshidagi ikkita teng bo‘lakni aniqlang.|dp[i]=1+max(dp[i+k]) agar LCP(i,i+k)>=k; O(n²) LCP jadvali yoki har suffiks Z bilan.
+2851|String Transformation|H|kmp,booth,duval,periods|s+s da t ga teng rotatsiyalar sonini toping.|Rotatsiya teng/nomos ikki holatli matritsa bilan k amal sonini darajalang; identik rotatsiya amali taqiqlangan.
+1397|Find All Good Strings|H|kmp-automaton,aho-dp,wildcard-regex|Taqiqlangan evil prefiksi holatini digit DP ga qo‘shing.|dp[pos][matched][tightLow][tightHigh], to‘liq evil holatini rad eting; modulo.
+2223|Sum of Scores of Built Strings|H|zfunc,kasai,hash-lcp,suffix-app|Har suffiksning s bilan LCP sini yig‘ing.|Z massivi yig‘indisi+n javob; O(n).
+1032|Stream of Characters|H|aho-corasick,trie,kmp-automaton|Oqimning oxirida lug‘atdagi so‘z tugaydimi?|AC avtomati holatini har belgi bilan yangilang, failure chiqishlarini terminalga qo‘shing. Teskari Trie ham mumkin.
+1268|Search Suggestions System|M|trie,lexsort|So‘zlarni leksikografik saralab prefiks diapazonini toraytiring.|Har yangi belgi uchun ikkilik qidiruv yoki Trie da birinchi uchta so‘zni saqlash.
+2261|K Divisible Elements Subarrays|M|trie,sam-app,hash|Har boshlanishdan k ta bo‘linadigan element chegarasigacha boring.|Trie ga yaroqli intervalni kiritib yangi tugunlarni sanang; O(n²).
+2452|Words Within Two Edits of Dictionary|M|naive,shift-and,fft-wildcard|Teng uzunlikdagi so‘zlar Hamming masofasini o‘lchang.|Har nomzod uchun lug‘atdagi so‘z bilan farqlar soni <=2 bo‘lsa qabul qiling.
+2707|Extra Characters in a String|M|trie,aho-corasick,aho-dp|Har prefiks uchun tashlab ketilgan belgilar minimumi.|dp[i+1]=dp[i]+1; Trie orqali topilgan lug‘at bo‘laklariga nol xarajatli o‘tish.
+1316|Distinct Echo Substrings|H|runs,hash-lcp,suffix-app,hash|Yarimlari teng bo‘lgan juft uzunlikli bo‘laklarni ajrating.|Har (i,p) uchun hash bilan s[i:i+p] va s[i+p:i+2p] ni tekshirib, teng bo‘lak imzosini set ga oling.
+2416|Sum of Prefix Scores of Strings|H|trie,kasai,sam-app|Har Trie tugunida shu prefiksdan o‘tgan so‘zlar soni.|Har so‘z yo‘lidagi chastotalarni yig‘ing; O(jami uzunlik).
+2977|Minimum Cost to Convert String II|H|trie,aho-dp,hash-lcp|Almashtiriladigan bo‘laklarni identifikatorga aylantiring.|Bir xil uzunlikdagi qoidalar uchun eng qisqa yo‘l, keyin prefiks DP; Trie bo‘laklarni topadi.
+718|Maximum Length of Repeated Subarray|M|lcs,hash-lcp,sam-app,suffix-app|Uzunlik bo‘yicha mavjudlik monoton.|DP diagonal bo‘yicha uzluksiz tenglik yoki hash+binary search.
+1461|Check If a String Contains All Binary Codes of Size K|M|hash,shift-and,rabin-karp|k bitli siljuvchi niqob.|Har oyna kodini set ga qo‘ying; hajm 2^k ga yetadimi.
+1044|Longest Duplicate Substring|H|suffix-array,kasai,sam,sam-app,hash-lcp,suffix-tree|Takrorlangan bo‘lak uzunligi bo‘yicha monotonlik.|SA+Kasai maksimum LCP ni topadi; alternativ hash+binary search, kolliziyani nazorat qiling.
+1147|Longest Chunked Palindrome Decomposition|H|pal-hash,hash-lcp,duval|Eng qisqa teng prefiks va suffiksni ajrating.|Ikki tomondan hashni kengaytiring, tenglikda ikkita bo‘lakni olib qolganiga o‘ting.
+1923|Longest Common Subpath|H|hash-lcp,sam-app,suffix-array|Umumiy bo‘lak uzunligi monoton.|Har yo‘l uchun rolling hash set, kesishmani hisoblab binary search qiling; collision ehtimoli bor.
+1960|Maximum Product of the Length of Two Palindromic Substrings|H|manacher,pal-hash,eertree|Har kesimning ikki tomonidagi maksimal toq palindromlar.|Manacher radiuslaridan prefiks/suffiks maksimumlarini hosil qilib ko‘paytmani maksimum qiling.
+2156|Find Substring With Given Hash Value|H|hash,rabin-karp|O‘ngdan chapga rolling hash yuring.|Har yangi chap belgida hashni base ga ko‘paytirib qo‘shing, uzoqlashgan belgining k-darajali hissasini ayiring.
+292|Nim Game|E|trie-game|To‘rtga bo‘linadigan holatlarni kuzating.|1–3 tosh olish mumkin; n mod 4 nol bo‘lsa yutqaziladi, qolganida raqibga to‘rt karrasi qoldiring.
+464|Can I Win|M|trie-game|Tanlangan sonlarni bitmask bilan ifodalang.|Har ishlatilmagan sonni sinang; raqib yutqazadigan maska mavjud bo‘lsa joriy holat yutuqli. Memoizatsiya qiling.
+877|Stone Game|M|trie-game|Intervalda ikki chekkadagi tanlovni solishtiring.|dp[l][r] maksimal hisob farqi: max(a[l]−dp[l+1][r], a[r]−dp[l][r−1]); belgi g‘olibni bildiradi.
+1025|Divisor Game|E|trie-game|Juft va toq holatlarni ajrating.|Juft sondan 1 ayirib toqqa o‘ting; toq sonning barcha bo‘luvchilari toq, natija juft.
+1406|Stone Game III|H|trie-game|Suffiks uchun optimal hisob farqini hisoblang.|dp[i] = max(birinchi k tosh yig‘indisi − dp[i+k]), k=1..3; dp[0] belgisi g‘olibni beradi.
+304|Range Sum Query 2D - Immutable|M|hash-2d|To‘rt prefiks orqali to‘rtburchakni ajrating.|Ikki o‘lchamli prefiks yig‘indi quring; inclusion-exclusion yordamida O(1) so‘rov.
+1074|Number of Submatrices That Sum to Target|H|hash-2d|Ikki qator chegarasini mahkamlab matritsani massivga siqing.|Ustun yig‘indilari uchun prefiks yig‘indi chastotasini hash map da saqlang; barcha qator juftliklari bo‘yicha qo‘shing.
+1292|Maximum Side Length of a Square with Sum Less than or Equal to Threshold|M|hash-2d|Kvadrat yig‘indisini O(1) da hisoblang.|2D prefiks bilan har o‘lchamni tekshiring; manfiy bo‘lmagan elementlarda o‘lcham bo‘yicha binary search mumkin.

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "suffix-app-1",
+    "question": "Turli bo‘laklar soni formulasi?",
+    "options": [
+      "max(LCP)",
+      "sum(SA)",
+      "n(n+1)/2−sum(LCP)",
+      "n²+sum(LCP)"
+    ],
+    "correct": 2,
+    "explanation": "Har suffiks oldingi qo‘shni bilan umumiy prefikslarini qayta sanamaydi."
+  },
+  {
+    "id": "suffix-app-2",
+    "question": "banana da turli bo‘laklar soni?",
+    "options": [
+      "6",
+      "15",
+      "10",
+      "21"
+    ],
+    "correct": 1,
+    "explanation": "21 intervaldan takroriy prefikslarning 6 hissasi ayiriladi."
+  },
+  {
+    "id": "suffix-app-3",
+    "question": "r-blokning hajmi?",
+    "options": [
+      "n−SA[r]−h",
+      "n−h+1",
+      "SA[r]+h",
+      "h"
+    ],
+    "correct": 0,
+    "explanation": "h oldingi suffiks bilan umumiy uzunlik."
+  },
+  {
+    "id": "suffix-app-4",
+    "question": "k blok ichida bo‘lsa javob uzunligi?",
+    "options": [
+      "n−k",
+      "h+k",
+      "k−1",
+      "h−k"
+    ],
+    "correct": 1,
+    "explanation": "k bir asosli yangi prefiks raqami."
+  },
+  {
+    "id": "suffix-app-5",
+    "question": "banana ning sakkizinchi turli bo‘lagi?",
+    "options": [
+      "banana",
+      "anana",
+      "na",
+      "ban"
+    ],
+    "correct": 3,
+    "explanation": "Birinchi besh a-blokdan keyin b, ba, ban keladi."
+  },
+  {
+    "id": "suffix-app-6",
+    "question": "Eng uzun takror, ustma-ust tushish mumkin bo‘lsa?",
+    "options": [
+      "n/2",
+      "min(LCP)",
+      "max(LCP)",
+      "SA[0]"
+    ],
+    "correct": 2,
+    "explanation": "Qo‘shni suffikslarning eng katta umumiy prefiksi aniq ikki uchrash beradi."
+  },
+  {
+    "id": "suffix-app-7",
+    "question": "Kamida k marta uchrash uchun LCP oynasi uzunligi?",
+    "options": [
+      "n−k",
+      "k+1",
+      "2k",
+      "k−1"
+    ],
+    "correct": 3,
+    "explanation": "k ta suffiks orasida k−1 qo‘shni LCP bo‘ladi."
+  },
+  {
+    "id": "suffix-app-8",
+    "question": "Ikki satr LCS substring uchun qanday suffiks juftlari?",
+    "options": [
+      "Faqat sentinel bilan boshlanuvchilar",
+      "Tasodifiy ikkita",
+      "Turli manbali qo‘shnilar",
+      "Faqat bitta manbali"
+    ],
+    "correct": 2,
+    "explanation": "Umumiy prefiksli intervalda manba rangi almashadigan qo‘shni mavjud."
+  },
+  {
+    "id": "suffix-app-9",
+    "question": "Java da n=100000 uchun bo‘laklar sonida qaysi tur?",
+    "options": [
+      "long",
+      "byte",
+      "short",
+      "char"
+    ],
+    "correct": 0,
+    "explanation": "Maksimal interval soni int chegarasidan katta."
+  },
+  {
+    "id": "suffix-app-10",
+    "question": "Namuna bilan boshlanuvchi suffikslar qanday joylashadi?",
+    "options": [
+      "Har doim faqat oxirida",
+      "Faqat ildizda",
+      "Tasodifiy tarqalgan",
+      "Bitta uzluksiz intervalda"
+    ],
+    "correct": 3,
+    "explanation": "Leksikografik prefiks interval lemmasi sabab mos suffikslar yonma-yon."
+  }
+]

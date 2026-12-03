@@ -1,0 +1,122 @@
+[
+  {
+    "id": "suffix-array-1",
+    "question": "SA[r] nimani bildiradi?",
+    "options": [
+      "Suffiks uzunligini",
+      "Saralangan r-suffiksning boshlanish indeksini",
+      "Belgining kodini",
+      "LCP qiymatini"
+    ],
+    "correct": 1,
+    "explanation": "SA indekslar permutatsiyasi; rank esa teskari xarita."
+  },
+  {
+    "id": "suffix-array-2",
+    "question": "banana uchun SA ning birinchi elementi?",
+    "options": [
+      "2",
+      "0",
+      "1",
+      "5"
+    ],
+    "correct": 3,
+    "explanation": "Eng kichik suffiks a, u 5-indeksdan boshlanadi."
+  },
+  {
+    "id": "suffix-array-3",
+    "question": "Ikkilantirishda k uzunlikdan 2k ga qanday o‘tiladi?",
+    "options": [
+      "Har suffiksni teskari qilish",
+      "LCP larni qo‘shish",
+      "Hashni kvadratlash",
+      "Ikki rank juftini saralash"
+    ],
+    "correct": 3,
+    "explanation": "Birinchi va ikkinchi k blok ranklari butun 2k blok tartibini belgilaydi."
+  },
+  {
+    "id": "suffix-array-4",
+    "question": "Tashqaridagi ikkinchi rank qiymati?",
+    "options": [
+      "Birinchi rank",
+      "Eng katta rank",
+      "−1",
+      "n²"
+    ],
+    "correct": 2,
+    "explanation": "Haqiqiy ranklardan kichik qiymat qisqa suffiksni avval qo‘yadi."
+  },
+  {
+    "id": "suffix-array-5",
+    "question": "Taqqoslashli ikkilantirish jami vaqti?",
+    "options": [
+      "O(n² log n)",
+      "O(log n)",
+      "O(n)",
+      "O(n log² n)"
+    ],
+    "correct": 3,
+    "explanation": "Log n bosqichning har biri O(n log n) saralashdan iborat."
+  },
+  {
+    "id": "suffix-array-6",
+    "question": "Radix variantining asosiy xususiyati?",
+    "options": [
+      "Tasodifiy hash",
+      "Rekursiv trie",
+      "Har safar to‘liq satr saralash",
+      "Barqaror counting sort"
+    ],
+    "correct": 3,
+    "explanation": "Ranklar kichik butun son; bucket tartibi ikkinchi kalit tartibini saqlaydi."
+  },
+  {
+    "id": "suffix-array-7",
+    "question": "Sentinel qanday bo‘lishi kerak?",
+    "options": [
+      "Noyob va alifbodagi eng kichik",
+      "Birinchi harfga teng",
+      "Eng ko‘p uchraydigan",
+      "Ixtiyoriy takroriy belgi"
+    ],
+    "correct": 0,
+    "explanation": "Siklik siljish tartibini suffiks tartibiga aylantirish uchun kichik noyob belgi kerak."
+  },
+  {
+    "id": "suffix-array-8",
+    "question": "Qachon erta to‘xtash xavfsiz?",
+    "options": [
+      "Barcha ranklar noyob bo‘lganda",
+      "k har doim 2 bo‘lganda",
+      "Ikki rank teng bo‘lganda",
+      "Birinchi suffiks uzun bo‘lganda"
+    ],
+    "correct": 0,
+    "explanation": "Farq topilgan prefiks tartibini keyingi belgilar o‘zgartira olmaydi."
+  },
+  {
+    "id": "suffix-array-9",
+    "question": "aaaa uchun SA?",
+    "options": [
+      "3 2 1 0",
+      "2 0 3 1",
+      "1 3 0 2",
+      "0 1 2 3"
+    ],
+    "correct": 0,
+    "explanation": "Qisqaroq bir xil harfli suffiks leksikografik kichik."
+  },
+  {
+    "id": "suffix-array-10",
+    "question": "Radix ikkilantirishning yordamchi xotirasi?",
+    "options": [
+      "O(log log n)",
+      "O(n)",
+      "O(n²)",
+      "O(1)"
+    ],
+    "correct": 1,
+    "explanation": "Bir nechta chiziqli rank, permutatsiya va bucket massivlari saqlanadi."
+  }
+]

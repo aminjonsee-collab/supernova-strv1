@@ -1,0 +1,122 @@
+[
+  {
+    "id": "naive-1",
+    "question": "Oxirgi yaroqli boshlanish qaysi?",
+    "options": [
+      "n−m",
+      "n−m−1",
+      "n",
+      "m"
+    ],
+    "correct": 0,
+    "explanation": "Oyna oxiri i+m−1 dan oshmasligi uchun i≤n−m."
+  },
+  {
+    "id": "naive-2",
+    "question": "`aaaa` ichida `aa` nechta uchraydi?",
+    "options": [
+      "3",
+      "2",
+      "1",
+      "4"
+    ],
+    "correct": 0,
+    "explanation": "Boshlanishlar 0,1,2; ustma-ust mosliklar ham sanaladi."
+  },
+  {
+    "id": "naive-3",
+    "question": "Matn namunadan qisqa bo‘lsa?",
+    "options": [
+      "Moslik yo‘q",
+      "Birinchi belgi yetarli",
+      "Oxiridan tekshiriladi",
+      "Bitta moslik"
+    ],
+    "correct": 0,
+    "explanation": "To‘liq m belgi matnda sig‘maydi."
+  },
+  {
+    "id": "naive-4",
+    "question": "Eng yomon holat vaqt chegarasi?",
+    "options": [
+      "O(nm)",
+      "O(n+m)",
+      "O(log n)",
+      "O(m)"
+    ],
+    "correct": 0,
+    "explanation": "Har siljishda m ta tenglik tekshirilishi mumkin."
+  },
+  {
+    "id": "naive-5",
+    "question": "Hamming masofasi nimani sanaydi?",
+    "options": [
+      "Teng uzunlikdagi satrlarning farqli pozitsiyalarini",
+      "Qo‘shish va o‘chirishlarni",
+      "Faqat birinchi farqni",
+      "Noyob harflarni"
+    ],
+    "correct": 0,
+    "explanation": "Har bir pozitsiya mustaqil taqqoslanadi."
+  },
+  {
+    "id": "naive-6",
+    "question": "Hamming k=0 nimaga teng?",
+    "options": [
+      "Aniq qidiruv",
+      "LCS",
+      "Edit Distance",
+      "Saralash"
+    ],
+    "correct": 0,
+    "explanation": "Birorta farqga ruxsat yo‘q."
+  },
+  {
+    "id": "naive-7",
+    "question": "`aaaab` matnida `aaab` birinchi moslik indeksi?",
+    "options": [
+      "1",
+      "0",
+      "2",
+      "4"
+    ],
+    "correct": 0,
+    "explanation": "1 dan boshlangan to‘rt belgi aynan aaab."
+  },
+  {
+    "id": "naive-8",
+    "question": "Farq topilgach oddiy qidiruvda nima qilinadi?",
+    "options": [
+      "Keyingi siljishga o‘tiladi",
+      "Matn tugatiladi",
+      "Namuna o‘zgartiriladi",
+      "Moslik yoziladi"
+    ],
+    "correct": 0,
+    "explanation": "Bitta farq shu oynani rad etadi, boshqa boshlanishlar mumkin."
+  },
+  {
+    "id": "naive-9",
+    "question": "Faqat birinchi moslik kerak bo‘lsa?",
+    "options": [
+      "Tashqi siklni ham to‘xtatish mumkin",
+      "Barcha javoblarni saralash kerak",
+      "Hash majburiy",
+      "Satrni teskari qilish kerak"
+    ],
+    "correct": 0,
+    "explanation": "Siljishlar o‘sish tartibida tekshiriladi."
+  },
+  {
+    "id": "naive-10",
+    "question": "Brute-force oracle vazifasi?",
+    "options": [
+      "Kichik testlarda mustaqil aniq javob",
+      "Vaqtni doim kamaytirish",
+      "Tarmoqdan test olish",
+      "Kolliziya yaratish"
+    ],
+    "correct": 0,
+    "explanation": "Murakkab algoritmning natijasi bilan solishtiriladi."
+  }
+]

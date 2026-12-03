@@ -1,0 +1,8 @@
+{
+  "random_per_lab": 100,
+  "exhaustive_per_lab": 511,
+  "special_per_lab": 6,
+  "invalid": 3,
+  "quiz": 30,
+  "checks": "Booth minimum; Duval rekonstruksiya, Lyndon va tartib; Main–Lorentz barcha (start,p) juftliklari, runs mustaqil kengaytirish oracle; jadval shakli"
+}
